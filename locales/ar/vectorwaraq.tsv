@@ -1,0 +1,415 @@
+# العربية (ar) interface catalog for VectorWaraq.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
+#            word is a label that tells apart two meanings of the same English.
+#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
+#            order), and a trailing "…" in one needs one in the other.
+#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
+#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	Add Anchor Point	إضافة نقطة إرساء
+	Add Anchor Point Tool	أداة إضافة نقطة ارتكاز
+	Add Anchor Points	إضافة نقاط إرساء
+	Anchor Point	نقطة إرساء
+	Appearance of Black	مظهر اللون الأسود
+	Art & Illustration	الفن والرسم التوضيحي
+	Artboard Tool	أداة لوحة العمل
+	Artboards	لوحات العمل
+	Attributes	السمات
+	Auto-Collapse Iconic Panels	طي الألواح الرمزية تلقائيًا
+	Average…	توسيط…
+	Baseline Optimized	أساسي محسّن
+	Best	الأفضل
+	Bevel	مشطوفة
+	Bicubic	ثنائي التكعيب
+	Binary assets removed	الأصول الثنائية المحذوفة
+	Blend	دمج / مزج
+	Bloat	انتفاخ
+	Blob Brush	فرشاة التلطيخ
+	Bottom:	أسفل:
+	Brightness	السطوع
+	Brightness/Contrast…	السطوع/التباين…
+	Brightness:	السطوع:
+	Brushes	الفرش
+	Center	مركز
+	Centimeters	سنتيمترات
+	Chalk & Charcoal	طباشير وفحم
+	Character Styles	أنماط الأحرف
+	Charcoal	فحم
+	Chrome	كروم
+	Clear Guides	مسح خطوط الإرشاد
+	Clipboard Handling	معالجة الحافظة
+	Collapse Panel Group	طي مجموعة اللوحات
+	Color Dodge	تفادي اللون
+	Color Guide	دليل الألوان
+	Color Halftone…	أنصاف ألوان…
+	Command	الأمر
+	Compound Path	مسار مركب
+	Contextual Alternates	بدائل سياقية
+	Conté Crayon	قلم Conté
+	Cool	بارد
+	Copyright and Contact Info	حقوق النشر ومعلومات الاتصال
+	Create Gradient Mesh…	إنشاء شبكة تدرج…
+	Create Object Mosaic…	إنشاء فسيفساء كائن…
+	Crop	اقتصاص
+	Cross	صليب
+	Current Colors	الألوان الحالية
+	Dash	شرطة
+	De-Interlace…	إزالة التشابك…
+	Decorative	زخرفي
+	Delete Anchor Point	حذف نقطة إرساء
+	Delete Anchor Point Tool	أداة حذف نقطة ارتكاز
+	Detail	التفاصيل
+	Devices	الأجهزة
+	Diamond	ماسي
+	Difference	فرق
+	Direct Selection	تحديد مباشر
+	Distortion	التشويه
+	Dither	ترقيش
+	Divide	تقسيم
+	Document Color Mode	نمط ألوان المستند
+	Document Info	معلومات المستند
+	Document Setup…	إعداد المستند…
+	Drop Shadow	ظل مسقط
+	Edit Colors	تحرير الألوان
+	Exclude	استبعاد
+	Exclusion	استبعاد
+	Exit	خروج
+	Expand Appearance	توسيع المظهر
+	Expand…	توسيع…
+	Export for Screens…	تصدير للشاشات…
+	Export Presets	تصدير الإعدادات المسبقة
+	Eyedropper	قطارة
+	Feather…	تلاشي الحواف…
+	Film & Video	الأفلام والفيديو
+	Filter	فلتر
+	Find and Replace…	بحث واستبدال…
+	Fit All in Window	ملاءمة الكل في النافذة
+	Fit Artboard in Window	ملاءمة لوحة العمل مع النافذة
+	Fit on Screen	ملاءمة للشاشة
+	Flare	توهج
+	Flatten Transparency…	تسطيح الشفافية…
+	Float in Window	تعويم في نافذة
+	Float Panel	تعويم اللوحة
+	Folder	المجلد
+	Font Preview Size	حجم معاينة الخط
+	Format	التنسيق
+	Format Options	خيارات التنسيق
+	Full Document	المستند الكامل
+	Fuzziness:	التضبيب:
+	Glyphs	المحارف
+	Grab bag	مزيج عشوائي
+	Gradient	تدرج
+	Graphic Pen	قلم رسومي
+	Graphic Styles	الأنماط الرسومية
+	Grayscale	تدرج الرمادي
+	Grid	الشبكة
+	Group Selection	تحديد مجموعة
+	Guides	خطوط التوجيه
+	Guides & Grid	خطوط الإرشاد والشبكة
+	Gutter	الفاصل بين الأعمدة
+	Hand	اليد
+	Hard Light	ضوء ساطع
+	Hard Mix	مزج صلب
+	Help	تعليمات
+	Hide Bounding Box	إخفاء مربع الإحاطة
+	Hide Rulers	إخفاء المساطر
+	Hide Transparency Grid	إخفاء شبكة الشفافية
+	High	عالٍ
+	History	السجل
+	History Options…	خيارات السجل…
+	Hue	درجة اللون
+	Hyphenate	وصل الكلمات
+	Image Trace	تتبع الصورة
+	Inches	بوصات
+	Inverse	عكس التحديد
+	Join	ربط
+	Join our Discord	انضم إلى ديسكورد
+	Knife	سكين
+	Large Tabs	علامات تبويب كبيرة
+	Lasso	حبل التحديد
+	Layers Panel Options	خيارات لوحة الطبقات
+	Left-to-Right Paragraph Direction	اتجاه الفقرة من اليسار إلى اليمين
+	Left:	يسار:
+	Levels	المستويات
+	Lights	المناطق الفاتحة
+	Line delta	صافي الأسطر
+	Line Segment	قطعة مستقيمة
+	Live Paint Bucket	دلو التلوين الحي
+	Lock Guides	قفل خطوط الإرشاد
+	Low	منخفض
+	Luminosity	السطوع
+	Magic Wand	العصا السحرية
+	Make	الشركة المصنعة
+	Make Clipping Mask	إنشاء قناع قطع
+	Make Compound Path	إنشاء مسار مركب
+	Make Guides	إنشاء خطوط إرشاد
+	Matte	لون الحافة
+	Maximum	الحد الأقصى
+	Medium	متوسط
+	Medium Strokes	ضربات متوسطة
+	Merged PRs	طلبات السحب المدمجة
+	Millimeters	مليمترات
+	Minimum	الحد الأدنى
+	Minus Back	طرح الخلفية
+	Minus Front	طرح المقدمة
+	Miter	حادة
+	Mobile	الجوال
+	Model	الطراز
+	Monochromatic	أحادي اللون
+	Move	تحريك
+	Move Down	تحريك لأسفل
+	Move Up	تحريك لأعلى
+	Multiply	مضاعفة
+	New Group…	مجموعة جديدة…
+	New Set…	مجموعة جديدة…
+	No contributor data was built into this copy.	لم يتم تضمين بيانات المساهمين في هذه النسخة.
+	No model credits were built into this copy.	لم يتم تضمين بيانات الإشادة بالنماذج في هذه النسخة.
+	Noise	تشويش
+	None	بلا
+	Note Paper	ورق ملاحظات
+	Off	إيقاف
+	Offset	إزاحة
+	Open Documents As Tabs	فتح المستندات كعلامات تبويب
+	Original	الأصلي
+	Outline	مخطط تفصيلي
+	Outline Stroke	تحديد مسار الحد
+	Output	الإخراج
+	Overlay Edge	تراكب الحافة
+	Overprint	طباعة فوقية
+	Overprint Preview	معاينة الطباعة الفوقية
+	Paintbrush	فرشاة الطلاء
+	Paste in Back	لصق في الخلف
+	Paste in Front	لصق في المقدمة
+	Paste in Place	لصق في المكان
+	Paste on All Artboards	لصق على كافة لوحات العمل
+	Path Eraser	ممحاة المسار
+	Pathfinder	مستكشف المسارات
+	Pattern	النقشة
+	Perceptual	إدراكي
+	Perspective Grid	شبكة المنظور
+	Pixel Preview	معاينة البكسل
+	Place…	إدراج…
+	Plaster	جبس
+	Plug-ins & Scratch Disks	المكونات الإضافية وأقراص العمل المؤقتة
+	Point Sample	عينة نقطية
+	Points	نقاط
+	Polar Grid	شبكة قطبية
+	PRESET DETAILS	تفاصيل الإعداد المسبق
+	Preset Name	اسم الإعداد المسبق
+	Print Tiling	تجانب الطباعة
+	Proof Colors	ألوان المعاينة الطباعية
+	Properties	الخصائص
+	Pucker	انكماش
+	Puppet Warp	التواء الدمية
+	Quickly start a new file	بدء ملف جديد بسرعة
+	Rasterize…	تنقيط…
+	Rearrange All Artboards…	إعادة ترتيب كافة لوحات العمل…
+	Recolor Artwork…	إعادة تلوين العمل الفني…
+	Rectangular Grid	شبكة مستطيلة
+	Reflect	انعكاس
+	Release Clipping Mask	تحرير قناع القطع
+	Release Compound Path	تحرير المسار المركب
+	Release Guides	تحرير خطوط الإرشاد
+	Remove Anchor Points	إزالة نقاط الإرساء
+	Rename…	إعادة تسمية…
+	Reset	إعادة تعيين
+	Reset to Default	إعادة تعيين إلى الافتراضي
+	Reshape	إعادة تشكيل
+	Reticulation	تشبيك
+	Reverse Path Direction	عكس اتجاه المسار
+	Revert	استعادة
+	Right-to-Left Paragraph Direction	اتجاه الفقرة من اليمين إلى اليسار
+	Roman	روماني
+	Rotate View	تدوير العرض
+	Rotate View Tool	أداة تدوير العرض
+	Rotation	تدوير
+	Round	مستديرة
+	Rulers	المساطر
+	Saturate	زيادة التشبع
+	Save for Web (Legacy)…	حفظ للويب (قديم)…
+	Saved	تم الحفظ
+	Scale Cursor Proportional to UI	تحجيم المؤشر بالتناسب مع واجهة المستخدم
+	Scale:	المقياس:
+	Scallop	تسنن
+	Scatter	تبعثر
+	Scissors	مقص
+	Scripts	البرامج النصية
+	Selection	تحديد
+	Selection & Anchor Display	التحديد وعرض نقاط الإرساء
+	Send to Back	إرسال إلى المؤخرة
+	Shape	شكل
+	Shape Builder	منشئ الأشكال
+	Sharpen	زيادة الحدة
+	Shear	إمالة
+	Shear…	قص مائل…
+	Show Bounding Box	إظهار مربع الإحاطة
+	Show Guides	إظهار خطوط الإرشاد
+	Show Tool Group Labels	إظهار تسميات مجموعات الأدوات
+	Show Transparency Grid	إظهار شبكة الشفافية
+	Simplify…	تبسيط…
+	Simulate Paper	محاكاة الورق
+	Smaller ↔ Larger	أصغر ↔ أكبر
+	Smart Guides	خطوط الإرشاد الذكية
+	Smooth	تنعيم
+	Snap to Grid	محاذاة إلى الشبكة
+	Soft Light	ضوء خافت
+	Solid	مصمت
+	Spin	دوران
+	Spiral	حلزون
+	Sponge	إسفنجة
+	Step Backward	خطوة للخلف
+	Step Forward	خطوة للأمام
+	Strikethrough	يتوسطه خط
+	Stroke	الحد
+	Patterns	النقشات
+	Stylize	تنميط
+	Swash	حروف مزخرفة
+	Symbol Sprayer	بخاخ الرموز
+	System Title Bar	شريط عنوان النظام
+	Torn Edges	حواف ممزقة
+	Tracking	تباعد الأحرف
+	Transparency	الشفافية
+	Trim	قص الحواف
+	Type	نوع
+	UI Scaling	تحجيم واجهة المستخدم
+	Unite	توحيد
+	Unlock All	إلغاء قفل الكل
+	Unsharp Mask…	قناع الحدة…
+	User Interface	واجهة المستخدم
+	Variables	المتغيرات
+	Water Paper	ورق مائي
+	Weight:	السمك:
+	Wrinkle	تجعد
+	Zoom	تكبير/تصغير
+	“{name}” already exists. Replace it?	“{name}” موجود بالفعل. هل تريد استبداله؟
+@plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	يتطابق مع {n} اختصار افتراضي|يتطابق مع {n} اختصار افتراضي|يتطابق مع {n} اختصارين افتراضيين|يتطابق مع {n} اختصارات افتراضية|يتطابق مع {n} اختصارًا افتراضيًا|يتطابق مع {n} اختصار افتراضي
+@plural	Color Table ({n} color)|Color Table ({n} colors)	جدول الألوان ({n} لون)|جدول الألوان ({n} لون)|جدول الألوان ({n} لونين)|جدول الألوان ({n} ألوان)|جدول الألوان ({n} لونًا)|جدول الألوان ({n} لون)
+@plural	Delete this {n} graphic style?|Delete these {n} graphic styles?	هل تريد حذف هذا النمط الرسومي ({n})؟|هل تريد حذف هذا النمط الرسومي ({n})؟|هل تريد حذف هذين النمطين الرسوميين ({n})؟|هل تريد حذف هذه الأنماط الرسومية ({n})؟|هل تريد حذف هذه الأنماط الرسومية ({n})؟|هل تريد حذف هذه الأنماط الرسومية ({n})؟
+@plural	{n} area highlighted|{n} areas highlighted	{n} منطقة مميزة|{n} منطقة مميزة|{n} منطقتان مميزتان|{n} مناطق مميزة|{n} منطقةً مميزة|{n} منطقة مميزة
+@plural	{n} color|{n} colors	{n} لون|{n} لون|{n} لونين|{n} ألوان|{n} لونًا|{n} لون
+@plural	{n} commit|{n} commits	{n} إيداع|{n} إيداع|{n} إيداعين|{n} إيداعات|{n} إيداعًا|{n} إيداع
+@plural	{n} fill|{n} fills	{n} تعبئة|{n} تعبئة|{n} تعبئتان|{n} تعبئات|{n} تعبئةً|{n} تعبئة
+@plural	{n} glyph|{n} glyphs	{n} محرف|{n} محرف|{n} محرفين|{n} محارف|{n} محرفًا|{n} محرف
+@plural	{n} more export waiting|{n} more exports waiting	{n} عملية تصدير أخرى في الانتظار|{n} عملية تصدير أخرى في الانتظار|{n} عمليتا تصدير أخريان في الانتظار|{n} عمليات تصدير أخرى في الانتظار|{n} عملية تصدير أخرى في الانتظار|{n} عملية تصدير أخرى في الانتظار
+@plural	{n} object highlighted|{n} objects highlighted	{n} كائن مميز|{n} كائن مميز|{n} كائنان مميزان|{n} كائنات مميزة|{n} كائنًا مميزًا|{n} كائن مميز
+@plural	{n} Object|{n} Objects	{n} كائن|{n} كائن|{n} كائنان|{n} كائنات|{n} كائنًا|{n} كائن
+@plural	{n} part of the file wasn't read|{n} parts of the file weren't read	لم يتم قراءة {n} جزء من الملف|لم يتم قراءة {n} جزء من الملف|لم يتم قراءة {n} جزءين من الملف|لم يتم قراءة {n} أجزاء من الملف|لم يتم قراءة {n} جزءًا من الملف|لم يتم قراءة {n} جزء من الملف
+@plural	{n} PR|{n} PRs	{n} طلب سحب|{n} طلب سحب|{n} طلبا سحب|{n} طلبات سحب|{n} طلب سحب|{n} طلب سحب
+@plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} اختصار تم تعيينه أكثر من مرة|{n} اختصار تم تعيينه أكثر من مرة|{n} اختصاران تم تعيينهما أكثر من مرة|{n} اختصارات تم تعيينها أكثر من مرة|{n} اختصارًا تم تعيينه أكثر من مرة|{n} اختصار تم تعيينه أكثر من مرة
+@plural	{n} star|{n} stars	{n} نجمة|{n} نجمة|{n} نجمتان|{n} نجوم|{n} نجمةً|{n} نجمة
+@plural	{n} step|{n} steps	{n} خطوة|{n} خطوة|{n} خطوتان|{n} خطوات|{n} خطوةً|{n} خطوة
+@plural	{n} stroke|{n} strokes	{n} حد|{n} حد|{n} حدان|{n} حدود|{n} حدًا|{n} حد
+3d	Bevel	مشطوفة
+3d	Light	إضاءة
+3d	Solid	مصمت
+3d	Space	تباعد
+@msg	Opened {url}	تم فتح {url}
+axis	Both	كلاهما
+axis	Horizontal	أفقي
+axis	Vertical	عمودي
+effect	Horizontal	أفقي
+effect	Points	نقاط
+effect	Regular	عادي
+effect	Soft	ناعم
+effect	Vertical	عمودي
+gradient-kind	Radial	شعاعي
+imageTrace	Outline	مخطط تفصيلي
+lighting	Light	إضاءة
+swatch	Aqua	أزرق مائي
+swatch	Black	أسود
+swatch	Blue	أزرق
+swatch	Copper	نحاسي
+swatch	Cyan	سماوي
+swatch	Green	أخضر
+swatch	Indigo	نيلي
+swatch	Magenta	أرجواني
+swatch	Orange	برتقالي
+swatch	Purple	بنفسجي
+swatch	Red	أحمر
+swatch	Violet	بنفسجي
+swatch	White	أبيض
+swatch	Yellow	أصفر
+	Gap	فجوة
+	Exposure	التعريض
+	Exposure…	التعريض…
+	Adjustment	تعديل
+	Brightness/Contrast	السطوع/التباين
+	Hue/Saturation	درجة اللون/التشبع
+	[Custom]	[مخصص]
+	Alt:	بديل:
+	Amber	كهرماني
+	Any except extracting pages	أي شيء عدا استخراج الصفحات
+	Arabic	العربية
+	Assets	الأصول
+	Attach	إرفاق
+	Axis	المحور
+	Back	رجوع
+	Background Color:	لون الخلفية:
+	Bracket	قوس معقوف
+	Bring All to Front	إحضار الكل إلى الأمام
+	Categories	الفئات
+	Checked	محدد
+	Click, then press the new shortcut (Esc cancels)	انقر، ثم اضغط الاختصار الجديد (Esc للإلغاء)
+	Clip	مقطع
+	Closed	مغلق
+	CMYK	CMYK
+	Complete	إكمال
+	Contextual Task Bar	شريط المهام السياقي
+	Coral	مرجاني
+	Crop Image	قص الصورة
+	Dimension	بُعد
+	Double Bar	شريط مزدوج
+	Double-click to rename	انقر نقراً مزدوجاً لإعادة التسمية
+	Drag to move	اسحب للنقل
+	English	إنجليزي
+	Envelope #10	ظرف رقم 10
+	Fill Color	لون التعبئة
+	Filters	مرشحات
+	Front	أمامي
+	Gravity	الجاذبية
+	H:	ع:
+	Ink	الحبر
+	Internet Standard RGB (sRGB)	RGB قياسي للإنترنت (sRGB)
+	Large Thumbnails	صور مصغرة كبيرة
+	Legacy Macintosh RGB (Gamma 1.8)	RGB ماكنتوشي قديم (غاما 1.8)
+	Liquify	تسييل
+	Marks	العلامات
+	Medium Thumbnails	صور مصغرة متوسطة
+	Minimal	أدنى
+	No matching fonts	لا خطوط مطابقة
+	No Thumbnails	بلا صور مصغرة
+	Nonbreaking Hyphen	واصلة غير منقسمة
+	Nudge	دفع بسيط
+	of	من
+	Output intent profile:	ملف تعريف هدف الإخراج:
+	Page information	معلومات الصفحة
+	Quality:	الجودة:
+	Registration marks	علامات التسجيل
+	Remove the shortcut	إزالة الاختصار
+	Replace…	استبدال…
+	Reset all	إعادة ضبط الكل
+	Reset to Defaults	إعادة تعيين إلى الافتراضيات
+	Roman Hanging Punctuation	ترقيم لاتيني معلق
+	Rounded	مستدير
+	Saved {path}	تم الحفظ في {path}
+	Saving	الحفظ
+	Select Tool	أداة التحديد
+	Shading	التظليل
+	Show axis	إظهار المحور
+	Slash	شرطة مائلة
+	Small Thumbnails	صور مصغرة صغيرة
+	Snapping	الانجذاب
+	Stroke Width	سماكة الحد
+	Tag	العلامة
+	Thai	التايلاندية
+	to	إلى
+	Trace	تتبع
+	Trim marks	علامات القص
+	Unlock All Layers	إلغاء قفل كل الطبقات
+	View:	العرض:
+	Volume	مستوى الصوت
