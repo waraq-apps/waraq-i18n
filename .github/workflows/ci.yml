@@ -30,4 +30,4 @@ jobs:
         with:
           shared-key: waraq-i18n
           cache-on-failure: true
-      - run: cargo test --workspace --locked
+      - run: cargo test --workspace --locked --no-fail-fast
