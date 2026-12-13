@@ -1,0 +1,1504 @@
+# العربية (ar) interface catalog for SlidesWaraq (عروض ورق).
+# Columns, separated by a TAB: context, English source text, translation (docs/catalog-format.md).
+# Clean room: written from the plain meaning of the English text; rows shared with the Arabic
+# catalog of WriteWaraq are reused. Strings in common.tsv are not repeated here.
+
+	  Fixed date (empty = update automatically):	  تاريخ ثابت (فارغ = تحديث تلقائي):
+	  Footer text:	  نص التذييل:
+	  Format:	  التنسيق:
+	  Present  	  تقديم
+	 (not checked)	 (غير مدقَّق)
+	 (notes)	 (الملاحظات)
+	 — Edited	 — مُعدَّل
+	(missing)	(مفقود)
+	(no spelling suggestions)	(لا توجد اقتراحات إملائية)
+	+ Add	+ إضافة
+	+ New Comment	+ تعليق جديد
+	+ New Slide	+ شريحة جديدة
+	+ Row	+ صف
+	+ Series	+ سلسلة
+	1 picture	صورة واحدة
+	1 picture with title	صورة واحدة مع عنوان
+	1 slide per page	شريحة واحدة في الصفحة
+	1.5 lines	سطر ونصف
+	100% Stacked Bar	أشرطة مكدسة ١٠٠٪
+	100% Stacked Column	أعمدة مكدسة ١٠٠٪
+	2 pictures	صورتان
+	2 pictures with title	صورتان مع عنوان
+	2 slides per page	شريحتان في الصفحة
+	3 slides per page	٣ شرائح في الصفحة
+	3-D	ثلاثي الأبعاد
+	3-D Format	تنسيق ثلاثي الأبعاد
+	3-D Rotation	استدارة ثلاثية الأبعاد
+	4 Point Star	نجمة رباعية
+	4 pictures	٤ صور
+	4 pictures with title	٤ صور مع عنوان
+	4 slides per page	٤ شرائح في الصفحة
+	5 Point Star	نجمة خماسية
+	6 Point Star	نجمة سداسية
+	6 slides per page	٦ شرائح في الصفحة
+	8 Point Star	نجمة ثمانية
+	9 slides per page	٩ شرائح في الصفحة
+	A fixed copy that keeps its layout on any device	نسخة ثابتة تحافظ على تخطيطها على أي جهاز
+	A photo album holds at most 48 pictures or text boxes	يتّسع ألبوم الصور لـ ٤٨ صورة أو مربع نص على الأكثر
+	ALL pictures black and white	جعل كل الصور بالأبيض والأسود
+	About SlidesWaraq	حول عروض ورق
+	Accent 1	لون التمييز ١
+	Accent 2	لون التمييز ٢
+	Accent 3	لون التمييز ٣
+	Accent 4	لون التمييز ٤
+	Accent 5	لون التمييز ٥
+	Accent 6	لون التمييز ٦
+	Accept	قبول
+	Accept All ({n})	قبول الكل ({n})
+	Accept Revision	قبول المراجعة
+	Accept\nAll	قبول\nالكل
+	Accessibility Checker	مدقق إمكانية الوصول
+	Account	الحساب
+	Across	بالعرض
+	Action	إجراء
+	Action Button: {kind}	زر إجراء: {kind}
+	Action Buttons	أزرار الإجراءات
+	Action Settings	إعدادات الإجراء
+	Action Settings…	إعدادات الإجراء…
+	Action on click	إجراء عند النقر
+	Action on mouse over	إجراء عند مرور الماوس
+	Add Animation	إضافة حركة
+	Add Assistant	إضافة مساعد
+	Add Horizontal Guide	إضافة دليل أفقي
+	Add Pictures…	إضافة صور…
+	Add Point	إضافة نقطة
+	Add Section	إضافة مقطع
+	Add Shape	إضافة شكل
+	Add Shape Above	إضافة شكل أعلى
+	Add Shape After	إضافة شكل بعد
+	Add Shape Before	إضافة شكل قبل
+	Add Shape Below	إضافة شكل أسفل
+	Add Vertical Guide	إضافة دليل عمودي
+	Add a category	إضافة فئة
+	Add a picture or a text box first	أضف صورة أو مربع نص أولاً
+	Add a tag	إضافة وسم
+	Add a title	إضافة عنوان
+	Add a title with a picture or some text to get layout ideas.	أضف عنواناً مع صورة أو بعض النص للحصول على أفكار للتخطيط.
+	Add an author	إضافة مؤلف
+	Add comments	إضافة تعليقات
+	Add to Quick Access Toolbar	إضافة إلى شريط أدوات الوصول السريع
+	Add\nAnimation	إضافة\nحركة
+	Address:	العنوان:
+	Adjust Shape	ضبط الشكل
+	After	بعد
+	After Previous	بعد السابق
+	After text	بعد النص
+	After:	بعد:
+	Airplane	طائرة
+	Album theme	سمة الألبوم
+	Align Bottom	محاذاة القاع
+	Align Cell Text	محاذاة نص الخلية
+	Align Center	توسيط
+	Align Middle	توسيط رأسي
+	Align Selected Objects	محاذاة العناصر المحددة
+	Align Top	محاذاة الأعلى
+	Align text to the bottom of the cell	محاذاة النص إلى أسفل الخلية
+	Align text to the center of the cell	محاذاة النص إلى وسط الخلية
+	Align text to the top of the cell	محاذاة النص إلى أعلى الخلية
+	Align to Slide	محاذاة إلى الشريحة
+	All Borders	كل الحدود
+	All caps	أحرف كبيرة بالكامل
+	All slides	كل الشرائح
+	All slides on	كل الشرائح على
+	Alt Text	نص بديل
+	Alt text	نص بديل
+	Alt\nText	نص\nبديل
+	An open-source, clean-room project. Not affiliated with Microsoft.	مشروع مفتوح المصدر مبني من الصفر. لا صلة له بشركة Microsoft.
+	Animated GIF (.gif)	GIF متحركة (.gif)
+	Animation Painter	ناسخ الحركة
+	Animation Painter (double-click to keep it on)	ناسخ الحركة (انقر نقراً مزدوجاً لإبقائه مفعّلاً)
+	Animation Pane	جزء الحركة
+	Animation Styles	أنماط الحركة
+	Animation\nPainter	ناسخ\nالحركة
+	Animation\nPane	جزء\nالحركة
+	Animations	الحركات
+	Appear	ظهور
+	Applies to this presentation's theme colours.	ينطبق على ألوان سمة هذا العرض التقديمي.
+	Apply Animation	تطبيق الحركة
+	Apply Design Idea	تطبيق فكرة التصميم
+	Apply To All	تطبيق على الكل
+	Apply only to this picture	تطبيق على هذه الصورة فقط
+	Apply to All	تطبيق على الكل
+	Apply\nTo All	تطبيق\nعلى الكل
+	Arcs	أقواس
+	Arrow at end	سهم في النهاية
+	Arrow at start	سهم في البداية
+	Arrows at both ends	سهمان في الطرفين
+	Art deco	آرت ديكو
+	Artistic Effects	تأثيرات فنية
+	Artistic\nEffects	تأثيرات\nفنية
+	As One Object	ككائن واحد
+	As:	باسم:
+	At	عند
+	Audio from File…	صوت من ملف…
+	AutoCorrect	التصحيح التلقائي
+	AutoCorrect Options…	خيارات التصحيح التلقائي…
+	AutoCorrect as you type	تصحيح تلقائي أثناء الكتابة
+	Autofit	احتواء تلقائي
+	Automatic bulleted and numbered lists	قوائم نقطية ورقمية تلقائية
+	Available formats:	التنسيقات المتاحة:
+	Back	رجوع
+	Back (Esc)	رجوع (Esc)
+	Back 0.25 seconds	رجوع ٠٫٢٥ ثانية
+	Back or Previous	رجوع أو السابق
+	Background\nStyles	أنماط\nالخلفية
+	Balanced	متوازن
+	Banded Columns	أعمدة مخططة
+	Banded Rows	صفوف مخططة
+	Basic Cycle	دورة أساسية
+	Basic List	قائمة أساسية
+	Basic Process	عملية أساسية
+	Bean	حبة فاصوليا
+	Before text	قبل النص
+	Begin arrow	سهم البداية
+	Begin size	حجم البداية
+	Beginning	البداية
+	Bevel	مشطوفة
+	Black Pen	قلم أسود
+	Black on	أسود على
+	Blank Presentation	عرض تقديمي فارغ
+	Blinds	ستائر أفقية
+	Blue Pen	قلم أزرق
+	Body	المتن
+	Body font	خط المتن
+	Body sample  {font}	عينة المتن  {font}
+	Body:	المتن:
+	Bold Flash	وميض عريض
+	Bottom Border	الحد السفلي
+	Bottom bevel	شطف سفلي
+	Bottom left	أسفل اليسار
+	Bottom right	أسفل اليمين
+	Bounce	ترتد
+	Bounce Left	ارتداد لليسار
+	Bounce Right	ارتداد لليمين
+	Box	مربع
+	Box and Whisker	مخطط الصندوق والشعيرات
+	Brick Scene	مشهد الطوب
+	Briefing	إحاطة
+	Bright room	غرفة مضيئة
+	Brightness {pct}	السطوع {pct}
+	Brightness {pct}%	السطوع {pct}٪
+	Bring\nForward	إحضار\nللأمام
+	Browse for Themes needs the desktop app for now	استعراض السمات يحتاج حالياً إلى تطبيق سطح المكتب
+	Browse for Themes…	استعراض السمات…
+	Browsed at a kiosk (full screen)	استعراض في كشك (ملء الشاشة)
+	Browsed by an individual (window)	استعراض فردي (نافذة)
+	Bubble	فقاعة
+	Bulleted	نقطي
+	Bullets	تعداد نقطي
+	Bullets and Numbering	التعداد النقطي والرقمي
+	Bullets and Numbering…	التعداد النقطي والرقمي…
+	By	بمقدار
+	By Paragraph	حسب الفقرة
+	Cameo	إطار الكاميرا
+	Camera	كاميرا
+	Camera capture is not available yet	التقاط الكاميرا غير متاح بعد
+	Cap type	نوع طرف الخط
+	Capitalize Each Word	تكبير أول حرف من كل كلمة
+	Capitalize first letter of sentences	تكبير أول حرف في الجمل
+	Capitalize names of days	تكبير أول حرف في أسماء الأيام
+	Caps	الأطراف
+	Captions under pictures	تسميات توضيحية تحت الصور
+	Cartoon	رسوم متحركة
+	Cell Margins	هوامش الخلية
+	Center Tab	جدولة توسيط
+	Change Chart Type	تغيير نوع المخطط
+	Change Colors	تغيير الألوان
+	Change File Type	تغيير نوع الملف
+	Change Layout	تغيير التخطيط
+	Change Picture	تغيير الصورة
+	Change Picture…	تغيير الصورة…
+	Change Shape	تغيير الشكل
+	Change Spelling	تغيير التدقيق الإملائي
+	Change to:	تغيير إلى:
+	Change\nChart Type	تغيير\nنوع المخطط
+	Character Spacing	تباعد الأحرف
+	Character spacing must be a number	يجب أن تكون المسافة بين الأحرف رقماً
+	Chart	مخطط
+	Chart Data	بيانات المخطط
+	Chart Design	تصميم المخطط
+	Chart Elements	عناصر المخطط
+	Chart cell	خلية المخطط
+	Chart…	مخطط…
+	Check Accessibility	فحص إمكانية الوصول
+	Check for Issues	التحقق من المشكلات
+	Check for Updates…	التحقق من وجود تحديثات…
+	Check\nAccessibility	فحص إمكانية\nالوصول
+	Checking for updates…	جارٍ التحقق من وجود تحديثات…
+	Chilly	بارد
+	Chime	رنين
+	Choose a Diagram Graphic	اختر رسماً تخطيطياً
+	Choose a SmartArt Graphic	اختر رسم SmartArt
+	Choose a body font.	اختر خطاً للمتن.
+	Choose a font	اختر خطاً
+	Choose a heading font.	اختر خطاً للعناوين.
+	Choose a slide to show it, or press G to return.	اختر شريحة لعرضها، أو اضغط G للعودة.
+	Choose where to save	اختر مكان الحفظ
+	Choosing a presentation to reuse needs the desktop app	اختيار عرض تقديمي لإعادة استخدامه يحتاج إلى تطبيق سطح المكتب
+	Choosing a sound file needs the desktop app	اختيار ملف صوتي يحتاج إلى تطبيق سطح المكتب
+	Clear All Formatting	مسح كل التنسيق
+	Clear the tab at {pos}	مسح علامة الجدولة عند {pos}
+	Click	نقرة
+	Click a colour in the picture to make it transparent	انقر على لون في الصورة لجعله شفافاً
+	Click a symbol to insert it at the insertion point.	انقر على رمز لإدراجه عند نقطة الإدراج.
+	Click icon to add SmartArt graphic	انقر على الأيقونة لإضافة رسم SmartArt
+	Click icon to add chart	انقر على الأيقونة لإضافة مخطط
+	Click icon to add media	انقر على الأيقونة لإضافة وسائط
+	Click icon to add picture	انقر على الأيقونة لإضافة صورة
+	Click icon to add table	انقر على الأيقونة لإضافة جدول
+	Click the preview to zoom.	انقر على المعاينة للتكبير أو التصغير.
+	Click the slide to take the colour under the pointer	انقر على الشريحة لأخذ اللون تحت المؤشر
+	Click the slide to zoom in. Esc cancels.	انقر على الشريحة للتكبير. يلغي Esc العملية.
+	Click to add first slide	انقر لإضافة الشريحة الأولى
+	Click to add notes	انقر لإضافة ملاحظات
+	Click to add subtitle	انقر لإضافة عنوان فرعي
+	Click to add text	انقر لإضافة نص
+	Click to add title	انقر لإضافة عنوان
+	Click to change this one; Shift-click to change all	انقر لتغيير هذا؛ وانقر مع Shift لتغيير الكل
+	Clock	ساعة
+	Clockwise	في اتجاه عقارب الساعة
+	Close Path	إغلاق المسار
+	Close\nMaster View	إغلاق\nعرض الرئيسية
+	Clustered Bar	شريطي متجمع
+	Clustered Column	عمودي متجمع
+	Collapse the Ribbon	طي الشريط
+	Color Pulse	نبضة لونية
+	Colorful	ملوّن
+	Colorful Range - Accent Colors 2 to 3	نطاق ملوّن - ألوان التمييز من ٢ إلى ٣
+	Colorful Range - Accent Colors 3 to 4	نطاق ملوّن - ألوان التمييز من ٣ إلى ٤
+	Colorful Range - Accent Colors 4 to 5	نطاق ملوّن - ألوان التمييز من ٤ إلى ٥
+	Colorful Range - Accent Colors 5 to 6	نطاق ملوّن - ألوان التمييز من ٥ إلى ٦
+	Columns…	أعمدة…
+	Comb	مشط
+	Combo	قائمة منسدلة
+	Command Palette	لوحة الأوامر
+	Community Links	روابط المجتمع
+	Compare needs the desktop app for now	المقارنة تحتاج حالياً إلى تطبيق سطح المكتب
+	Compare this presentation with a revised copy from Review › Compare.	قارن هذا العرض التقديمي بنسخة منقّحة من مراجعة › مقارنة.
+	Compared with {name}	مقارنةً بـ {name}
+	Compare…	مقارنة…
+	Complementary Color	اللون المكمّل
+	Compose Text	إنشاء نص
+	Compound type	نوع الخط المركّب
+	Compress	ضغط
+	Compress Pictures	ضغط الصور
+	Compression options	خيارات الضغط
+	Connect Shapes	وصل الأشكال
+	Content	المحتوى
+	Contract	تقليص
+	Contrast {pct}	التباين {pct}
+	Contrast {pct}%	التباين {pct}٪
+	Contrasting	متباين
+	Convert to Diagram	تحويل إلى رسم تخطيطي
+	Convert to Shapes	تحويل إلى أشكال
+	Convert to SmartArt	تحويل إلى SmartArt
+	Convert to Text	تحويل إلى نص
+	Convex	محدّب
+	Conveyor	سير ناقل
+	Cool slant	ميل بارد
+	Copied the path	نُسخ المسار
+	Copy path	نسخ المسار
+	Coral Reef	شعاب مرجانية
+	Corner Point	نقطة زاوية
+	Correct TWo INitial CApitals	تصحيح حرفين كبيرين في بداية الكلمة
+	Correct accidental use of cAPS LOCK key	تصحيح الاستخدام غير المقصود لمفتاح cAPS LOCK
+	Corrections	التصحيحات
+	Couldn't save AutoRecover information: {error}	تعذّر حفظ معلومات الاسترداد التلقائي: {error}
+	Counterclockwise	عكس عقارب الساعة
+	Cover	تغطية
+	Create Handouts	إنشاء نشرات
+	Create New Theme Colors	إنشاء ألوان سمة جديدة
+	Create New Theme Fonts	إنشاء خطوط سمة جديدة
+	Create PDF	إنشاء PDF
+	Create PDF Document	إنشاء مستند PDF
+	Create a PDF Document	إنشاء مستند PDF
+	Crescent Moon	هلال
+	Crop 10% each side	اقتصاص ١٠٪ من كل جانب
+	Crop 20% each side	اقتصاص ٢٠٪ من كل جانب
+	Crop to Shape	اقتصاص على شكل
+	Crush	سحق
+	Cube	مكعب
+	Curtains	ستائر
+	Curved Segment	مقطع منحنٍ
+	Curved Square	مربع منحني الأضلاع
+	Custom Path	مسار مخصص
+	Custom Range	نطاق مخصص
+	Custom Show	عرض مخصص
+	Custom Show 1	عرض مخصص ١
+	Custom Shows	العروض المخصصة
+	Custom Show…	عرض مخصص…
+	Custom Slide Show	عرض شرائح مخصص
+	Custom character:	حرف مخصص:
+	Custom width	عرض مخصص للخط
+	Custom\nShow	عرض\nمخصص
+	Customize Colors…	تخصيص الألوان…
+	Customize Fonts…	تخصيص الخطوط…
+	Customize Quick Access Toolbar	تخصيص شريط أدوات الوصول السريع
+	Dark Mode	الوضع الداكن
+	Dark appearance	المظهر الداكن
+	Dark downward diagonal	قطري هابط داكن
+	Dark horizontal	أفقي داكن
+	Dark upward diagonal	قطري صاعد داكن
+	Dark vertical	عمودي داكن
+	Dark\nMode	الوضع\nالداكن
+	Dash	شرطة
+dash style	Dash	شرطة
+	Dash Dot	شرطة ونقطة
+	Dashed downward diagonal	قطري هابط متقطع
+	Dashed horizontal	أفقي متقطع
+	Dashed upward diagonal	قطري صاعد متقطع
+	Dashed vertical	عمودي متقطع
+	Dashes	شرطات
+	Date & Time	التاريخ والوقت
+	Date &\nTime	التاريخ\nوالوقت
+	Date and time	التاريخ والوقت
+	Decaying Wave	موجة متلاشية
+	Decimal	عشري
+	Decimal Tab	جدولة عشرية
+	Decorative Text	نص مزخرف
+	Decorative Text style {n}	نمط نص زخرفي {n}
+	Decrease List Level	إنقاص مستوى القائمة
+	Decrease {label}	إنقاص {label}
+	Default tab stops (in):	علامات الجدولة الافتراضية (بوصة):
+	Delay	تأخير
+	Delay:	التأخير:
+	Delete Columns	حذف الأعمدة
+	Delete Comment	حذف التعليق
+	Delete Guide	حذف الدليل
+	Delete Layout	حذف التخطيط
+	Delete Point	حذف النقطة
+	Delete Repeated Word	حذف الكلمة المكررة
+	Delete Rows	حذف الصفوف
+	Delete Segment	حذف المقطع
+	Delete Slide	حذف الشريحة
+	Delete Surrounding Text	حذف النص المحيط
+	Delete Table	حذف الجدول
+	Delete Text	حذف النص
+	Delete cropped areas of pictures	حذف المناطق المقتصّة من الصور
+	Demote	خفض المستوى
+	Design	التصميم
+	Design Ideas	أفكار التصميم
+	Design\nIdeas	أفكار\nالتصميم
+	Diagonal Down Border	حد قطري لأسفل
+	Diagonal Down Right	قطري لأسفل لليمين
+	Diagonal Up Border	حد قطري لأعلى
+	Diagonal Up Right	قطري لأعلى لليمين
+	Diagonal brick	طوب قطري
+	Diagonal cross	تقاطع قطري
+	Diagram	رسم تخطيطي
+	Diagram Design	تصميم الرسم التخطيطي
+	Diagram Styles	أنماط الرسم التخطيطي
+	Diagram items	عناصر الرسم التخطيطي
+	Diagram text	نص الرسم التخطيطي
+	Diamonds From Left	معيّنات من اليسار
+	Dictionary: {name}	القاموس: {name}
+	Disappear	اختفاء
+	Display drawing guides on screen	عرض أدلة الرسم على الشاشة
+	Display grid on screen	عرض الشبكة على الشاشة
+	Dissolve	ذوبان
+	Dissolve In	تلاشٍ منثور للظهور
+	Dissolve Out	تلاشٍ منثور للاختفاء
+	Distance from ground	المسافة عن الأرضية
+	Distribute Columns	توزيع الأعمدة
+	Distribute Horizontally	توزيع أفقي
+	Distribute Rows	توزيع الصفوف
+	Distribute Vertically	توزيع رأسي
+	Distributed	موزّع
+	Divot	نقرة غائرة
+	Dk edge	حافة داكنة
+	Do not Autofit	بلا احتواء تلقائي
+	Do not check spelling or grammar	عدم تدقيق الإملاء أو القواعد
+	Do you want to save the changes you made to {what}?	هل تريد حفظ التغييرات التي أجريتها على {what}؟
+	Do you want to save the changes you made to “{name}”?	هل تريد حفظ التغييرات التي أجريتها على «{name}»؟
+	Don't show on title slide	عدم الإظهار على شريحة العنوان
+	Doors	أبواب
+	Dotted diamond	معيّن منقط
+	Dotted grid	شبكة منقطة
+	Double	مزدوج
+	Double Left	مزدوج لليسار
+	Double Right	مزدوج لليمين
+	Doughnut	دائري مجوّف
+	Download the file	تنزيل الملف
+	Downward diagonal	قطري هابط
+	Drape	انسدال
+	Draw Table	رسم جدول
+	Drum Roll	قرع طبول
+	Duplicate Selected Slides	تكرار الشرائح المحددة
+	Duplicate Slide	تكرار الشريحة
+	Duration handle {n}	مقبض المدة {n}
+	Duration:	المدة:
+	Dynamic Content	محتوى ديناميكي
+	E-mail (96 ppi): minimise document size for sharing	البريد الإلكتروني (٩٦ نقطة في البوصة): تصغير حجم المستند للمشاركة
+	Edit Alt Text…	تحرير النص البديل…
+	Edit Data	تحرير البيانات
+	Edit Diagram Text	تحرير نص الرسم التخطيطي
+	Edit Header & Footer	تحرير الرأس والتذييل
+	Edit Photo Album…	تحرير ألبوم الصور…
+	Edit Points	تحرير النقاط
+	Edit SmartArt Text	تحرير نص SmartArt
+	Edit Text	تحرير النص
+	Edit the data: first row = series names, first column = categories.	حرّر البيانات: الصف الأول = أسماء السلاسل، والعمود الأول = الفئات.
+	Edit\nData	تحرير\nالبيانات
+	Edit\nShape	تحرير\nالشكل
+	Effect Options	خيارات التأثير
+	Effect\nOptions	خيارات\nالتأثير
+	Email Address	عنوان البريد الإلكتروني
+	Email address:	عنوان البريد الإلكتروني:
+	Ember	جمرة
+	Emphasis	توكيد
+	End	النهاية
+	End Review	إنهاء المراجعة
+	End Show	إنهاء العرض
+	End arrow	سهم النهاية
+	End of slide show	نهاية عرض الشرائح
+	End of slide show, click to exit.	انتهى عرض الشرائح، انقر للخروج.
+	End size	حجم النهاية
+	End trim (s):	اقتطاع النهاية (ث):
+	End\nReview	إنهاء\nالمراجعة
+	English (United Kingdom)	الإنجليزية (المملكة المتحدة)
+	English (United States)	الإنجليزية (الولايات المتحدة)
+	Enter a scheme name.	أدخل اسماً للنظام.
+	Enter a zoom percent	أدخل نسبة التكبير
+	Entrance	دخول
+	Equation	معادلة
+	Evening Talk	حديث المساء
+	Exactly	بالضبط
+	Exciting	مثير
+	Exit Edit Points	إنهاء تحرير النقاط
+	Export the presentation as:	تصدير العرض التقديمي بصيغة:
+	Exported {name}	تم تصدير {name}
+	Extra Large (1920 px wide)	كبير جداً (عرض ١٩٢٠ بكسل)
+	Eyedropper: click the slide (Esc cancels)	قطّارة الألوان: انقر على الشريحة (يلغي Esc)
+	Fade	تلاشي
+	Fade in (s):	تلاشي الدخول (ث):
+	Fade out (s):	تلاشي الخروج (ث):
+	Fall Over	سقوط
+	Ferris Wheel	عجلة دوارة
+	Field Notes	دفتر ميداني
+	Fill & Line	التعبئة والخط
+	Fill Color	لون التعبئة
+	Filled Radar	راداري معبّأ
+	Find what:	البحث عن:
+	Find whole words only	البحث عن الكلمات الكاملة فقط
+	First Column	العمود الأول
+	First Slide	الشريحة الأولى
+	First line	السطر الأول
+@plural	First {n} slide|First {n} slides	أول {n} شريحة|أول {n} شريحة|أول {n} شريحتين|أول {n} شرائح|أول {n} شريحة|أول {n} شريحة
+	Fit slide to current window	ملاءمة الشريحة للنافذة الحالية
+	Fit to Window	ملاءمة للنافذة
+	Fit to slide	ملاءمة للشريحة
+	Fit to\nWindow	ملاءمة\nللنافذة
+	Float In	طفو للداخل
+	Float Out	طفو للخارج
+	Flood	غمر
+	Fly In	طيران للداخل
+	Fly Out	طيران للخارج
+	Fly Through	طيران عبر
+	Follow Path	اتباع المسار
+	Follow the layout	اتباع التخطيط
+	Font Color	لون الخط
+	Font name	اسم الخط
+	Font size must be a number	يجب أن يكون حجم الخط رقماً
+	Font…	الخط…
+	Football	كرة قدم
+	Footer	التذييل
+	Footers	التذييلات
+	For rectangles and rounded rectangles	للمستطيلات والمستطيلات المستديرة الزوايا
+	Foreground	المقدمة
+	Format Background	تنسيق الخلفية
+	Format Background…	تنسيق الخلفية…
+	Format Painter	نسخ التنسيق
+	Format Painter (double-click to keep it on)	ناسخ التنسيق (انقر نقراً مزدوجاً لإبقائه مفعّلاً)
+	Format Shape	تنسيق الشكل
+	Format Shape…	تنسيق الشكل…
+	Format\nBackground	تنسيق\nالخلفية
+	Format\nPane	جزء\nالتنسيق
+	Forward 0.25 seconds	تقديم ٠٫٢٥ ثانية
+	Forward or Next	للأمام أو التالي
+	Fracture	تكسّر
+	Fragment	تجزئة
+	Frame Slides	وضع إطار للشرائح
+	Frame shape	شكل الإطار
+	Freeform	شكل حر
+	Freezing	تجمّد
+	French (France)	الفرنسية (فرنسا)
+	From Bottom	من الأسفل
+	From Bottom-Left	من أسفل اليسار
+	From Left	من اليسار
+	From Right	من اليمين
+	From Top	من الأعلى
+	From bottom left	من أسفل اليسار
+	From bottom right	من أسفل اليمين
+	From center	من الوسط
+	From slide:	من الشريحة:
+	From the top-left corner of the slide	من الزاوية العليا اليسرى للشريحة
+	From top left	من أعلى اليسار
+	From top right	من أعلى اليمين
+	From\nBeginning	من\nالبداية
+	From\nCurrent Slide	من\nالشريحة الحالية
+	Full Page Slides	شرائح بملء الصفحة
+	Funnel	قمع
+	Gallery	المعرض
+	Glitter	بريق
+	Go to	انتقال إلى
+	Go to slide	الانتقال إلى شريحة
+	Go to slide {n}	الانتقال إلى الشريحة {n}
+	Grab bag	متنوعات
+	Gradient Range - Accent 1	نطاق متدرج - لون التمييز ١
+	Gradient Range - Accent 2	نطاق متدرج - لون التمييز ٢
+	Gradient Range - Accent 3	نطاق متدرج - لون التمييز ٣
+	Gradient Range - Accent 4	نطاق متدرج - لون التمييز ٤
+	Gradient Range - Accent 5	نطاق متدرج - لون التمييز ٥
+	Gradient Range - Accent 6	نطاق متدرج - لون التمييز ٦
+	Gradient bar	شريط متدرج
+	Gradient fill	تعبئة متدرجة
+	Gradient stop {n}	نقطة التدرج {n}
+	Gradient stops	نقاط التدرّج
+	Gradient…	تدرج…
+	Grid Options	خيارات الشبكة
+	Grid Options…	خيارات الشبكة…
+	Grid and Guides	الشبكة والأدلة
+	Grid\nOptions	خيارات\nالشبكة
+	Gridlines	خطوط الشبكة
+	Group Objects	تجميع العناصر
+	Grow & Turn	تكبير ودوران
+	Grow/Shrink	تكبير/تصغير
+	HD (330 ppi): good quality for high-definition displays	عالي الدقة (٣٣٠ نقطة في البوصة): جودة جيدة للشاشات عالية الوضوح
+	Half	نصف
+	Handout Master	رئيسية النشرة
+	Handout Placeholders	العناصر النائبة للنشرة
+	Handout\nMaster	رئيسية\nالنشرة
+	Handouts (1 slide per page)	نشرات (شريحة واحدة في الصفحة)
+	Handouts (2 slides per page)	نشرات (شريحتان في الصفحة)
+	Handouts (3 slides per page)	نشرات (٣ شرائح في الصفحة)
+	Handouts (4 slides per page)	نشرات (٤ شرائح في الصفحة)
+	Handouts (6 slides per page)	نشرات (٦ شرائح في الصفحة)
+	Handouts (9 slides per page)	نشرات (٩ شرائح في الصفحة)
+	Hanging	معلّق
+	Harbor	المرفأ
+	Hard edge	حافة صلبة
+	Harsh	قاسٍ
+	Has animation or transition	تحتوي على حركة أو انتقال
+	Header &\nFooter	الرأس\nوالتذييل
+	Header Row	صف الرأس
+	Header and Footer	الرأس والتذييل
+	Header and Footer…	الرأس والتذييل…
+	Heading and body fonts for this presentation.	خطا العناوين والمتن لهذا العرض التقديمي.
+	Heading font	خط العناوين
+	Heading sample  {font}	عينة العنوان  {font}
+	Heading:	العنوان:
+	Heartbeat	نبض القلب
+	Heavy	ثقيل
+	Height (in):	الارتفاع (بوصة):
+	Height ({abbr}):	الارتفاع ({abbr}):
+	Hexagons From Top	سداسيات من الأعلى
+	Hidden slides	الشرائح المخفية
+	Hide Background Graphics	إخفاء رسومات الخلفية
+	Hide During Show	إخفاء أثناء العرض
+	Hide Slide	إخفاء الشريحة
+	Hide background graphics	إخفاء رسومات الخلفية
+	Hide\nSlide	إخفاء\nالشريحة
+	Hierarchy	تسلسل هرمي
+	Highlight click	تمييز النقر
+	Highlighter	قلم التمييز
+	Honeycomb	خلايا النحل
+	Horizontal (in):	أفقي (بوصة):
+	Horizontal Figure 8	شكل ثمانية أفقي
+	Horizontal brick	طوب أفقي
+	How would you describe this object and its context to someone who is blind or has low vision?	كيف تصف هذا العنصر وسياقه لشخص كفيف أو ضعيف البصر؟
+	Hyperlink to:	ارتباط تشعبي إلى:
+	Icons	الأيقونات
+	In	في
+	Include hidden slides	تضمين الشرائح المخفية
+	Increase List Level	زيادة مستوى القائمة
+	Increase {label}	زيادة {label}
+	Indent after text must be a number of inches	يجب أن تكون المسافة البادئة بعد النص عدداً من البوصات
+	Indent before text must be a number of inches	يجب أن تكون المسافة البادئة قبل النص عدداً من البوصات
+	Indentation	المسافات البادئة
+	Information	معلومات
+	Ink to Math	تحويل الحبر إلى معادلة
+	Ink to Math (coming soon)	تحويل الحبر إلى معادلة (قريباً)
+	Ink to Shape	تحويل الحبر إلى شكل
+	Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	تحويل الحبر إلى أشكال: يحوّل الخطوط والمستطيلات والأشكال البيضوية والمثلثات المرسومة إلى أشكال
+	Ink to Text	تحويل الحبر إلى نص
+	Ink to Text (coming soon)	تحويل الحبر إلى نص (قريباً)
+	Ink to\nMath	تحويل الحبر\nإلى رياضيات
+	Ink to\nShape	تحويل الحبر\nإلى شكل
+	Ink to\nText	الحبر إلى\nنص
+	Inner	الداخلية
+	Insert Above	إدراج أعلى
+	Insert Below	إدراج أسفل
+	Insert Hyperlink	إدراج ارتباط تشعبي
+	Insert Layout	إدراج تخطيط
+	Insert Left	إدراج إلى اليسار
+	Insert Picture	إدراج صورة
+	Insert Picture in Diagram	إدراج صورة في الرسم التخطيطي
+	Insert Picture in Diagram…	إدراج صورة في الرسم التخطيطي…
+	Insert Picture in SmartArt	إدراج صورة في SmartArt
+	Insert Picture in SmartArt…	إدراج صورة في SmartArt…
+	Insert Placeholder	إدراج عنصر نائب
+	Insert Right	إدراج إلى اليمين
+	Insert Synonym	إدراج مرادف
+	Insert Table	إدراج جدول
+	Insert Table…	إدراج جدول…
+	Insert picture from file…	إدراج صورة من ملف…
+	Insert slides from {name} after the current slide:	إدراج شرائح من {name} بعد الشريحة الحالية:
+	Insert\nAbove	إدراج\nأعلى
+	Insert\nBelow	إدراج\nأسفل
+	Insert\nLayout	إدراج\nتخطيط
+	Insert\nLeft	إدراج\nإلى اليسار
+	Insert\nPlaceholder	إدراج\nعنصر نائب
+	Insert\nRight	إدراج\nإلى اليمين
+@plural	Inserted {n} slide|Inserted {n} slides	أُدرجت {n} شريحة|أُدرجت {n} شريحة|أُدرجت {n} شريحتان|أُدرجت {n} شرائح|أُدرجت {n} شريحة|أُدرجت {n} شريحة
+	Insert…	إدراج…
+	Inset	غائر
+	Inside Borders	الحدود الداخلية
+	Inside Horizontal Border	الحد الأفقي الداخلي
+	Inside Vertical Border	الحد العمودي الداخلي
+	Inspect Presentation	فحص العرض التقديمي
+	Intense Effect	تأثير قوي
+	Interface language:	لغة الواجهة:
+	Interface size	حجم الواجهة
+	Isometric bottom down	متساوي القياس لأسفل من القاعدة
+	Isometric bottom up	متساوي القياس لأعلى من القاعدة
+	Isometric left down	متساوي القياس لأسفل من اليسار
+	Isometric left up	متساوي القياس لأعلى من اليسار
+	Isometric right down	متساوي القياس لأسفل من اليمين
+	Isometric right up	متساوي القياس لأعلى من اليمين
+	Isometric top down	متساوي القياس لأسفل من الأعلى
+	Isometric top up	متساوي القياس لأعلى من الأعلى
+	JPEG Picture (*.jpg)	صورة JPEG ‏(*.jpg)
+	JPEG image (current slide)	صورة JPEG (الشريحة الحالية)
+	JPEG images (all slides)	صور JPEG (كل الشرائح)
+	Join our community on Discord	انضم إلى مجتمعنا على Discord
+	Join the Waraq community on Discord	انضم إلى مجتمع ورق على Discord
+	Join type	نوع الوصل
+	Justify low	ضبط منخفض
+	Keep Source Formatting	الاحتفاظ بتنسيق المصدر
+	Keep Text Only	الاحتفاظ بالنص فقط
+	Keep mouse cursor visible	إبقاء مؤشر الماوس ظاهراً
+	Keep source formatting	الاحتفاظ بتنسيق المصدر
+	Keeps the layout, fonts and pictures	يحافظ على التخطيط والخطوط والصور
+	Landscape Orientation	اتجاه أفقي
+	Language for All Text	اللغة لكل النص
+	Large (1280 px wide)	كبير (عرض ١٢٨٠ بكسل)
+	Large checkerboard	رقعة شطرنج كبيرة
+	Large confetti	قصاصات ملونة كبيرة
+	Large grid	شبكة كبيرة
+	Laser	ليزر
+	Last Column	العمود الأخير
+	Last Slide	الشريحة الأخيرة
+	Last Slide Viewed	آخر شريحة معروضة
+	Layout Placeholders	العناصر النائبة للتخطيط
+	Layouts	التخطيطات
+	Learn\nMore	معرفة\nالمزيد
+	Leave the slide background out: only what is on the slide is drawn	استبعاد خلفية الشريحة: يُرسم ما على الشريحة فقط
+	Left Border	الحد الأيسر
+	Left Tab	جدولة يسرى
+	Legacy wireframe	إطار سلكي قديم
+	Less Brightness	سطوع أقل
+	Less Contrast	تباين أقل
+	Lesson	درس
+	Light downward diagonal	قطري هابط فاتح
+	Light horizontal	أفقي فاتح
+	Light upward diagonal	قطري صاعد فاتح
+	Light vertical	عمودي فاتح
+	Light/Dark appearance	المظهر الفاتح/الداكن
+	Line Color	لون الخط
+	Line Spacing	تباعد الأسطر
+	Line Spacing Options…	خيارات تباعد الأسطر…
+	Line spacing must be a number	يجب أن يكون تباعد الأسطر رقماً
+	Line with Markers	خطي مع علامات
+	Link…	ارتباط…
+	Lock aspect ratio	تأمين نسبة العرض إلى الارتفاع
+	Long Dash	شرطة طويلة
+	Long Dash Dot	شرطة طويلة ونقطة
+	Loop Until Next Sound	تكرار حتى الصوت التالي
+	Loop continuously until 'Esc'	تكرار متواصل حتى الضغط على 'Esc'
+	Loop de Loop	حلقة دائرية
+	Loop forever	تكرار دائم
+	Loop until Stopped	تكرار حتى الإيقاف
+	Loops	الحلقات
+	Loose	متباعد
+	MIT OR Apache-2.0 · © 2026 Waraq Team and the SlidesWaraq contributors	MIT OR Apache-2.0 · © 2026 فريق ورق والمساهمون في عروض ورق
+	Manage Presentation	إدارة العرض التقديمي
+	Map	خريطة
+	Margins (pt)	الهوامش (نقطة)
+	Mark all text in the presentation as:	تعيين لغة كل النص في العرض التقديمي على:
+	Mark as decorative	وضع علامة كزخرفي
+	Mark selected text as:	وضع علامة على النص المحدد كـ:
+	Masters	الشرائح الرئيسية
+	Match case	مطابقة حالة الأحرف
+	Match {n} of {total} on slide {slide} (notes).	التطابق {n} من {total} في الشريحة {slide} (الملاحظات).
+	Match {n} of {total} on slide {slide}.	التطابق {n} من {total} في الشريحة {slide}.
+	Maximize content (else ensure fit)	تكبير المحتوى (وإلا فضمان الملاءمة)
+	Meadow	المرج
+	Measurement units	وحدات القياس
+	Measurement units:	وحدات القياس:
+	Media	وسائل الإعلام
+	Media control	عناصر التحكم بالوسائط
+	Media position	موضع الوسائط
+	Medium (960 px wide)	متوسط (عرض ٩٦٠ بكسل)
+	Merge Shapes	دمج الأشكال
+	Merge\nCells	دمج\nالخلايا
+	Merge\nShapes	دمج\nالأشكال
+	Metal	Metal
+	Mirror type	نوع الانعكاس
+	Missing alternative text	نص بديل مفقود
+	Missing slide title	عنوان شريحة مفقود
+	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	تُسرد أسماء الشهور وصباحاً/مساءً بالإنجليزية. وتسرد اللغات الأخرى التاريخ الرقمي ونظام ٢٤ ساعة.
+	More Brightness	سطوع أكثر
+	More Colors… #	ألوان أكثر… #
+	More Columns…	أعمدة إضافية…
+	More Contrast	تباين أكثر
+	More presentations	عروض تقديمية أخرى
+	More templates	قوالب أخرى
+	More themes	سمات أخرى
+	Morning	الصباح
+	Morph	تحوّل
+	Motion Paths	مسارات الحركة
+	Mouse Click	النقر بالماوس
+	Mouse Over	مرور الماوس
+	Move Guide	نقل الدليل
+	Move Handle	نقل المقبض
+	Move Point	نقل النقطة
+	Move Section	نقل المقطع
+	Move Section Down	نقل المقطع لأسفل
+	Move Section Up	نقل المقطع لأعلى
+	Move Slide	نقل الشريحة
+	Multiple	متعدد
+	Mute	كتم الصوت
+	Narrow	ضيق
+	Narrow horizontal	أفقي ضيق
+	Narrow vertical	عمودي ضيق
+	Neutron	نيوترون
+	New Comment	تعليق جديد
+	New Photo Album…	ألبوم صور جديد…
+	New Presentation	عرض تقديمي جديد
+	New Slide	شريحة جديدة
+	New Slide (⇧⌘N)	شريحة جديدة (⇧⌘N)
+	New Text Box	مربع نص جديد
+	New Window needs a slide	«نافذة جديدة» تحتاج إلى شريحة
+	New Window needs an open presentation	«نافذة جديدة» تحتاج إلى عرض تقديمي مفتوح
+	New show name:	اسم العرض الجديد:
+	New\nComment	تعليق\nجديد
+	New\nSlide	شريحة\nجديدة
+	New\nWindow	نافذة\nجديدة
+	Next Slide	الشريحة التالية
+	Next ▶	التالي ◀
+	No Border	بلا حدود
+	No Fill	بلا تعبئة
+	No Glow	بلا توهج
+	No Outline	بلا حد خارجي
+	No Recolor	بلا إعادة تلوين
+	No Reflection	بلا انعكاس
+	No Shadow	بلا ظل
+	No Soft Edges	بلا حواف ناعمة
+	No Transform	بلا تحويل
+	No accessibility issues found. People with disabilities should not have difficulty reading this document.	لم تُكتشف مشكلات في إمكانية الوصول. لن يواجه ذوو الإعاقة صعوبة في قراءة هذا المستند.
+	No comments.	لا توجد تعليقات.
+	No contributor data was built into this copy.	لم تُضمَّن بيانات المساهمين في هذه النسخة.
+	No differences left.	لم تتبقَّ اختلافات.
+	No fill	بلا تعبئة
+	No glow	بلا توهج
+	No icons match.	لا توجد رموز مطابقة.
+	No line	بلا خط
+	No model credits were built into this copy.	لم تُضمَّن بيانات النماذج في هذه النسخة.
+	No notes.	لا توجد ملاحظات.
+	No pictures yet	لا توجد صور بعد
+	No presentation is open.	لا يوجد عرض تقديمي مفتوح.
+	No recent presentations match “{query}”.	لا توجد عروض تقديمية حديثة تطابق «{query}».
+	No slides.	لا توجد شرائح.
+	No soft edges	بلا حواف ناعمة
+	No synonyms for "{word}".	لا توجد مرادفات لكلمة "{word}".
+	No themes or templates match “{query}”.	لا توجد سمات أو قوالب تطابق «{query}».
+	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	لا يوجد قاموس مثبت للغة {lang}، لذا لا تُكتشف إلا الأخطاء الشائعة. ضع زوج ملفات Hunspell ‏.aff/.dic في {folder}.
+	Nocturne	ليلية
+	Not a copy of this presentation: slides are matched by position.	ليس نسخة من هذا العرض التقديمي: تُطابَق الشرائح حسب موضعها.
+	Not saved yet	لم يُحفظ بعد
+	Notes	الملاحظات
+	Notes Master	رئيسية الملاحظات
+	Notes Page	صفحة الملاحظات
+	Notes Pages	صفحات الملاحظات
+	Notes Placeholders	العناصر النائبة للملاحظات
+	Notes\nMaster	رئيسية\nالملاحظات
+	Notes\nPage	صفحة\nالملاحظات
+	Nothing to print: every slide in the range is hidden.	لا شيء للطباعة: كل الشرائح في النطاق مخفية.
+	Nudge	دفع بسيط
+	Number must be a whole number from 1 to 16	يجب أن يكون العدد صحيحاً من ١ إلى ١٦
+	Number of columns:	عدد الأعمدة:
+	Number of rows:	عدد الصفوف:
+	Number:	العدد:
+	Numbered	مرقّم
+	Numbering	الترقيم
+	Object Color	لون الكائن
+	Objects	الكائنات
+	Oblique bottom left	مائل إلى أسفل اليسار
+	Oblique bottom right	مائل إلى أسفل اليمين
+	Oblique top left	مائل إلى أعلى اليسار
+	Oblique top right	مائل إلى أعلى اليمين
+	Offset X	الإزاحة الأفقية
+	Offset Y	الإزاحة العمودية
+	Offset bottom	الإزاحة من الأسفل
+	Offset left	الإزاحة من اليسار
+	Offset right	الإزاحة من اليمين
+	Offset top	الإزاحة من الأعلى
+	On Click	عند النقر
+	On Click of {name}	عند النقر على {name}
+	On Click of… (none)	عند النقر على… (لا شيء)
+	On Mouse Click	عند النقر بالماوس
+	Open Arrow	سهم مفتوح
+	Open Dialog	فتح مربع الحوار
+	Open Path	مسار مفتوح
+	Open a presentation from a folder (Ctrl+O)	فتح عرض تقديمي من مجلد (Ctrl+O)
+	Open another window on this presentation	فتح نافذة أخرى لهذا العرض التقديمي
+	Open file location	فتح موقع الملف
+	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	مفتوح المصدر برخصة MIT OR Apache-2.0. لا صلة له بشركة Microsoft.
+	Opened the presentation as a PDF to print	فُتح العرض التقديمي بصيغة PDF للطباعة
+	Opening {name}…	جارٍ فتح {name}…
+	Opens in PowerPoint and other presentation apps	يُفتح في PowerPoint وتطبيقات العروض التقديمية الأخرى
+	Opens on any device with a PDF viewer	يُفتح على أي جهاز به عارض PDF
+	Orbit	تدوير مداري
+	Order Objects	ترتيب العناصر
+	Ordinals (1st) with superscript	الأعداد الترتيبية (1st) بحروف مرتفعة
+	Origami	أوريغامي
+	Orthographic front	إسقاط متعامد أمامي
+	Other Sound…	صوت آخر…
+	Out	خارج
+	Outer	الخارجي
+	Outline (*.txt)	مخطط تفصيلي (*.txt)
+	Outline (.txt)	مخطط تفصيلي (.txt)
+	Outline View	عرض المخطط التفصيلي
+	Outline/RTF (*.rtf)	مخطط تفصيلي/RTF ‏(*.rtf)
+	Outline/RTF (.rtf)	مخطط تفصيلي/RTF ‏(.rtf)
+	Outline\nView	عرض المخطط\nالتفصيلي
+	Outlined diamond	معيّن محدد الإطار
+	Outside Borders	الحدود الخارجية
+	Oval ends	طرفان بيضويان
+	PDF (*.pdf)	PDF ‏(*.pdf)
+	PDF document (.pdf)	مستند PDF ‏(.pdf)
+	PNG Picture (*.png)	صورة PNG ‏(*.png)
+	PNG images (all slides)	صور PNG (كل الشرائح)
+	PNG images (current slide)	صور PNG (الشريحة الحالية)
+	Page Curl	طي الصفحة
+	Page Number	رقم الصفحة
+	Page Setup…	إعداد الصفحة…
+	Pan	عموم
+	Pane	جزء
+	Paper size	حجم الورق
+	Paragraph…	فقرة…
+	Parallelogram	متوازي أضلاع
+	Particles Out	جسيمات للخارج
+	Pass pictures to insert.photoAlbum	مرّر الصور إلى insert.photoAlbum
+	Paste (⌘V)	لصق (⌘V)
+	Paste Formatting	لصق التنسيق
+	Paste Special…	لصق خاص…
+	Paste and Match Formatting	لصق مع مطابقة التنسيق
+	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	الصق مخططاً تفصيلياً أو اكتبه. تصبح الأسطر غير المسبوقة بمسافة عناوين شرائح، وتصبح الأسطر المسبوقة بعلامة جدولة نقاطاً.
+	Pattern fill	تعبئة بنقش
+	Pause animated GIF	إيقاف GIF المتحركة مؤقتاً
+	Peanut	فول سوداني
+	Peek In	إطلالة للداخل
+	Peek Out	إطلالة للخارج
+	Peel Off	تقشير
+	Pen Color	لون القلم
+	Pen Style	نمط القلم
+	Pen Weight	سمك القلم
+	Percent:	النسبة المئوية:
+	Perspective above	منظور من الأعلى
+	Perspective above left facing	منظور من الأعلى متجه لليسار
+	Perspective above right facing	منظور من الأعلى متجه لليمين
+	Perspective below	منظور من الأسفل
+	Perspective contrasting left facing	منظور متباين متجه لليسار
+	Perspective contrasting right facing	منظور متباين متجه لليمين
+	Perspective front	منظور أمامي
+	Perspective heroic extreme left facing	منظور بارز متطرف متجه لليسار
+	Perspective heroic extreme right facing	منظور بارز متطرف متجه لليمين
+	Perspective heroic left facing	منظور بارز متجه لليسار
+	Perspective heroic right facing	منظور بارز متجه لليمين
+	Perspective left	منظور يسار
+	Perspective relaxed	منظور مسترخٍ
+	Perspective relaxed moderately	منظور مسترخٍ باعتدال
+	Perspective right	منظور يمين
+	Photo Album	ألبوم الصور
+	Photo Album options	خيارات ألبوم الصور
+	Photo Album…	ألبوم الصور…
+	Photo\nAlbum	ألبوم\nالصور
+	Pick a design for this slide. Ideas are generated on your device.	اختر تصميماً لهذه الشريحة. تُنشأ الأفكار على جهازك.
+	Pick a graphic; type one item per line.	اختر رسماً؛ واكتب عنصراً واحداً في كل سطر.
+	Picture	صورة
+	Picture (PNG)	صورة (PNG)
+	Picture Border	حد الصورة
+	Picture Format	تنسيق الصورة
+	Picture Styles	أنماط الصور
+	Picture from File…	صورة من ملف…
+	Picture layout	تخطيط الصور
+	Picture or texture fill	تعبئة بصورة أو مادة
+	Picture source	مصدر الصورة
+	Pictures	الصور
+	Pictures are already at or below that resolution	دقة الصور مساوية لهذه الدقة أو أقل منها بالفعل
+	Pictures in album	الصور في الألبوم
+	Pie	دائري
+	Pitch	درجة الصوت
+	Plan\nBuild\nLaunch	خطّط\nابنِ\nأطلق
+	Plastic	بلاستيك
+	Play Across Slides	التشغيل عبر الشرائح
+	Play Full Screen	التشغيل بملء الشاشة
+	Play Narrations	تشغيل السرد الصوتي
+	Play animated GIF	تشغيل GIF المتحركة
+	Play from Current Slide	التشغيل من الشريحة الحالية
+	Play from Start	التشغيل من البداية
+	Play from\nCurrent Slide	التشغيل من\nالشريحة الحالية
+	Play from\nStart	التشغيل من\nالبداية
+	Play or pause media	تشغيل الوسائط أو إيقافها مؤقتاً
+	Play the shape's media	تشغيل وسائط الشكل
+	Play this slide's animations on the canvas	تشغيل حركات هذه الشريحة على لوحة العمل
+	Play this slide's transition	تشغيل انتقال هذه الشريحة
+	Playback	التشغيل
+	Plus	علامة زائد
+	Point Type	نوع النقطة
+	Polished	مصقول
+	Portrait Orientation	اتجاه عمودي
+	Position Objects	تحديد مواضع العناصر
+	Position and Size	الموضع والحجم
+	Post	نشر
+	Poster Frame	إطار الملصق
+	Powder	مسحوق
+	PowerPoint Presentation (*.pptx)	عرض PowerPoint التقديمي (*.pptx)
+	PowerPoint Presentation (.pptx)	عرض PowerPoint التقديمي (.pptx)
+	Present	تقديم
+	Presentation Views	طرق عرض العرض التقديمي
+	Presentations	العروض التقديمية
+	Presentations and slide shows, rebuilt from scratch in pure Rust.	العروض التقديمية وعروض الشرائح، مبنية من الصفر بلغة Rust خالصة.
+	Presentations you open show up here. Use Open to browse for one.	تظهر هنا العروض التقديمية التي تفتحها. استخدم «فتح» للبحث عن عرض.
+	Presented by a speaker (full screen)	يقدّمه متحدث (ملء الشاشة)
+	Presenter View	طريقة عرض المقدِّم
+	Presenter View — SlidesWaraq	طريقة عرض المقدِّم — عروض ورق
+	Presenter\nView	عرض\nالمقدِّم
+	Preset gradients	تدرّجات جاهزة
+	Prestige	وجاهة
+	Preview Animations	معاينة الحركات
+	Previewing animations	تجري معاينة الحركات
+	Previous Slide	الشريحة السابقة
+	Print (220 ppi): excellent quality on most printers and screens	طباعة (٢٢٠ نقطة في البوصة): جودة ممتازة على معظم الطابعات والشاشات
+	Print All Slides	طباعة كل الشرائح
+	Print Current Slide	طباعة الشريحة الحالية
+	Print Hidden Slides	طباعة الشرائح المخفية
+	Print layout	تخطيط الطباعة
+	Print layout:	تخطيط الطباعة:
+	Print range	نطاق الطباعة
+	Print them for your audience	اطبعها لجمهورك
+	Product Information	معلومات المنتج
+	Program:	البرنامج:
+	Promote	رفع المستوى
+	Pulse	نبض
+	Push	دفع (Push)
+	Put a picture in the selected node's picture placeholder	ضع صورة في العنصر النائب للصورة في العقدة المحددة
+	Quarterly	ربع سنوي
+	Quick Access Toolbar	شريط أدوات الوصول السريع
+	Quick Styles	أنماط سريعة
+	Quick\nStyles	أنماط\nسريعة
+	Radar	راداري
+	Random Bars	أشرطة عشوائية
+	Reading View	طريقة عرض القراءة
+	Reading the file: {seconds} s	قراءة الملف: {seconds} ث
+	Reading\nView	عرض\nالقراءة
+	Recolor	إعادة تلوين
+	Record	سجل
+	Recording narration needs audio capture (coming soon)	تسجيل السرد يحتاج إلى التقاط الصوت (قريباً)
+	Recover Unsaved Presentations	استرداد العروض التقديمية غير المحفوظة
+	Red Pen	قلم أحمر
+	Reflection	انعكاس
+	Regroup	إعادة التجميع
+	Rehearse\nTimings	التمرّن على\nالتوقيت
+	Reject	رفض
+	Reject All ({n})	رفض الكل ({n})
+	Relaxed inset	غائر مسترخٍ
+	Remove All Animations	إزالة كل الحركات
+	Remove All Sections	إزالة كل المقاطع
+	Remove Animation	إزالة الحركة
+	Remove Less (tighter)	إزالة أقل (أضيق)
+	Remove More (looser)	إزالة أكثر (أوسع)
+	Remove Section	إزالة المقطع
+	Remove Section & Slides	إزالة المقطع والشرائح
+	Remove Section && Slides	إزالة المقطع && الشرائح
+	Remove Shape	إزالة الشكل
+	Remove bullets and numbering	إزالة التعداد النقطي والرقمي
+	Remove from Quick Access Toolbar	إزالة من شريط أدوات الوصول السريع
+	Remove from Recent	إزالة من الأخيرة
+	Remove stop	إزالة نقطة التوقف
+	Remove the picture style	إزالة نمط الصورة
+	Remove\nBackground	إزالة\nالخلفية
+	Rename Layout	إعادة تسمية التخطيط
+	Rename Section	إعادة تسمية المقطع
+	Rename Section…	إعادة تسمية المقطع…
+	Rename Slide	إعادة تسمية الشريحة
+	Reopen	إعادة الفتح
+	Reorder Animation	إعادة ترتيب الحركة
+	Reorder Objects	إعادة ترتيب العناصر
+	Repeated word	كلمة مكررة
+	Replace All	استبدال الكل
+	Replace Font	استبدال الخط
+	Replace Fonts	استبدال الخطوط
+	Replace Fonts…	استبدال الخطوط…
+	Replace fractions (1/2) with fraction characters (½)	استبدال الكسور (1/2) برموز الكسور (½)
+	Replace straight quotes with smart quotes	استبدال علامات الاقتباس المستقيمة بعلامات منحنية
+	Replace text as you type	استبدال النص أثناء الكتابة
+	Replace with:	الاستبدال بـ:
+@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	استُبدل {n} موضع.|استُبدل {n} موضع.|استُبدل {n} موضعان.|استُبدلت {n} مواضع.|استُبدل {n} موضعاً.|استُبدل {n} موضع.
+	Replaced “{font}” with “{replacement}”.	حلّ «{replacement}» محل «{font}».
+	Replace…	استبدال…
+	Reply…	رد…
+	Rescan Installed Fonts	إعادة فحص الخطوط المثبتة
+	Reset 3-D	إعادة تعيين الأبعاد الثلاثية
+	Reset Background	إعادة تعيين الخلفية
+	Reset Crop	إعادة تعيين الاقتصاص
+	Reset Effects	إعادة تعيين التأثيرات
+	Reset Picture	إعادة تعيين الصورة
+	Reset Slide	إعادة تعيين الشريحة
+	Reset Slide Background	إعادة تعيين خلفية الشريحة
+	Reset Style	إعادة تعيين النمط
+	Reset to Defaults	إعادة تعيين إلى الافتراضيات
+	Resize shape to fit text	تغيير حجم الشكل لاحتواء النص
+	Resolve	حل
+	Resolve Thread	إنهاء سلسلة التعليقات
+	Return	العودة
+	Return to the audience window to resume the connection.	عُد إلى نافذة الجمهور لاستئناف الاتصال.
+	Reuse Slides	إعادة استخدام الشرائح
+	Reuse Slides (Keep Source Formatting)…	إعادة استخدام الشرائح (الاحتفاظ بتنسيق المصدر)…
+	Reuse Slides needs the desktop app	إعادة استخدام الشرائح تحتاج إلى تطبيق سطح المكتب
+	Reuse Slides…	إعادة استخدام الشرائح…
+	Reveal	إظهار
+	Revisions	المراجعات
+	Rewind after Playing	الترجيع بعد التشغيل
+	Ribbon Tab	علامة تبويب الشريط
+	Riblet	مضلّع
+	Right Border	الحد الأيمن
+	Right Tab	جدولة يمنى
+	Right Triangle	مثلث قائم الزاوية
+	Right-click any ribbon button to add it.	انقر بالزر الأيمن على أي زر في الشريط لإضافته.
+	Right-to-Left Text Direction	اتجاه النص من اليمين لليسار
+	Ripple	تموج
+	Rise Up	ارتفاع
+	Rotate Left	استدارة لليسار
+	Rotate Left 90°	تدوير 90° لليسار
+	Rotate Right	استدارة لليمين
+	Rotate Right 90°	تدوير 90° لليمين
+	Rotate all text 270°	تدوير النص كله 270°
+	Rotate all text 90°	تدوير النص كله 90°
+	Rotate with shape	التدوير مع الشكل
+	Rotation (°):	الاستدارة (°):
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	الاستدارة {rot}°، السطوع {brightness}، التباين {contrast}
+	Round Dot	نقطة مستديرة
+	Rounded	مستدير
+	Run program:	تشغيل برنامج:
+	S Curve 1	منحنى S رقم ١
+	S Curve 2	منحنى S رقم ٢
+	Sample deck: Northern Lights	عرض نموذجي: الأضواء الشمالية
+	Saturation {pct}	التشبع {pct}
+	Saturation {pct}%	التشبع {pct}٪
+	Save as type	حفظ بنوع
+	Save to the page	الحفظ في الصفحة
+	Saved {name}	تم حفظ {name}
+	Saving a copy needs a file picker, which this window doesn't have.	حفظ نسخة يحتاج إلى منتقي ملفات، وهو غير متوفر في هذه النافذة.
+	Scale Height	ارتفاع المقياس
+	Scale Width	عرض المقياس
+	Scale X	المقياس الأفقي
+	Scale Y	المقياس العمودي
+	Scale height	مقياس الارتفاع
+	Scale height (%):	مقياس الارتفاع (٪):
+	Scale width	مقياس العرض
+	Scale width (%):	مقياس العرض (٪):
+	Scatter	مبعثر
+	Scheme name	اسم النظام
+	ScreenTip:	تلميح الشاشة:
+	Screenshot	لقطة شاشة
+	Screenshot (not available yet)	لقطة شاشة (غير متاحة بعد)
+	Scroll ribbon left	تمرير الشريط لليسار
+	Scroll ribbon right	تمرير الشريط لليمين
+	Search commands (⇧⌘P)	البحث في الأوامر (⇧⌘P)
+	Search commands…	البحث في الأوامر…
+	Search for a file	البحث عن ملف
+	Search for a word	البحث عن كلمة
+	Search for themes and templates	البحث عن سمات وقوالب
+	Search icons	البحث عن أيقونات
+	Seconds per slide:	الثواني لكل شريحة:
+	Seconds per slide: enter {min} to {max}	الثواني لكل شريحة: أدخل من {min} إلى {max}
+	Section	مقطع
+	Section Zoom	تكبير/تصغير المقطع
+	Segment Type	نوع المقطع
+	Select None	إلغاء التحديد
+	Select a Diagram graphic to edit its text.	حدد رسماً تخطيطياً لتحرير نصه.
+	Select a SmartArt graphic to edit its text.	حدد رسم SmartArt لتحرير نصه.
+	Select a chart first.	حدد مخططاً أولاً.
+	Select a picture to rotate it or change brightness and contrast	حدد صورة لتدويرها أو لتغيير السطوع والتباين
+	Select a shape to format it.	حدد شكلاً لتنسيقه.
+	Select a word on the slide, or type one above.	حدد كلمة على الشريحة، أو اكتب واحدة أعلاه.
+	Select an object on the slide and add an animation from the Animations tab.	حدد عنصراً على الشريحة وأضف حركة من علامة التبويب «الحركات».
+	Selected text	النص المحدد
+	Selection Pane	جزء التحديد
+	Selection Pane…	جزء التحديد…
+	Selection\nPane	جزء\nالتحديد
+	Send\nBackward	إرسال\nللخلف
+	Sentence case.	حالة الجملة.
+	Set Text	تعيين النص
+	Set Transparent Color	تعيين اللون الشفاف
+	Set Transparent Color: click the colour in the picture (Esc cancels)	تعيين اللون الشفاف: انقر على اللون في الصورة (يلغي Esc)
+	Set Up Show…	إعداد العرض…
+	Set Up Slide Show	إعداد عرض الشرائح
+	Set Up Slide Show…	إعداد عرض الشرائح…
+	Set Up\nSlide Show	إعداد\nعرض الشرائح
+	Set Zoom	تعيين التكبير
+	Set as Default Shape	تعيين كشكل افتراضي
+	Several slides on each page of a PDF	عدة شرائح في كل صفحة من ملف PDF
+	Shading	التظليل
+	Shape Fill	تعبئة الشكل
+	Shape Format	تنسيق الشكل
+	Shape Outline	حد الشكل الخارجي
+	Shape\nStyles	أنماط\nالأشكال
+	Show Media Controls	إظهار عناصر التحكم بالوسائط
+	Show Slide	إظهار الشريحة
+	Show smart guides	إظهار الأدلة الذكية
+	Show type	نوع العرض
+	Show without animation	العرض بلا حركة
+	Show without narration	العرض بلا سرد صوتي
+	Show/Hide	إظهار/إخفاء
+	Show\nComments	إظهار\nالتعليقات
+	Shred	تمزيق
+	Shrink & Turn	تصغير ودوران
+	Shrink text on overflow	تصغير النص عند التجاوز
+	Simple Fill	تعبئة بسيطة
+	Simple, white	بسيط، أبيض
+	Sine Wave	موجة جيبية
+	Single	مفرد
+	Single Left	مفرد لليسار
+	Single Right	مفرد لليمين
+	Sink Down	غوص لأسفل
+	Size & Properties	الحجم والخصائص
+	Size (% of text):	الحجم (٪ من النص):
+	Size and Position	الحجم والموضع
+	Size and Position…	الحجم والموضع…
+	Slate	أردوازي
+	Slide	انزلاق (Slide)
+	Slide Image	صورة الشريحة
+	Slide Master	الشريحة الرئيسية
+	Slide Number	رقم الشريحة
+	Slide Show	عرض الشرائح
+	Slide Size	حجم الشريحة
+	Slide Sorter	فارز الشرائح
+	Slide Zoom	تكبير/تصغير الشريحة
+	Slide background fill	تعبئة خلفية الشريحة
+	Slide inserted after {slide}	أُدرجت الشريحة بعد {slide}
+	Slide number	رقم الشريحة
+	Slide show	عرض الشرائح
+	Slide text	نص الشريحة
+	Slide timings recorded.	سُجّلت توقيتات الشرائح.
+	Slide title	عنوان الشريحة
+	Slide {number}	الشريحة {number}
+	Slide {n}	الشريحة {n}
+	Slide {n} of {N}	الشريحة {n} من {N}
+	Slide {n} of {total}	الشريحة {n} من {total}
+	Slide {n}: {issue}	الشريحة {n}: {issue}
+	Slide {n}: {issue} — {name}	الشريحة {n}: {issue} — {name}
+	Slide {n}: “{word}”	الشريحة {n}: «{word}»
+	Slide {slide}   Total {total}	الشريحة {slide}   الإجمالي {total}
+	Slide {slide} changed	تغيّرت الشريحة {slide}
+	Slide {slide} deleted	حُذفت الشريحة {slide}
+	Slide {slide} of {count}	الشريحة {slide} من {count}
+	Slide\nMaster	الشريحة\nالرئيسية
+	Slide\nNumber	رقم\nالشريحة
+	Slide\nSize	حجم\nالشريحة
+	Slide\nSorter	فارز\nالشرائح
+	Slides	الشرائح
+	Slides (e.g. 1,3,5):	الشرائح (مثال: 1,3,5):
+	Slides Per\nPage: {n}	الشرائح في\nالصفحة: {n}
+	Slides from Outline	شرائح من مخطط تفصيلي
+	Slides from Outline…	شرائح من مخطط تفصيلي…
+	Slides per page	الشرائح في الصفحة
+	Slides sized for:	حجم الشرائح مخصص لـ:
+	Slides:	الشرائح:
+	Slides: choose a range from 1 to {n}	الشرائح: اختر نطاقاً من ١ إلى {n}
+	SlidesWaraq Presentation (*.slideswaraq)	عرض تقديمي من عروض ورق (*.slideswaraq)
+	SlidesWaraq can't export “{format}”	لا يمكن لعروض ورق التصدير بصيغة «{format}»
+	SlidesWaraq can't find “{text}”.	لم تعثر عروض ورق على «{text}».
+	SlidesWaraq has no accounts: there is nothing to sign in to, and your presentations stay on your device.	لا توجد حسابات في عروض ورق: لا حاجة إلى تسجيل الدخول، وتبقى عروضك على جهازك.
+	SlidesWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	تطبع عروض ورق عبر ملف PDF: يُنزَّل الملف جاهزاً للطباعة من المتصفح أو عارض PDF.
+	SlidesWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	تطبع عروض ورق عبر ملف PDF: يُفتح في عارض PDF لديك حيث تختار الطابعة.
+	SlidesWaraq's own format: everything is kept	صيغة عروض ورق الأصلية: يُحفظ فيها كل شيء
+	Slide…	شريحة…
+	Slope	المنحدر
+	Small (640 px wide)	صغير (عرض ٦٤٠ بكسل)
+	Small caps	أحرف كبيرة مصغّرة
+	Small checkerboard	رقعة شطرنج صغيرة
+	Small confetti	قصاصات ملونة صغيرة
+	Small grid	شبكة صغيرة
+	SmartArt Design	تصميم SmartArt
+	SmartArt Styles	أنماط SmartArt
+	SmartArt items	عناصر SmartArt
+	SmartArt text	نص SmartArt
+	Smooth Corners	زوايا ملساء
+	Smooth Point	نقطة ملساء
+	Smoothly	بسلاسة
+	Snap	المحاذاة التلقائية
+	Snap objects to grid	محاذاة العناصر إلى الشبكة
+	Snap objects to other objects	محاذاة العناصر إلى العناصر الأخرى
+	Soft Edges	حواف ناعمة
+	Soft edge	حافة ناعمة
+	Soft round	مستدير ناعم
+	Softmetal	معدن ناعم
+	Solid	متصل
+	Solid diamond	معيّن مصمت
+	Solid fill	تعبئة مصمتة
+	Solid line	خط متصل
+	Sound	الصوت
+	Sound:	الصوت:
+	Source on GitHub	المصدر على GitHub
+	Spacing (in):	التباعد (بوصة):
+	Spacing (pt):	التباعد (نقطة):
+	Spacing after	التباعد بعد
+	Spacing after must be a number	يجب أن يكون التباعد بعد رقماً
+	Spacing before	التباعد قبل
+	Spacing before must be a number	يجب أن يكون التباعد قبل رقماً
+	Spacing must be from 0 to 22 inches	يجب أن يكون التباعد من ٠ إلى ٢٢ بوصة
+	Special indent must be a number of inches	يجب أن تكون المسافة البادئة الخاصة عدداً من البوصات
+	Specify the company	حدد الشركة
+	Specify the subject	حدد الموضوع
+	Spelling is checked for languages marked (dictionary).	يُدقَّق الإملاء للغات المعلَّمة بـ (قاموس).
+	Spin	دوران
+	Spinner	دوّار
+	Spiral Left	لولب لليسار
+	Spiral Right	لولب لليمين
+	Split Cells	تقسيم الخلايا
+	Split\nCells	تقسيم\nالخلايا
+	Spring	نابض
+	Square Dot	نقطة مربعة
+	Stacked Area	مساحي مكدس
+	Stacked Bar	شريطي مكدّس
+	Stacked Column	عمودي مكدّس
+	Stacked Line	خطي مكدس
+	Stairs Down	درج لأسفل
+	Standard (4:3)	قياسي (4:3)
+	Standard Colors	الألوان القياسية
+	Start After Previous	البدء بعد السابق
+	Start Automatically	البدء تلقائياً
+	Start On Click	البدء عند النقر
+	Start With Previous	البدء مع السابق
+	Start from Beginning	البدء من البداية
+	Start time (s):	وقت البدء (ث):
+	Start:	البدء:
+	Stealth end	طرف منسلّ
+	Still opening {name}	لا يزال {name} قيد الفتح
+	Stock	أسهم مالية
+	Stopped opening {name}	أُوقف فتح {name}
+	Straight Point	نقطة مستقيمة
+	Straight Segment	مقطع مستقيم
+	Strips	شرائط قطرية
+	Style {n}	النمط {n}
+	Subtle	خفيف
+	Subtle Effect	تأثير خفيف
+	Summary Zoom	تكبير/تصغير الملخص
+	Sunrise	شروق
+	Sunset	غروب
+	Surface	سطح
+	Swedish	السويدية
+	Switch	تبديل
+	Swivel	قطب
+	Swoosh	حفيف
+	System language	لغة النظام
+	Tab stop position (in):	موضع علامة الجدولة (بوصة):
+	Tab stops:	علامات الجدولة:
+	Table Design	تصميم الجدول
+	Table Eraser	ممحاة الجدول
+	Table Style Options	خيارات نمط الجدول
+	Table Styles	أنماط الجدول
+	Table…	جدول…
+	Tabs…	مواضع الجدولة…
+	Task Pane	جزء المهام
+	Teardrop	دمعة
+	Teeter	تأرجح
+	Text Box	مربع نص
+	Text Box Margins	هوامش مربع النص
+	Text Direction	اتجاه النص
+	Text Effects	تأثيرات النص
+	Text Fill	تعبئة النص
+	Text Highlight Color	لون تمييز النص
+	Text Options	خيارات النص
+	Text Outline	الحد الخارجي للنص
+	Text Pane	جزء النص
+	Text Shadow	ظل النص
+	Text Transform	تحويل النص
+	Text Transparency	شفافية النص
+	Text box:	مربع النص:
+	Text boxes have no picture options	لا تتوفر خيارات الصور لمربعات النص
+	Text is longer than 400 characters	النص أطول من ٤٠٠ حرف
+	Text ruler	مسطرة النص
+	Text\nBox	مربع\nنص
+	Text\nPane	جزء\nالنص
+	That file is empty	هذا الملف فارغ
+	That picture is larger than 32 MB	هذه الصورة أكبر من ٣٢ ميغابايت
+	The Eyedropper takes colours from a slide	تأخذ قطّارة الألوان الألوان من الشريحة
+	The audience window has closed.	أُغلقت نافذة الجمهور.
+	The audience window is not responding.	نافذة الجمهور لا تستجيب.
+	The current slide as a compressed picture	الشريحة الحالية كصورة مضغوطة
+	The current slide as a picture	الشريحة الحالية كصورة
+	The picture list is invalid	قائمة الصور غير صالحة
+	The presentation has no sections. Add one with Home › Section.	لا يحتوي العرض التقديمي على مقاطع. أضف مقطعاً من الصفحة الرئيسية › مقطع.
+	The presentation keeps its own file	يحتفظ العرض التقديمي بملفه الأصلي
+	The slide titles and bullet text as plain text	عناوين الشرائح ونص النقاط كنص عادي
+	The slide titles and bullet text for word processors	عناوين الشرائح ونص النقاط لمعالجات النصوص
+	The spelling check is complete. No issues found.	اكتمل التدقيق الإملائي. لم يُعثر على مشكلات.
+	The web build inserts album pictures from data passed to insert.photoAlbum	تُدرج نسخة الويب صور الألبوم من البيانات الممرَّرة إلى insert.photoAlbum
+	Theme Colors	ألوان السمة
+	Themes	السمات
+	Themes (whole presentation)	السمات (العرض التقديمي كله)
+	There are no unsaved changes.	لا توجد تغييرات غير محفوظة.
+	There are no unsaved presentations to recover	لا توجد عروض تقديمية غير محفوظة لاستردادها
+	Thesaurus	قاموس المرادفات
+	Thick Thin	سميك رفيع
+	Thin Thick	رفيع سميك
+	This Document	هذا المستند
+	This presentation has never been saved.	لم يُحفظ هذا العرض التقديمي من قبل.
+	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	لا يحتوي هذا العرض التقديمي على عروض مخصصة (عرض الشرائح ▸ عرض شرائح مخصص).
+	This presentation has unsaved changes. Revert goes back to the saved file.	في هذا العرض التقديمي تغييرات غير محفوظة. يعيدك «الرجوع» إلى الملف المحفوظ.
+	This slide has no animations	لا تحتوي هذه الشريحة على حركات
+	This slide has no title placeholder.	لا تحتوي هذه الشريحة على عنصر نائب للعنوان.
+	Three a page leaves lines for notes	ثلاث في الصفحة تترك أسطراً للملاحظات
+	Three pt	ثلاث نقاط
+	Through Black	عبر الأسود
+	Tick at least one slide to insert	علّم شريحة واحدة على الأقل لإدراجها
+	Tight	متقارب
+	Tile picture as texture	تجانب الصورة كمادة
+	Timing	التوقيت
+	Timing bar {n}	شريط التوقيت {n}
+	To slide:	إلى الشريحة:
+	Top Border	الحد العلوي
+	Top Left Corner	الزاوية العليا اليسرى
+	Top bevel	شطف علوي
+	Top left	أعلى اليسار
+	Top right	أعلى اليمين
+	Total Row	صف الإجمالي
+	Transition	الانتقال
+	Transitions	التحولات
+	Translation needs a language model (not bundled)	الترجمة تحتاج إلى نموذج لغوي (غير مرفق)
+	Translucent powder	مسحوق شبه شفاف
+	Transparent background	خلفية شفافة
+	Trapezoid	شبه منحرف
+	Trigger	المشغّل
+	Trim	تقليم
+	Trim Media	اقتطاع الوسائط
+	Turns	لفّات
+	Two pt	نقطتان
+	Type Text	كتابة نص
+	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	اكتب معادلة بصيغة خطية (مثل a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+	Type and organise the diagram's text	اكتب نص الرسم التخطيطي ونظّمه
+	Type the text for the new text box	اكتب نص مربع النص الجديد
+	Type your text here	اكتب النص هنا
+	URL…	عنوان URL…
+	Uncover	كشف
+	Update automatically	تحديث تلقائي
+	Upward diagonal	قطري صاعد
+	Use Destination Theme	استخدام سمة الوجهة
+	Use Timings	استخدام التوقيتات
+	Use timings, if present	استخدام التوقيتات إن وُجدت
+	User Information	معلومات المستخدم
+	Variants	المتغيرات
+	Vertical (in):	عمودي (بوصة):
+	Vertical Figure 8	شكل ثمانية عمودي
+	Vertical In	عمودي للداخل
+	Vertical alignment	المحاذاة العمودية
+	Very Loose	متباعد جداً
+	Very Tight	متقارب جداً
+	Very loose	متباعد جداً
+	Very tight	متقارب جداً
+	Video from File…	فيديو من ملف…
+	Volume	المجلد
+	Vortex	دوامة
+	Waiting for the audience window…	في انتظار نافذة الجمهور…
+	Warm matte	غير لامع دافئ
+	Waterfall	شلال
+	Wavy	متموج
+	Web (150 ppi): good for web pages and projectors	الويب (١٥٠ نقطة في البوصة): جيد لصفحات الويب وأجهزة العرض
+	Web Page or File	صفحة ويب أو ملف
+	Wedge	إسفين
+	Wheel	عجلة
+	White Outline	إطار أبيض
+	White on	أبيض على
+	Whole presentation	العرض التقديمي كله
+	Whoosh	هبّة
+	Wide	عريض
+	Wide downward diagonal	قطري هابط عريض
+	Wide upward diagonal	قطري صاعد عريض
+	Widescreen (16:9)	شاشة عريضة (16:9)
+	Width (in):	العرض (بوصة):
+	Width (pixels):	العرض (بكسل):
+	Width ({abbr}):	العرض ({abbr}):
+	Width: 	العرض:
+	Width: enter {min} to {max} pixels	العرض: أدخل من {min} إلى {max} بكسل
+	Wind	رياح
+	Window title bar	شريط عنوان النافذة
+	Wipe	مسح (Wipe)
+	With	مع
+	With Previous	مع السابق
+	With:	بـ:
+	WordArt style {n}	نمط WordArt رقم {n}
+	Wrap Text in Shape	التفاف النص في الشكل
+	Wrap text in shape	التفاف النص في الشكل
+	X Rotation	دوران X
+	Y Rotation	دوران ص
+	Your name (comments)	اسمك (للتعليقات)
+	Your name (comments):	اسمك (للتعليقات):
+	Z Rotation	دوران Z
+	Zig zag	متعرج
+	Zigzag	متعرج
+	Zoom and Rotate	تكبير ودوران
+	Zoom level	مستوى التكبير
+	Zoom on	التكبير مفعّل
+	Zoom to	تكبير إلى
+	Zoom…	تكبير/تصغير…
+	[No Sound]	[بلا صوت]
+	[Stop Previous Sound]	[إيقاف الصوت السابق]
+	a dictionaries folder	مجلد قواميس
+	e.g. 1-3, 5	مثال: 1-3, 5
+	in	في
+	nothing to print: no presentation is open	لا شيء للطباعة: لا يوجد عرض تقديمي مفتوح
+	open a presentation first	افتح عرضاً تقديمياً أولاً
+	open the presentation to compare first	افتح العرض التقديمي المراد مقارنته أولاً
+	picking a Diagram picture needs the desktop app	اختيار صورة للرسم التخطيطي يحتاج إلى تطبيق سطح المكتب
+	pt	نقطة
+	size (pt)	الحجم (نقطة)
+	tOGGLE cASE	تبديل حالة الأحرف
+	updates are handled by the browser: reload the page	يتولى المتصفح التحديثات: أعد تحميل الصفحة
+	{char}  Bullet	{char}  تعداد نقطي
+	{color} hex	سداسي عشري لـ {color}
+	{kind} (click to change)	{kind} (انقر للتغيير)
+	{label} color	لون {label}
+	{label} value	قيمة {label}
+	{language} (not checked)	{language} (غير مدقَّقة)
+	{name}  (dictionary)	{name}  (قاموس)
+@plural	{name} ({n} slide)|{name} ({n} slides)	{name} ({n} شريحة)|{name} ({n} شريحة)|{name} ({n} شريحتان)|{name} ({n} شرائح)|{name} ({n} شريحة)|{name} ({n} شريحة)
+	{name} Slide Master	الشريحة الرئيسية {name}
+	{name} options	خيارات {name}
+@plural	{n} Column|{n} Columns	{n} عمود|{n} عمود|{n} عمودان|{n} أعمدة|{n} عموداً|{n} عمود
+@plural	{n} Slide|{n} Slides	{n} شريحة|{n} شريحة|{n} شريحتان|{n} شرائح|{n} شريحة|{n} شريحة
+@plural	{n} contributor|{n} contributors	{n} مساهم|{n} مساهم|{n} مساهمان|{n} مساهمين|{n} مساهماً|{n} مساهم
+@plural	{n} presentation|{n} presentations	{n} عرض تقديمي|{n} عرض تقديمي|{n} عرضان تقديميان|{n} عروض تقديمية|{n} عرضاً تقديمياً|{n} عرض تقديمي
+	{n} pt glow	توهج {n} نقطة
+	{path} — this file can't be found	{path} — تعذّر العثور على هذا الملف
+	{radius} pt glow	توهج {radius} نقطة
+	{radius} pt soft edges	حواف ناعمة {radius} نقطة
+	{title} — Edited	{title} — مُعدَّل
+	“{font}” isn't used explicitly.	«{font}» غير مستخدم صراحةً.
+	“{name}”	«{name}»
+	“{name}” is not available yet.	«{name}» غير متاح بعد.
+	■ Stop	■ إيقاف
+	▶ Play All	▶ تشغيل الكل
+	▶ Play From	▶ التشغيل من
+	◀ Previous	▶ السابق
+	◉ on	◉ مفعّل
+	✏ on	✏ مفعّل
