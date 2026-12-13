@@ -1,6 +1,6 @@
 # Glossary
 
-**Waraq App**: one of the storytold applications that share these translations (WordWaraq,
+**Waraq App**: one of the storytold applications that share these translations (WriteWaraq,
 PdfWaraq, PhotoWaraq, Waraq, …).
 
 **Locale**: a language (optionally with region) that strings are translated into.
@@ -114,10 +114,10 @@ kept as English brand names.
 
 ## Shared Diagram and Decorative Text wording
 
-The WordWaraq catalog uses the same terms as GridWaraq
-([waraq-apps/gridwaraq#3622](https://github.com/waraq-apps/gridwaraq/pull/3622), head `beae40d`)
+The WriteWaraq catalog uses the same terms as SheetsWaraq
+([waraq-apps/sheetswaraq#3622](https://github.com/waraq-apps/sheetswaraq/pull/3622), head `beae40d`)
 for shared language/script variants, except `de` (Schema) and `uk` (Схема), which changed
-here so Diagram differs from Chart; that GridWaraq PR should adopt them before it merges. GridWaraq's `pt` module is Brazilian Portuguese (`pt-br` here), its `sr`
+here so Diagram differs from Chart; that SheetsWaraq PR should adopt them before it merges. SheetsWaraq's `pt` module is Brazilian Portuguese (`pt-br` here), its `sr`
 module is Serbian Latin (`sr-latn` here), and its `zh` module is Simplified Chinese
 (`zh-hans` here). Serbian Cyrillic and Traditional Chinese keep their own scripts.
 

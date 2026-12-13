@@ -3,7 +3,7 @@
 
     tools/new_locale.py <locale> "<language name, in that language>" [<app> ...]
 
-Writes `locales/<locale>/common.tsv`, and `<app>.tsv` for each app named (`wordwaraq`, `pdfwaraq`…),
+Writes `locales/<locale>/common.tsv`, and `<app>.tsv` for each app named (`writewaraq`, `pdfwaraq`…),
 with the header and, in `common.tsv`, the `@id language.name` row. Below them is every English
 string the other locales have in a file of that name, commented out:
 
@@ -42,7 +42,7 @@ def main(argv=None, root=ROOT):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("locale", help="lowercase BCP 47: fr, pt-br, zh-hans")
     p.add_argument("name", help="the language's name in that language: Français")
-    p.add_argument("apps", nargs="*", help="app catalogs to start too: wordwaraq pdfwaraq …")
+    p.add_argument("apps", nargs="*", help="app catalogs to start too: writewaraq pdfwaraq …")
     args = p.parse_args(argv)
     if not LOCALE.fullmatch(args.locale):
         sys.exit(f"{args.locale!r}: write the locale as lowercase BCP 47, e.g. fr, pt-br, zh-hans")

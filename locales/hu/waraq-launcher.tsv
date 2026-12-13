@@ -173,7 +173,7 @@ lightwaraq	Photo library and raw development	Fotók rendszerezése és RAW-előh
 	Pictures couldn't be loaded. Reopen this page to try again.	A képeket nem sikerült betölteni. Nyisd meg újra az oldalt, és újra megpróbáljuk.
 	Platforms	Platformok
 	Portable (.zip)	Hordozható (.zip)
-deckwaraq	Presentations and slide shows	Prezentációk és diavetítések
+slideswaraq	Presentations and slide shows	Prezentációk és diavetítések
 	Previous picture (←)	Előző kép (←)
 	Questions, ideas and news from the Waraq team	Kérdések, ötletek és hírek az Waraq csapatától
 	Quit Waraq Hub	Kilépés az Waraq Hubből
@@ -211,7 +211,7 @@ month	Sep	szept.
 @id	sort.released	Legújabb kiadás
 @id	sort.status	Állapot
 @id	sort.suite	Alapértelmezett sorrend
-gridwaraq	Spreadsheets and data	Táblázatok és adatok
+sheetswaraq	Spreadsheets and data	Táblázatok és adatok
 	Start Waraq Hub when I log in	Waraq Hub indítása bejelentkezéskor
 	Stop waiting; the update can be started again later	Megszakítja a várakozást. A frissítést később újra elindíthatod.
 	Suite order	Alapértelmezett sorrend
@@ -261,7 +261,7 @@ filmwaraq	Video editing, color and sound	Videószerkesztés, színkorrekció és
 	What's new	Újdonságok
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ha be van kapcsolva, a menüsorból megnyitott Waraq Hub ablaka az aktuális asztalon jelenik meg. Ha ki van kapcsolva, a macOS arra az asztalra vált, ahol az ablak található.
 	Windows will remove it like any installed program. Your documents and settings stay.	A Windows úgy távolítja el az alkalmazást, mint bármely más telepített programot. A dokumentumaid és beállításaid megmaradnak.
-wordwaraq	Writing and document design	Írás és dokumentumtervezés
+writewaraq	Writing and document design	Írás és dokumentumtervezés
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Az alkalmazást a rendszer csomagkezelője távolítja el. Ehhez szükség lehet a jelszavadra. A dokumentumaid és beállításaid megmaradnak.
 	{a} and {b}	{a} és {b}
 	{count} updates are available	{count} frissítés elérhető

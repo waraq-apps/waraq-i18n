@@ -170,7 +170,7 @@ lightwaraq	Photo library and raw development	Fototeca y revelado RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	No se pudieron cargar las imágenes. Vuelve a abrir esta página para intentarlo de nuevo.
 	Platforms	Plataformas
 	Portable (.zip)	Portátil (.zip)
-deckwaraq	Presentations and slide shows	Presentaciones y diapositivas
+slideswaraq	Presentations and slide shows	Presentaciones y diapositivas
 	Previous picture (←)	Imagen anterior (←)
 	Questions, ideas and news from the Waraq team	Preguntas, ideas y noticias del equipo de Waraq
 	Quit Waraq Hub	Salir de Waraq Hub
@@ -208,7 +208,7 @@ month	Sep	sept.
 @id	sort.released	Publicación más reciente
 @id	sort.status	Estado
 @id	sort.suite	Orden de la suite
-gridwaraq	Spreadsheets and data	Hojas de cálculo y datos
+sheetswaraq	Spreadsheets and data	Hojas de cálculo y datos
 	Start Waraq Hub when I log in	Abrir Waraq Hub al iniciar sesión
 	Stop waiting; the update can be started again later	Dejar de esperar; la actualización se puede volver a iniciar más tarde
 	Suite order	Orden de la suite
@@ -258,7 +258,7 @@ filmwaraq	Video editing, color and sound	Edición de video, color y sonido
 	What's new	Novedades
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Si está activado, abrir Waraq Hub desde la barra de menús lleva su ventana al escritorio en el que estás. Si está desactivado, macOS te cambia al escritorio en el que estaba la ventana.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows la quitará como cualquier programa instalado. Tus documentos y ajustes se conservan.
-wordwaraq	Writing and document design	Escritura y diseño de documentos
+writewaraq	Writing and document design	Escritura y diseño de documentos
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	El gestor de paquetes del sistema la quitará y puede pedirte la contraseña. Tus documentos y ajustes se conservan.
 	{a} and {b}	{a} y {b}
 	{count} updates are available	Hay {count} actualizaciones disponibles

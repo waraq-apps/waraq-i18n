@@ -1,4 +1,4 @@
-# Bahasa Indonesia (id) interface catalog for WordWaraq.
+# Bahasa Indonesia (id) interface catalog for WriteWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -14,7 +14,7 @@
 	(no suggestions)	(tanpa saran)
 	1.5 Line Spacing	Spasi Baris 1,5
 	A free, open-source word processor written from scratch in Rust.\nPart of the Waraq Apps from the Waraq team.	Editor kata gratis dan bersumber terbuka yang ditulis dari awal dalam bahasa Rust.\nBagian dari Waraq Apps dari tim Waraq.
-	About WordWaraq	Tentang WordWaraq
+	About WriteWaraq	Tentang WriteWaraq
 	Accept	Terima
 	Accept All Changes	Terima Semua Perubahan
 	Accept This Change	Terima Perubahan Ini
@@ -186,7 +186,7 @@
 	Enter page number:	Masukkan nomor halaman:
 	Envelopes	Amplop
 	Even Page	Halaman Genap
-	Every command is available to scripts and AI agents: run `wordwaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Setiap perintah tersedia untuk skrip dan agen AI: jalankan `wordwaraq-cli mcp` untuk server MCP, atau jalankan aplikasi dengan `--control <port>` untuk kanal kendali JSON.
+	Every command is available to scripts and AI agents: run `writewaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Setiap perintah tersedia untuk skrip dan agen AI: jalankan `writewaraq-cli mcp` untuk server MCP, atau jalankan aplikasi dengan `--control <port>` untuk kanal kendali JSON.
 	Export Page as PNG	Ekspor Halaman sebagai PNG
 	Export a copy to share (PDF, Word document)	Ekspor salinan untuk dibagikan (PDF, dokumen Word)
 	Extend Selection	Perluas Seleksi
@@ -284,7 +284,7 @@
 	Keep with next	Pertahankan dengan berikutnya
 	Keeps the fonts and formatting of the copied text.	Mempertahankan font dan format teks yang disalin.
 	{language} (no dictionary)	{language} (tanpa kamus)
-	No spelling dictionary for {language} is installed, so it isn't checked. WordWaraq looks for the Hunspell dictionary {name} in the WORDWARAQ_DICTIONARIES folder and in the usual system locations.	Tidak ada kamus ejaan untuk {language} yang terpasang, jadi teks tidak diperiksa. WordWaraq mencari kamus Hunspell {name} di folder WORDWARAQ_DICTIONARIES dan di lokasi sistem yang biasa.
+	No spelling dictionary for {language} is installed, so it isn't checked. WriteWaraq looks for the Hunspell dictionary {name} in the WRITEWARAQ_DICTIONARIES folder and in the usual system locations.	Tidak ada kamus ejaan untuk {language} yang terpasang, jadi teks tidak diperiksa. WriteWaraq mencari kamus Hunspell {name} di folder WRITEWARAQ_DICTIONARIES dan di lokasi sistem yang biasa.
 	Last Column	Kolom Terakhir
 	Layout Summary	Ringkasan Tata Letak
 	Left Border	Batas Kiri
@@ -300,7 +300,7 @@
 	Line spacing:	Spasi baris:
 	Link to Previous	Tautkan ke Sebelumnya
 	Location: {path}	Lokasi: {path}
-	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WordWaraq contributors.	MIT atau Apache-2.0. Hak Cipta (c) 2026 Waraq Team dan para kontributor WordWaraq.
+	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WriteWaraq contributors.	MIT atau Apache-2.0. Hak Cipta (c) 2026 Waraq Team dan para kontributor WriteWaraq.
 	Macros	Makro
 	Mailings	Surat Massal
 	Manage Sources	Kelola Sumber
@@ -520,7 +520,7 @@
 	Single Spacing	Spasi Tunggal
 	Small caps	Huruf kapital kecil
 	SmartArt	SmartArt
-	Source code: github.com/waraq-apps/wordwaraq	Kode sumber: github.com/waraq-apps/wordwaraq
+	Source code: github.com/waraq-apps/writewaraq	Kode sumber: github.com/waraq-apps/writewaraq
 	Space before/after:	Spasi sebelum/sesudah:
 	Spacing (pt):	Spasi (pt):
 	Kerning for fonts:	Kerning untuk font:
@@ -630,7 +630,7 @@
 	Word Right	Kata ke Kanan
 	Word document (*.docx)	Dokumen Word (*.docx)
 	WordArt	WordArt
-	WordWaraq	WordWaraq
+	WriteWaraq	WriteWaraq
 	Words	Kata
 	Words only	Kata saja
 	Wrap Text	Bungkus Teks
@@ -684,7 +684,7 @@
 	Finished	Selesai
 	Stopped	Dihentikan
 	Normal speed	Kecepatan normal
-	AutoSave documents you have saved in WordWaraq	Simpan otomatis dokumen yang telah Anda simpan di WordWaraq
+	AutoSave documents you have saved in WriteWaraq	Simpan otomatis dokumen yang telah Anda simpan di WriteWaraq
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Simpan Otomatis gagal: {error}. Simpan dokumen untuk mengaktifkan kembali Simpan Otomatis.
 	Couldn't download {name}: {error}	Tidak dapat mengunduh {name}: {error}
 	Do you want to save changes to {name}?	Apakah Anda ingin menyimpan perubahan pada {name}?
@@ -829,7 +829,7 @@
 	Reset Crop	Atur Ulang Pangkasan
 	Insert a new equation (Alt+=)	Sisipkan persamaan baru (Alt+=)
 	Leave the equation (Esc)	Tinggalkan persamaan (Esc)
-	waraqapps.com/apps/wordwaraq	waraqapps.com/apps/wordwaraq
+	waraqapps.com/apps/writewaraq	waraqapps.com/apps/writewaraq
 	English (United Kingdom)	Bahasa Inggris (Britania Raya)
 	Polish	Bahasa Polandia
 	Do Not Check Spelling or Grammar	Jangan Periksa Ejaan atau Tata Bahasa
@@ -882,7 +882,7 @@
 	Glow Colors	Warna Cahaya
 	Hide from style lists	Sembunyikan dari daftar gaya
 	Indents and Spacing	Indentasi dan Spasi
-	Keep the password somewhere safe: without it nobody, WordWaraq included, can open the document. Leave both boxes empty to remove the password.	Simpan kata sandi di tempat yang aman: tanpanya, siapa pun termasuk WordWaraq tidak dapat membuka dokumen. Biarkan kedua kotak kosong untuk menghapus kata sandi.
+	Keep the password somewhere safe: without it nobody, WriteWaraq included, can open the document. Leave both boxes empty to remove the password.	Simpan kata sandi di tempat yang aman: tanpanya, siapa pun termasuk WriteWaraq tidak dapat membuka dokumen. Biarkan kedua kotak kosong untuk menghapus kata sandi.
 	Line breaking	Pemenggalan baris
 	Linked style (paragraph and character)	Gaya tertaut (paragraf dan karakter)
 	Manage Styles	Kelola Gaya
@@ -1433,7 +1433,7 @@
 	Beginning of Word	Awal Kata
 	Blue:	Biru:
 	Border lines	Garis batas
-	Browse in WordWaraq…	Jelajahi di WordWaraq…
+	Browse in WriteWaraq…	Jelajahi di WriteWaraq…
 	Building Block Gallery Content Control	Kontrol Konten Galeri Blok Bangunan
 	Can't be deleted	Tidak dapat dihapus
 	Capitalize first letter of sentences	Besarkan huruf pertama kalimat
@@ -1593,7 +1593,7 @@
 	Only comments can be added, except in regions marked editable.	Hanya komentar yang dapat ditambahkan, kecuali di wilayah yang ditandai dapat diedit.
 	Only form fields can be filled in.	Hanya medan formulir yang dapat diisi.
 	Only the allowed styles can be applied.	Hanya gaya yang diizinkan yang dapat diterapkan.
-	Open a file with WordWaraq's own browser when the system file dialog doesn't appear.	Buka berkas dengan penjelajah milik WordWaraq saat dialog berkas sistem tidak muncul.
+	Open a file with WriteWaraq's own browser when the system file dialog doesn't appear.	Buka berkas dengan penjelajah milik WriteWaraq saat dialog berkas sistem tidak muncul.
 	Ordinals (1st) as superscript	Bilangan bertingkat (1st) sebagai superskrip
 	Organizer	Pengelola
 	Organizer…	Pengelola…
@@ -1717,7 +1717,7 @@
 	The document is read only, except for regions marked editable.	Dokumen ini hanya baca, kecuali wilayah yang ditandai dapat diedit.
 	The password is optional; without it anyone can stop the protection.	Kata sandi bersifat opsional; tanpanya siapa pun dapat menghentikan perlindungan.
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	Pencetak, pencetakan dua sisi, dan halaman per lembar dipilih dalam dialog tersebut.
-	The system file dialog isn't available, so WordWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Dialog berkas sistem tidak tersedia, jadi WordWaraq menampilkan miliknya sendiri. Untuk mendapatkan dialog sistem, pasang portal pemilih berkas (seperti xdg-desktop-portal-gtk) atau zenity.
+	The system file dialog isn't available, so WriteWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Dialog berkas sistem tidak tersedia, jadi WriteWaraq menampilkan miliknya sendiri. Untuk mendapatkan dialog sistem, pasang portal pemilih berkas (seperti xdg-desktop-portal-gtk) atau zenity.
 	These marks show even when Show/Hide ¶ is off.	Tanda ini tetap tampil meskipun Tampilkan/Sembunyikan ¶ nonaktif.
 	This document	Dokumen ini
 	This folder can't be read: {error}	Folder ini tidak dapat dibaca: {error}
@@ -1758,15 +1758,15 @@
 	Undo 1 Action	Batalkan 1 Tindakan
 	Undo {n} Actions	Batalkan {n} Tindakan
 	Start-up	Saat Mulai
-	Show the Start screen when WordWaraq starts	Tampilkan layar Mulai saat WordWaraq dijalankan
-	On: WordWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aktif: WordWaraq terbuka di Berkas › Beranda, dengan dokumen kosong, templat, dan dokumen terbaru Anda. Nonaktif: WordWaraq membuka dokumen kosong.
-	Couldn't make WordWaraq the default: {error}	Tidak dapat menjadikan WordWaraq sebagai bawaan: {error}
-	In Default apps, choose WordWaraq for the document types you want it to open.	Di Aplikasi bawaan, pilih WordWaraq untuk jenis dokumen yang ingin dibukanya.
-	Make WordWaraq the default for Word documents…	Jadikan WordWaraq bawaan untuk dokumen Word…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordWaraq from now on.	Mulai sekarang membuka berkas .docx, .doc, .rtf, .odt, dan templat Word dengan WordWaraq.
-	Opens Settings › Default apps, where you choose WordWaraq for .docx and the other document types.	Membuka Pengaturan › Aplikasi bawaan, tempat Anda memilih WordWaraq untuk .docx dan jenis dokumen lain.
-	To open Word documents with WordWaraq by default: select one in Finder, choose File › Get Info, pick WordWaraq under Open with, then click Change All.	Untuk membuka dokumen Word dengan WordWaraq secara bawaan: pilih salah satu di Finder, pilih Berkas › Dapatkan Info, pilih WordWaraq di bawah "Buka dengan", lalu klik "Ubah Semua".
-	WordWaraq is now the default app for Word documents.	WordWaraq kini menjadi aplikasi bawaan untuk dokumen Word.
+	Show the Start screen when WriteWaraq starts	Tampilkan layar Mulai saat WriteWaraq dijalankan
+	On: WriteWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Aktif: WriteWaraq terbuka di Berkas › Beranda, dengan dokumen kosong, templat, dan dokumen terbaru Anda. Nonaktif: WriteWaraq membuka dokumen kosong.
+	Couldn't make WriteWaraq the default: {error}	Tidak dapat menjadikan WriteWaraq sebagai bawaan: {error}
+	In Default apps, choose WriteWaraq for the document types you want it to open.	Di Aplikasi bawaan, pilih WriteWaraq untuk jenis dokumen yang ingin dibukanya.
+	Make WriteWaraq the default for Word documents…	Jadikan WriteWaraq bawaan untuk dokumen Word…
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WriteWaraq from now on.	Mulai sekarang membuka berkas .docx, .doc, .rtf, .odt, dan templat Word dengan WriteWaraq.
+	Opens Settings › Default apps, where you choose WriteWaraq for .docx and the other document types.	Membuka Pengaturan › Aplikasi bawaan, tempat Anda memilih WriteWaraq untuk .docx dan jenis dokumen lain.
+	To open Word documents with WriteWaraq by default: select one in Finder, choose File › Get Info, pick WriteWaraq under Open with, then click Change All.	Untuk membuka dokumen Word dengan WriteWaraq secara bawaan: pilih salah satu di Finder, pilih Berkas › Dapatkan Info, pilih WriteWaraq di bawah "Buka dengan", lalu klik "Ubah Semua".
+	WriteWaraq is now the default app for Word documents.	WriteWaraq kini menjadi aplikasi bawaan untuk dokumen Word.
 	Numerals:	Angka:
 	Numerals	Angka
 	Context	Kontekstual
@@ -2194,7 +2194,7 @@ preview	Title	Judul
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
 	{width} × {height} mm	{width} × {height} mm
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
-	Researcher needs an online service; WordWaraq keeps your documents offline.	Peneliti memerlukan layanan daring; WordWaraq menyimpan dokumen Anda secara luring.
+	Researcher needs an online service; WriteWaraq keeps your documents offline.	Peneliti memerlukan layanan daring; WriteWaraq menyimpan dokumen Anda secara luring.
 	These settings will be used for new documents.	Pengaturan ini akan digunakan untuk dokumen baru.
 	can't split at the first row	tidak dapat memisahkan pada baris pertama
 	select two or more cells to merge	pilih dua sel atau lebih untuk digabungkan
@@ -2384,7 +2384,7 @@ template	Letter	Surat
 	Grammar built in	Tata bahasa bawaan
 	Install spelling ({size})	Pasang ejaan ({size})
 	Its dictionary couldn't be read: {reason}	Kamusnya tidak dapat dibaca: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordWaraq then downloads language packs and fonts from GitHub.	Pengunduhan nonaktif. Mengeklik “Tambah bahasa…” atau “Pasang” mengaktifkannya: WordWaraq lalu mengunduh paket bahasa dan font dari GitHub.
+	Downloading is off. Clicking Add a language… or Install turns it on: WriteWaraq then downloads language packs and fonts from GitHub.	Pengunduhan nonaktif. Mengeklik “Tambah bahasa…” atau “Pasang” mengaktifkannya: WriteWaraq lalu mengunduh paket bahasa dan font dari GitHub.
 	Search:	Cari:
 	Dutch, Nederlands or nl	Belanda, Nederlands atau nl
 	No languages to show yet.	Belum ada bahasa untuk ditampilkan.

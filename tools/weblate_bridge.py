@@ -41,7 +41,7 @@ from sync_app import parse, render
 
 ROOT = Path(__file__).resolve().parent.parent
 # An app joins at its cutover (docs/integration.md); the value is its name in catalog headers.
-COMPONENTS = {"common": "every Waraq App", "wordwaraq": "WordWaraq", "pdfwaraq": "PdfWaraq"}
+COMPONENTS = {"common": "every Waraq App", "writewaraq": "WriteWaraq", "pdfwaraq": "PdfWaraq"}
 PLURAL = "@plural"
 ID = "@id"
 MSG_NOTE = "{name} placeholders are filled in when the app runs: keep each one, in any order."

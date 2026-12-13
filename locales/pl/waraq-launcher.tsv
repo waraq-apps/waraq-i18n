@@ -175,7 +175,7 @@ lightwaraq	Photo library and raw development	Biblioteka zdjęć i obróbka RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	Nie udało się wczytać obrazów. Otwórz tę stronę ponownie, aby spróbować jeszcze raz.
 	Platforms	Platformy
 	Portable (.zip)	Wersja przenośna (.zip)
-deckwaraq	Presentations and slide shows	Prezentacje i pokazy slajdów
+slideswaraq	Presentations and slide shows	Prezentacje i pokazy slajdów
 	Previous picture (←)	Poprzedni obraz (←)
 	Questions, ideas and news from the Waraq team	Pytania, pomysły i nowości od zespołu Waraq
 	Quit Waraq Hub	Wyjdź z Waraq Hub
@@ -215,7 +215,7 @@ month	Sep	wrz
 @id	sort.released	Najnowsze wydanie
 @id	sort.status	Status
 @id	sort.suite	Domyślna kolejność
-gridwaraq	Spreadsheets and data	Arkusze kalkulacyjne i dane
+sheetswaraq	Spreadsheets and data	Arkusze kalkulacyjne i dane
 	Start Waraq Hub when I log in	Uruchom Waraq Hub po zalogowaniu
 	Stop waiting; the update can be started again later	Przerwij oczekiwanie; aktualizację można uruchomić ponownie później
 	Suite order	Domyślna kolejność
@@ -267,7 +267,7 @@ filmwaraq	Video editing, color and sound	Montaż wideo, kolor i dźwięk
 	What's new	Co nowego
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Gdy włączone, otwarcie launchera z paska menu przenosi jego okno na bieżący pulpit. Gdy wyłączone, macOS przełącza cię na pulpit, na którym było okno.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows usunie to jak normalny zainstalowany program. Twoje dokumenty i ustawienia pozostaną.
-wordwaraq	Writing and document design	Pisanie i projektowanie dokumentów
+writewaraq	Writing and document design	Pisanie i projektowanie dokumentów
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Twój systemowy menedżer pakietów usunie aplikację, może też zapytać cię o hasło. Twoje dokumenty i ustawienia pozostaną.
 	{a} and {b}	{a} i {b}
 	{count} updates are available	Dostępne aktualizacje: {count}

@@ -173,7 +173,7 @@ lightwaraq	Photo library and raw development	Katalog fotografií a vyvolávání
 	Pictures couldn't be loaded. Reopen this page to try again.	Obrázky se nepodařilo načíst. Po opětovném otevření stránky se načtení zkusí znovu.
 	Platforms	Platformy
 	Portable (.zip)	Přenosná verze (.zip)
-deckwaraq	Presentations and slide shows	Prezentace a promítání snímků
+slideswaraq	Presentations and slide shows	Prezentace a promítání snímků
 	Previous picture (←)	Předchozí obrázek (←)
 	Questions, ideas and news from the Waraq team	Dotazy, nápady a novinky od týmu Waraq
 	Quit Waraq Hub	Ukončit Waraq Hub
@@ -211,7 +211,7 @@ month	Sep	9.
 @id	sort.released	Nejnovější vydání
 @id	sort.status	Stav
 @id	sort.suite	Pořadí v sadě
-gridwaraq	Spreadsheets and data	Tabulky a data
+sheetswaraq	Spreadsheets and data	Tabulky a data
 	Start Waraq Hub when I log in	Spouštět Waraq Hub po přihlášení
 	Stop waiting; the update can be started again later	Přestat čekat; aktualizaci lze spustit znovu později
 	Suite order	Pořadí v sadě
@@ -262,7 +262,7 @@ filmwaraq	Video editing, color and sound	Střih videa, barvy a zvuk
 	What's new	Co je nového
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Je-li tato volba zapnutá, otevření launcheru z řádku nabídek zobrazí jeho okno na aktuální ploše. Je-li vypnutá, macOS přepne na plochu, na které se okno nacházelo.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows ji odebere jako každý nainstalovaný program. Vaše dokumenty a nastavení zůstanou zachovány.
-wordwaraq	Writing and document design	Psaní a návrh dokumentů
+writewaraq	Writing and document design	Psaní a návrh dokumentů
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Odebere ji správce balíčků systému a může požádat o heslo. Vaše dokumenty a nastavení zůstanou zachovány.
 	{a} and {b}	{a} a {b}
 	{count} updates are available	Počet dostupných aktualizací: {count}

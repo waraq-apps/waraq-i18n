@@ -12,10 +12,10 @@ one per app, checked in CI and embedded by each app at build time. Vocabulary is
 |---|---|---|---|
 | 1 | TSV catalog format and strict checker; Fluent and the unusable library crate removed; translator and integration docs | this repo | done (PR #1) |
 | 2 | `waraq-i18n` runtime crate: parser, lookup, fallback, plurals (`intl_pluralrules`, `icu_plurals` since waraq-libs#210), locale matching, pseudo locale | waraq-libs | done: merged upstream as [waraq-apps/waraq-libs#167](https://github.com/waraq-apps/waraq-libs/pull/167) (2026-10-18) |
-| 3a | Migrate WordWaraq and PdfWaraq (proves the runtime on the largest catalogs; seeds the shared catalog) | apps | WordWaraq cut over (2026-10-24); PdfWaraq synced at `pdfwaraq@ecdd1e6`, wiring in progress |
+| 3a | Migrate WriteWaraq and PdfWaraq (proves the runtime on the largest catalogs; seeds the shared catalog) | apps | WriteWaraq cut over (2026-10-24); PdfWaraq synced at `pdfwaraq@ecdd1e6`, wiring in progress |
 | 3b | Migrate the other TSV apps: PhotoWaraq, VectorWaraq, FilmWaraq, CADWaraq, waraq-launcher | apps | catalogs moved here (shared catalog grows additively, [ADR 0003](docs/adr/0003-shared-catalog-grows-additively.md)); CADWaraq resynced at `cadwaraq@c4d9e6a`; PhotoWaraq synced at `photowaraq@2772ac1` (cutover started, 2026-11-08); app wiring next for the rest |
-| 3c | Convert and migrate FigWaraq (TOML), LightWaraq (JSON), Waraq Anything (own TSV), DesignWaraq, GridWaraq, EffectWaraq, MaterialWaraq, SoundWaraq (Rust tables); AniWaraq moves to the runtime crate, its first catalogs as Drafts ([ADR 0007](docs/adr/0007-drafts-listed-beside-the-catalogs.md)) | apps | not started |
-| 3d | Add translation to DeckWaraq and SoundWaraq | apps | not started |
+| 3c | Convert and migrate FigWaraq (TOML), LightWaraq (JSON), Waraq Anything (own TSV), DesignWaraq, SheetsWaraq, EffectWaraq, MaterialWaraq, SoundWaraq (Rust tables); AniWaraq moves to the runtime crate, its first catalogs as Drafts ([ADR 0007](docs/adr/0007-drafts-listed-beside-the-catalogs.md)) | apps | not started |
+| 3d | Add translation to SlidesWaraq and SoundWaraq | apps | not started |
 | 4 | Language data: spelling dictionaries, hyphenation patterns and the suite word list; English embedded, other languages pinned and downloaded ([ADR 0004](docs/adr/0004-third-party-language-data.md), [ADR 0005](docs/adr/0005-language-data-lives-here.md)) | this repo, waraq-libs, apps | licence table signed off 2026-11-01 (Martin Ball); phase 1 done; phase 2 (SCOWL 2026 en-US/en-GB/en-CA/en-AU dictionaries) added; phase 3 (pack manifest, checks, release workflow) done; phase 3 follow-up (75 of 80 locales publishable, 2 hidden, 3 Excluded); the last 14 need waraq-proof at `47c9f625` (waraq-libs #497 merged); per-app Language data cutovers tracked in [#513](https://github.com/waraq-apps/waraq-i18n/issues/513) |
 
 Each app migration: confirm the app is MIT OR Apache-2.0, move its catalogs here (lowercase BCP 47
@@ -37,10 +37,10 @@ form; CADWaraq's `\P` is escaped as `\\P`. CADWaraq's `@plural` sources were the
 they are now `one|other`, so **CADWaraq's `count()` must look plurals up by `one|other`** when it
 is wired. PhotoWaraq's `sr` catalog is Latin script and moved to `sr-latn`.
 
-Known homograph, not yet fixed: WordWaraq's Paragraph Spacing menu has an "Open" preset
+Known homograph, not yet fixed: WriteWaraq's Paragraph Spacing menu has an "Open" preset
 (`crates/ui-egui/src/ribbon.rs`, the spacing next to Tight and Relaxed). It shares the key
 `("", "Open")` with File > Open, so every locale shows the verb (`es` Abrir, `de` Öffnen). The fix is
-app-side in WordWaraq's 3a wiring: give the preset a context (`spacing`) and add rows with context `spacing` to
+app-side in WriteWaraq's 3a wiring: give the preset a context (`spacing`) and add rows with context `spacing` to
 `wordwaraq.tsv`. Found by FredApps/waraqlingo#1.
 
 ## Related work
@@ -62,7 +62,7 @@ Waraq Anything, AutoWaraq and TokenWaraq surveyed 2026-11-26). Locale counts exc
 
 | App | Format today | Locales | Plurals | Migrated |
 |---|---|---|---|---|
-| WordWaraq | TSV | 22 | none | catalogs |
+| WriteWaraq | TSV | 22 | none | catalogs |
 | PdfWaraq | TSV | 22 | `@plural` | catalogs |
 | PhotoWaraq | TSV | 20 | `@plural` | catalogs |
 | VectorWaraq | TSV | 22 | `@plural` | catalogs |
@@ -72,9 +72,9 @@ Waraq Anything, AutoWaraq and TokenWaraq surveyed 2026-11-26). Locale counts exc
 | FigWaraq | TOML | 14 | CLDR | no |
 | LightWaraq | JSON | 13 | minimal | no |
 | DesignWaraq | Rust tables | 11 | own rules | no |
-| GridWaraq | Rust `match` | 9 | none | no |
+| SheetsWaraq | Rust `match` | 9 | none | no |
 | EffectWaraq | Rust tables | 10 | none | no |
-| DeckWaraq | none | 0 | – | no |
+| SlidesWaraq | none | 0 | – | no |
 | SoundWaraq | Rust `match` | 1 | none | no |
 | TextureWaraq | TSV (pinned here) | 9 | `@plural` | wired (`waraq-i18n.rev`) |
 | AniWaraq | TSV from a waraq-i18n checkout, own parser | 35 | CLDR (own) | no |
@@ -96,9 +96,9 @@ Waraq Anything, AutoWaraq and TokenWaraq surveyed 2026-11-26). Locale counts exc
 | Date | Change | Summary |
 |---|---|---|
 | 2026-10-16 | major | First roadmap: milestones 1–3d, per-app survey, open decisions |
-| 2026-10-17 | minor | Milestones 1 and 2 done; WordWaraq and PdfWaraq catalogs migrated (196 shared strings, 28 locales) |
+| 2026-10-17 | minor | Milestones 1 and 2 done; WriteWaraq and PdfWaraq catalogs migrated (196 shared strings, 28 locales) |
 | 2026-10-17 | patch | Milestone 2 runtime crate opened upstream as waraq-apps/waraq-libs#167 |
-| 2026-10-18 | patch | Recorded WordWaraq's "Open" spacing preset translated as the verb |
+| 2026-10-18 | patch | Recorded WriteWaraq's "Open" spacing preset translated as the verb |
 | 2026-10-18 | minor | Milestone 3b catalogs migrated: PhotoWaraq, VectorWaraq, FilmWaraq, CADWaraq, waraq-launcher (1279 shared strings, 32 locales) |
 | 2026-10-18 | patch | Milestone 2 done: waraq-apps/waraq-libs#167 merged after review; app wiring unblocked |
 | 2026-10-22 | patch | Repository transferred to waraq-apps/waraq-i18n |

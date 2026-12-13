@@ -1,4 +1,4 @@
-# 日本語 (ja) interface catalog for GridWaraq.
+# 日本語 (ja) interface catalog for SheetsWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -11,7 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
-# Quick Analysis (gridwaraq#795)
+# Quick Analysis (sheetswaraq#795)
 	Quick Analysis (Ctrl+Q)	クイック分析 (Ctrl+Q)
 	Formatting	書式設定
 	Charts	グラフ

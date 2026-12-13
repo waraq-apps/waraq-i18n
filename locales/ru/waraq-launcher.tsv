@@ -168,7 +168,7 @@ lightwaraq	Photo library and raw development	Фотобиблиотека и п�
 	Pictures couldn't be loaded. Reopen this page to try again.	Не удалось загрузить изображения. Откройте страницу снова, чтобы повторить попытку.
 	Platforms	Платформы
 	Portable (.zip)	Портативная версия (.zip)
-deckwaraq	Presentations and slide shows	Презентации и слайд-шоу
+slideswaraq	Presentations and slide shows	Презентации и слайд-шоу
 	Previous picture (←)	Предыдущее изображение (←)
 	Questions, ideas and news from the Waraq team	Вопросы, идеи и новости от команды Waraq
 	Quit Waraq Hub	Выйти из Waraq Hub
@@ -205,7 +205,7 @@ month	Sep	сент.
 @id	sort.released	Новый релиз
 @id	sort.status	Статус
 @id	sort.suite	По классу приложений
-gridwaraq	Spreadsheets and data	Электронные таблицы и данные
+sheetswaraq	Spreadsheets and data	Электронные таблицы и данные
 	Start Waraq Hub when I log in	Запускать Waraq Hub при входе в систему
 	Status	Статус
 	Stop waiting; the update can be started again later	Не ждать; обновление можно будет запустить позже
@@ -255,7 +255,7 @@ filmwaraq	Video editing, color and sound	Монтаж видео, цветоко
 	What's new	Что нового
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Когда включено, открытие лаунчера из строки меню переносит его окно на текущий рабочий стол. Когда выключено, macOS переключает вас на рабочий стол, где находилось окно.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows удалит его как любую установленную программу. Ваши документы и настройки сохранятся.
-wordwaraq	Writing and document design	Тексты и оформление документов
+writewaraq	Writing and document design	Тексты и оформление документов
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Ваш системный менеджер пакетов удалит его и может запросить пароль. Ваши документы и настройки сохранятся.
 	{a} and {b}	{a} и {b}
 	{count} updates are available	Доступны обновления ({count})

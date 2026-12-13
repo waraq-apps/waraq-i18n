@@ -218,7 +218,7 @@ lightwaraq	Photo library and raw development	ფოტოთეკა და RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	სურათები ვერ ჩაიტვირთა. ხელახლა საცდელად თავიდან გახსენით ეს გვერდი.
 	Platforms	პლატფორმები
 	Portable (.zip)	პორტატული (.zip)
-deckwaraq	Presentations and slide shows	პრეზენტაციები და სლაიდშოუები
+slideswaraq	Presentations and slide shows	პრეზენტაციები და სლაიდშოუები
 	Previous app	წინა აპლიკაცია
 	Previous picture (←)	წინა სურათი (←)
 	Questions, ideas and news from the Waraq team	კითხვები, იდეები და სიახლეები Waraq-ის გუნდისგან
@@ -264,7 +264,7 @@ month	Sep	სექ
 @id	sort.released	უახლესი გამოშვება
 @id	sort.status	სტატუსი
 @id	sort.suite	ნაკრების რიგით
-gridwaraq	Spreadsheets and data	ელცხრილები და მონაცემები
+sheetswaraq	Spreadsheets and data	ელცხრილები და მონაცემები
 	Start Waraq Hub when I log in	Waraq Hub-ის გაშვება სისტემაში შესვლისას
 	Status	სტატუსი
 	Stop waiting; the update can be started again later	ლოდინის შეწყვეტა; განახლების დაწყება მოგვიანებითაც შეიძლება
@@ -322,7 +322,7 @@ filmwaraq	Video editing, color and sound	ვიდეოს მონტაჟ�
 	What's new	რა არის ახალი
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	ჩართვისას მენიუს ზოლიდან გახსნილი Waraq Hub-ის ფანჯარა იმ სამუშაო მაგიდაზე გამოჩნდება, რომელზეც ახლა ხართ. გამორთვისას macOS გადაგიყვანთ იმ სამუშაო მაგიდაზე, სადაც ფანჯარა იყო.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows მას ისე წაშლის, როგორც ნებისმიერ დაინსტალირებულ პროგრამას. თქვენი დოკუმენტები და პარამეტრები შენარჩუნდება.
-wordwaraq	Writing and document design	წერა და დოკუმენტების დიზაინი
+writewaraq	Writing and document design	წერა და დოკუმენტების დიზაინი
 	yesterday	გუშინ
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	მას თქვენი სისტემის პაკეტების მენეჯერი წაშლის და შეიძლება პაროლი მოგთხოვოთ. თქვენი დოკუმენტები და პარამეტრები შენარჩუნდება.
 	{a} and {b}	{a} და {b}

@@ -1,4 +1,4 @@
-# Русский (ru) interface catalog for DeckWaraq.
+# Русский (ru) interface catalog for SlidesWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -49,7 +49,7 @@
 	a dictionaries folder	папка словарей
 	A fixed copy that keeps its layout on any device	Неизменяемая копия, которая сохраняет разметку на любом устройстве
 	A photo album holds at most 48 pictures or text boxes	В фотоальбоме не больше 48 рисунков или текстовых полей
-	About DeckWaraq	О программе DeckWaraq
+	About SlidesWaraq	О программе SlidesWaraq
 	Accent 1	Акцент 1
 	Accent 2	Акцент 2
 	Accent 3	Акцент 3
@@ -321,10 +321,10 @@
 	Date and time	Дата и время
 	Decaying Wave	Затухающая волна
 	Decimal Tab	Табуляция по разделителю
-	DeckWaraq Presentation (*.deckwaraq)	Презентация DeckWaraq (*.deckwaraq)
-	DeckWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckWaraq печатает через PDF: файл скачивается, и его можно напечатать из браузера или программы просмотра PDF.
-	DeckWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckWaraq печатает через PDF: файл открывается в программе просмотра PDF, где вы выбираете принтер.
-	DeckWaraq's own format: everything is kept	Собственный формат DeckWaraq: сохраняется всё
+	SlidesWaraq Presentation (*.slideswaraq)	Презентация SlidesWaraq (*.slideswaraq)
+	SlidesWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	SlidesWaraq печатает через PDF: файл скачивается, и его можно напечатать из браузера или программы просмотра PDF.
+	SlidesWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	SlidesWaraq печатает через PDF: файл открывается в программе просмотра PDF, где вы выбираете принтер.
+	SlidesWaraq's own format: everything is kept	Собственный формат SlidesWaraq: сохраняется всё
 	Decorative Text	Декоративный текст
 	Decrease List Level	Понизить уровень списка
 	Decrease {label}	Уменьшить: {label}
@@ -653,7 +653,7 @@
 	Merge\nCells	Объединить\nячейки
 	Merge\nShapes	Объединить\nфигуры
 	Mirror type	Тип отражения
-	MIT OR Apache-2.0 · © 2026 Waraq Team and the DeckWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team и участники проекта DeckWaraq
+	MIT OR Apache-2.0 · © 2026 Waraq Team and the SlidesWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team и участники проекта SlidesWaraq
 	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	Названия месяцев и AM/PM даются для английского языка. Для других языков дата указывается числами, а время в 24-часовом формате.
 	More Brightness	Увеличить яркость
 	More Colors… #	Другие цвета… #
@@ -848,7 +848,7 @@
 	Presentations you open show up here. Use Open to browse for one.	Здесь появляются открытые вами презентации. Чтобы найти презентацию, нажмите «Открыть».
 	Presented by a speaker (full screen)	Управляемый докладчиком (полный экран)
 	Presenter View	Режим докладчика
-	Presenter View — DeckWaraq	Режим докладчика — DeckWaraq
+	Presenter View — SlidesWaraq	Режим докладчика — SlidesWaraq
 	Presenter\nView	Режим\nдокладчика
 	Preset gradients	Готовые градиенты
 	Prestige	Престиж

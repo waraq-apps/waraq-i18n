@@ -7,14 +7,14 @@ status: accepted
 Spelling dictionaries and hyphenation patterns move into this repository as data, next to the
 catalogs; the code that reads them stays in waraq-libs (waraq-proof, waraq-text), as
 [ADR 0002](0002-runtime-in-waraq-libs-data-in-waraq-i18n.md) already does for translations. Apps
-each carried their own copy (Moby in WordWaraq and DesignWaraq, SCOWL in PhotoWaraq, `hypher`
+each carried their own copy (Moby in WriteWaraq and DesignWaraq, SCOWL in PhotoWaraq, `hypher`
 features in DesignWaraq and waraq-text) or none, and about 25 open issues ask for a missing
 language.
 
 - Data sits in `language-data/<locale>/` (lowercase BCP 47, regional falling back to its
   language). Upstream files are published with their contents unchanged (`.aff`/`.dic`, TeX
   patterns), under fixed names (`spelling.aff`, `spelling.dic`, `hyphenation.pat`); compiling
-  them is the runtime's job. WordWaraq's Moby list (`en-us/en-us.dic`) stays as the hyphenation
+  them is the runtime's job. WriteWaraq's Moby list (`en-us/en-us.dic`) stays as the hyphenation
   word list, with our own word lists under their current names, until waraq-proof no longer
   needs them. The suite word list is `language-data/words.txt`, with optional
   `<locale>/words.txt`; it is written here, committed and embedded with English, and a locale's

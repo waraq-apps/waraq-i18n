@@ -1,4 +1,4 @@
-# Norsk bokmål (nb) interface catalog for WordWaraq.
+# Norsk bokmål (nb) interface catalog for WriteWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -56,7 +56,7 @@
 	a, b, c, …	a, b, c, …
 	AaBbCcDd	AaBbCcDd
 	AaBbYyZz	AaBbYyZz
-	About WordWaraq	Om WordWaraq
+	About WriteWaraq	Om WriteWaraq
 	Above Chart	Over diagrammet
 	Above the item	Over elementet
 	Above/below	Over/under
@@ -118,7 +118,7 @@
 	Advanced Properties…	Avanserte egenskaper…
 	After:	Etter:
 	Agents	Agenter
-	Agents connected to WordWaraq can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenter som er koblet til WordWaraq, kan vise deg meldinger gjennom assistenten. Er de dempet, får de beskjed om at du helst slipper.
+	Agents connected to WriteWaraq can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenter som er koblet til WriteWaraq, kan vise deg meldinger gjennom assistenten. Er de dempet, får de beskjed om at du helst slipper.
 	Ah, Latin. The language of deadlines.	Ah, latin. Fristenes eget språk.
 	Ah, the editing phase. My favourite. Very decisive.	Ah, redigeringsfasen. Favoritten min. Veldig besluttsomt.
 	Align Bottom Center	Juster midtstilt nederst
@@ -219,7 +219,7 @@ numerals	Arabic	Arabiske
 	Automatically Update Document Styles	Oppdater dokumentstiler automatisk
 	Automatically update document styles	Oppdater dokumentstiler automatisk
 	AutoSave	Autolagring
-	AutoSave documents you have saved in WordWaraq	Autolagre dokumenter du har lagret i WordWaraq
+	AutoSave documents you have saved in WriteWaraq	Autolagre dokumenter du har lagret i WriteWaraq
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Autolagring mislyktes: {error}. Lagre dokumentet for å slå på autolagring igjen.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Autolagring er ikke tilgjengelig i nettleseren: den kan ikke skrive til filene dine. «Lagre» laster ned en kopi.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	Autolagring fungerer bare med .docx-, .odt- og .rtf-filer; {name} kan ikke beholde all formatering. Lagre som .docx for å slå på autolagring.
@@ -292,7 +292,7 @@ numerals	Arabic	Arabiske
 	Breve	Brevis
 	Brighter +20%	Lysere +20 %
 	Brightness, contrast and sharpness	Lysstyrke, kontrast og skarphet
-	Browse in WordWaraq…	Bla gjennom i WordWaraq…
+	Browse in WriteWaraq…	Bla gjennom i WriteWaraq…
 	Building Block Gallery Content Control	Innholdskontroll for byggeblokkgalleri
 	Built-In	Innebygd
 	Built-in style	Innebygd stil
@@ -506,7 +506,7 @@ numerals	Context	Etter kontekst
 	Cosine Function	Cosinusfunksjon
 	Cotangent Function	Cotangensfunksjon
 	Couldn't download {name}: {error}	Kunne ikke laste ned {name}: {error}
-	Couldn't make WordWaraq the default: {error}	Kunne ikke gjøre WordWaraq til standard: {error}
+	Couldn't make WriteWaraq the default: {error}	Kunne ikke gjøre WriteWaraq til standard: {error}
 	Couldn't open {path}: {error}	Kunne ikke åpne {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Kunne ikke lagre {name}, så det er fortsatt åpent, og ingenting gikk tapt: {error}
 	Count by:	Intervall:
@@ -772,7 +772,7 @@ numerals	Context	Etter kontekst
 	Even Banded Rows	Stripete partallsrader
 	Even Page	Partallsside
 	Every change is recorded as a tracked change.	Hver endring registreres som en sporet endring.
-	Every command is available to scripts and AI agents: run `wordwaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Alle kommandoer er tilgjengelige for skript og KI-agenter: kjør `wordwaraq-cli mcp` for en MCP-server, eller start appen med `--control <port>` for JSON-kontrollkanalen.
+	Every command is available to scripts and AI agents: run `writewaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Alle kommandoer er tilgjengelige for skript og KI-agenter: kjør `writewaraq-cli mcp` for en MCP-server, eller start appen med `--control <port>` for JSON-kontrollkanalen.
 	Every field needs a name.	Hvert felt må ha et navn.
 	Everyone	Alle
 	Exactly	Nøyaktig
@@ -885,7 +885,7 @@ numerals	Context	Etter kontekst
 	Gallery	Galleri
 	GB/T 7714	GB/T 7714
 	German (Germany)	Tysk (Tyskland)
-	waraqapps.com/apps/wordwaraq	waraqapps.com/apps/wordwaraq
+	waraqapps.com/apps/writewaraq	waraqapps.com/apps/writewaraq
 	Glow Colors	Glødfarger
 	Go Back	Gå tilbake
 	Go To	Gå til
@@ -997,7 +997,7 @@ numerals	Hindi	Hindi
 	Immersive\nReader	Fordypnings-\nleser
 	Imported 1 source	Importerte 1 kilde
 	Imported {n} sources	Importerte {n} kilder
-	In Default apps, choose WordWaraq for the document types you want it to open.	Under Standardapper velger du WordWaraq for dokumenttypene du vil at den skal åpne.
+	In Default apps, choose WriteWaraq for the document types you want it to open.	Under Standardapper velger du WriteWaraq for dokumenttypene du vil at den skal åpne.
 	In equations, typing a name after a backslash replaces it with its symbol.	I formler blir et navn du skriver etter en omvendt skråstrek, erstattet med symbolet sitt.
 	In Front of Text	Foran teksten
 	In Line with Text	På linje med teksten
@@ -1121,7 +1121,7 @@ numerals	Hindi	Hindi
 	Keep lines together	Hold linjene samlet
 	Keep me around	Bli gjerne
 	Keep Text Only	Behold bare tekst
-	Keep the password somewhere safe: without it nobody, WordWaraq included, can open the document. Leave both boxes empty to remove the password.	Oppbevar passordet et trygt sted: uten det kan ingen, heller ikke WordWaraq, åpne dokumentet. La begge feltene stå tomme for å fjerne passordet.
+	Keep the password somewhere safe: without it nobody, WriteWaraq included, can open the document. Leave both boxes empty to remove the password.	Oppbevar passordet et trygt sted: uten det kan ingen, heller ikke WriteWaraq, åpne dokumentet. La begge feltene stå tomme for å fjerne passordet.
 	Keep with Next	Hold sammen med neste
 	Keep with next	Hold sammen med neste
 	Keeps the fonts and formatting of the copied text.	Beholder skriftene og formateringen i den kopierte teksten.
@@ -1254,7 +1254,7 @@ template	Letter	Brev
 	Mail Merge	Brevfletting
 	Mailings	Utsendelser
 	Main entry:	Hovedoppføring:
-	Make WordWaraq the default for Word documents…	Gjør WordWaraq til standard for Word-dokumenter…
+	Make WriteWaraq the default for Word documents…	Gjør WriteWaraq til standard for Word-dokumenter…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Gjør båndet, menyene og dialogene større eller mindre. «Auto» følger systemets skjermskalering; 100 % er én skjermpiksel per punkt. Dokumentzoom stilles inn for seg.
 	Manage Sources	Behandle kilder
 	Manage Styles	Behandle stiler
@@ -1297,7 +1297,7 @@ template	Letter	Brev
 	Mirror indents	Speilvendte innrykk
 	Mirror margins	Speilvendte marger
 	Mirrored	Speilvendt
-	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WordWaraq contributors.	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team og bidragsyterne til WordWaraq.
+	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WriteWaraq contributors.	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team og bidragsyterne til WriteWaraq.
 	MLA	MLA
 	mm	mm
 	Moderate	Moderat
@@ -1398,7 +1398,7 @@ template	Letter	Brev
 	No Soft Edges	Ingen myke kanter
 	No sources yet.	Ingen kilder ennå.
 	No Spacing	Ingen avstand
-	No spelling dictionary for {language} is installed, so it isn't checked. WordWaraq looks for the Hunspell dictionary {name} in the WORDWARAQ_DICTIONARIES folder and in the usual system locations.	Ingen staveordbok for {language} er installert, så språket blir ikke kontrollert. WordWaraq ser etter Hunspell-ordboken {name} i mappen WORDWARAQ_DICTIONARIES og på de vanlige stedene i systemet.
+	No spelling dictionary for {language} is installed, so it isn't checked. WriteWaraq looks for the Hunspell dictionary {name} in the WRITEWARAQ_DICTIONARIES folder and in the usual system locations.	Ingen staveordbok for {language} er installert, så språket blir ikke kontrollert. WriteWaraq ser etter Hunspell-ordboken {name} i mappen WRITEWARAQ_DICTIONARIES og på de vanlige stedene i systemet.
 	No templates match your search.	Ingen maler samsvarer med søket.
 	No Transform	Ingen transformering
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Ingen ord ennå. «Legg til i ordboken» på et feilstavet ord legger det her.
@@ -1468,7 +1468,7 @@ template	Letter	Brev
 	Offset: Top Right	Forskyvning: oppe til høyre
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Gamle menytaster: Alt, {keys}. Fortsett å skrive, eller trykk Esc for å avbryte.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	På: markøren glir til den nye plasseringen når du skriver eller bruker piltastene, og blinkingen tones inn og ut. Av: den hopper og blinker av og på.
-	On: WordWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	På: WordWaraq åpnes på Fil › Hjem, med et tomt dokument, malene og de nylige dokumentene dine. Av: WordWaraq åpner et tomt dokument.
+	On: WriteWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	På: WriteWaraq åpnes på Fil › Hjem, med et tomt dokument, malene og de nylige dokumentene dine. Av: WriteWaraq åpner et tomt dokument.
 	One	Én
 	One half	En halv
 	One label per recipient	Én etikett per mottaker
@@ -1485,11 +1485,11 @@ template	Letter	Brev
 	Only web (http, https) and email (mailto) links can be followed	Bare nettlenker (http, https) og e-postlenker (mailto) kan følges
 spacing	Open	Åpen
 	Open a document first	Åpne et dokument først
-	Open a file with WordWaraq's own browser when the system file dialog doesn't appear.	Åpne en fil med WordWaraqs egen filutforsker når systemets fildialog ikke vises.
+	Open a file with WriteWaraq's own browser when the system file dialog doesn't appear.	Åpne en fil med WriteWaraqs egen filutforsker når systemets fildialog ikke vises.
 	OpenDocument Text (*.odt)	OpenDocument-tekst (*.odt)
 	Opening print dialog…	Åpner utskriftsdialogen…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordWaraq from now on.	Åpner .docx-, .doc-, .rtf- og .odt-filer og Word-maler med WordWaraq fra nå av.
-	Opens Settings › Default apps, where you choose WordWaraq for .docx and the other document types.	Åpner Innstillinger › Standardapper, der du velger WordWaraq for .docx og de andre dokumenttypene.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WriteWaraq from now on.	Åpner .docx-, .doc-, .rtf- og .odt-filer og Word-maler med WriteWaraq fra nå av.
+	Opens Settings › Default apps, where you choose WriteWaraq for .docx and the other document types.	Åpner Innstillinger › Standardapper, der du velger WriteWaraq for .docx og de andre dokumenttypene.
 	Operator	Operator
 	Operator Structures	Operatorstrukturer
 	Operators	Operatorer
@@ -1760,7 +1760,7 @@ spacing	Open	Åpen
 	Replay	Spill av på nytt
 	Research	Kildesøk
 	Researcher	Kildesøk
-	Researcher needs an online service; WordWaraq keeps your documents offline.	Kildesøk krever en nett-tjeneste; WordWaraq holder dokumentene dine frakoblet.
+	Researcher needs an online service; WriteWaraq keeps your documents offline.	Kildesøk krever en nett-tjeneste; WriteWaraq holder dokumentene dine frakoblet.
 	Reset All…	Tilbakestill alle…
 	Reset Character Formatting	Tilbakestill tegnformatering
 	Reset Crop	Tilbakestill beskjæring
@@ -1971,7 +1971,7 @@ spacing	Open	Åpen
 	Show the equation on a line of its own	Vis formelen på en egen linje
 	Show the mini toolbar when text is selected	Vis miniverktøylinjen når tekst er merket
 	Show the ribbon	Vis båndet
-	Show the Start screen when WordWaraq starts	Vis startskjermen når WordWaraq starter
+	Show the Start screen when WriteWaraq starts	Vis startskjermen når WriteWaraq starter
 	Show the tips you asked not to see again.	Vis tipsene du ba om å ikke se igjen.
 	Show/Hide ¶	Vis/skjul ¶
 	Show/Hide ¶ (Ctrl+Shift+8) shows the spaces, tabs and breaks hiding in your text.	Vis/skjul ¶ (Ctrl+Shift+8) viser mellomrommene, tabulatorene og skiftene som skjuler seg i teksten.
@@ -2037,7 +2037,7 @@ spacing	Open	Åpen
 	Sort by:	Sorter etter:
 	Sort order:	Sorteringsrekkefølge:
 	Sort Recipients	Sorter mottakere
-	Source code: github.com/waraq-apps/wordwaraq	Kildekode: github.com/waraq-apps/wordwaraq
+	Source code: github.com/waraq-apps/writewaraq	Kildekode: github.com/waraq-apps/writewaraq
 	Source Manager	Kildebehandling
 	Source type:	Kildetype:
 	Sources in this document:	Kilder i dette dokumentet:
@@ -2215,7 +2215,7 @@ numerals	System	Systemets
 	The spelling and grammar check is complete.	Stave- og grammatikk-kontrollen er fullført.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Staveordboken for {language} kunne ikke leses, så språket blir ikke kontrollert. Fil: {file}. Årsak: {reason}
 	the Spike is empty	samlebunken er tom
-	The system file dialog isn't available, so WordWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemets fildialog er ikke tilgjengelig, så WordWaraq viser sin egen. For å få systemdialogen installerer du en filvelgerportal (som xdg-desktop-portal-gtk) eller zenity.
+	The system file dialog isn't available, so WriteWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemets fildialog er ikke tilgjengelig, så WriteWaraq viser sin egen. For å få systemdialogen installerer du en filvelgerportal (som xdg-desktop-portal-gtk) eller zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	Teksten ved innsettingspunktet er merket med «Ikke kontroller staving eller grammatikk».
 	The time right now	Klokkeslettet akkurat nå
 	Theme Colors	Temafarger
@@ -2235,7 +2235,7 @@ numerals	System	Systemets
 	Thick Frame	Tykk ramme
 	Thin	Tynn
 	This cannot be undone. Your original file stays unchanged.	Dette kan ikke angres. Originalfilen forblir uendret.
-	this chart was made in another program: WordWaraq shows it but can't edit it	dette diagrammet ble laget i et annet program: WordWaraq viser det, men kan ikke redigere det
+	this chart was made in another program: WriteWaraq shows it but can't edit it	dette diagrammet ble laget i et annet program: WriteWaraq viser det, men kan ikke redigere det
 	This document	Dette dokumentet
 	This field has no options.	Dette feltet har ingen alternativer.
 	This folder can't be read: {error}	Denne mappen kan ikke leses: {error}
@@ -2245,7 +2245,7 @@ numerals	System	Systemets
 	This password type isn't supported.	Denne passordtypen støttes ikke.
 	This point forward	Herfra og videre
 	This section	Denne seksjonen
-	this SmartArt was made in another program: WordWaraq shows it but can't edit it	denne SmartArt-grafikken ble laget i et annet program: WordWaraq viser den, men kan ikke redigere den
+	this SmartArt was made in another program: WriteWaraq shows it but can't edit it	denne SmartArt-grafikken ble laget i et annet program: WriteWaraq viser den, men kan ikke redigere den
 	this text box is already linked: break the link first	denne tekstboksen er allerede koblet: bryt koblingen først
 	Three	Tre
 	Through	Gjennom
@@ -2257,7 +2257,7 @@ preview	Title	Tittel
 	Title Bar	Tittellinje
 	Title from the document properties	Tittel fra dokumentegenskapene
 	Title:	Tittel:
-	To open Word documents with WordWaraq by default: select one in Finder, choose File › Get Info, pick WordWaraq under Open with, then click Change All.	Slik åpner du Word-dokumenter med WordWaraq som standard: merk et dokument i Finder, velg Arkiv › Vis info, velg WordWaraq under Åpne med, og klikk deretter på Endre alle.
+	To open Word documents with WriteWaraq by default: select one in Finder, choose File › Get Info, pick WriteWaraq under Open with, then click Change All.	Slik åpner du Word-dokumenter med WriteWaraq som standard: merk et dokument i Finder, velg Arkiv › Vis info, velg WriteWaraq under Åpne med, og klikk deretter på Endre alle.
 	To:	Til:
 	TOA Heading	Overskrift for rettskildeliste
 	TOC Heading	Overskrift for innholdsfortegnelse
@@ -2421,8 +2421,8 @@ preview	Title	Tittel
 	Word XML Document (*.xml)	Word XML-dokument (*.xml)
 	WordArt	WordArt
 	WordArt Styles	WordArt-stiler
-	WordWaraq	WordWaraq
-	WordWaraq is now the default app for Word documents.	WordWaraq er nå standardappen for Word-dokumenter.
+	WriteWaraq	WriteWaraq
+	WriteWaraq is now the default app for Word documents.	WriteWaraq er nå standardappen for Word-dokumenter.
 	Words only	Bare ord
 	Wrap Text	Tekstbryting
 	Wrap Text Sides	Sider for tekstbryting
@@ -2456,7 +2456,7 @@ preview	Title	Tittel
 	{language} (no dictionary)	{language} (ingen ordbok)
 	{language} is now the document's default language.	{language} er nå standardspråket for dokumentet.
 	{language}: no dictionary found	{language}: fant ingen ordbok
-	{language}: WordWaraq doesn't check spelling or grammar in this language yet.	{language}: WordWaraq kontrollerer ikke staving eller grammatikk på dette språket ennå.
+	{language}: WriteWaraq doesn't check spelling or grammar in this language yet.	{language}: WriteWaraq kontrollerer ikke staving eller grammatikk på dette språket ennå.
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (kan ikke leses: {reason})
 	{names} and {n} more	{names} og {n} til
@@ -2496,7 +2496,7 @@ preview	Title	Tittel
 	Grammar built in	Grammatikk er innebygd
 	Install spelling ({size})	Installer rettskriving ({size})
 	Its dictionary couldn't be read: {reason}	Ordboken kunne ikke leses: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordWaraq then downloads language packs and fonts from GitHub.	Nedlasting er slått av. Et klikk på «Legg til et språk…» eller «Installer» slår den på: WordWaraq laster da ned språkpakker og skrifttyper fra GitHub.
+	Downloading is off. Clicking Add a language… or Install turns it on: WriteWaraq then downloads language packs and fonts from GitHub.	Nedlasting er slått av. Et klikk på «Legg til et språk…» eller «Installer» slår den på: WriteWaraq laster da ned språkpakker og skrifttyper fra GitHub.
 	Search:	Søk:
 	Dutch, Nederlands or nl	Nederlandsk, Nederlands eller nl
 	No languages to show yet.	Ingen språk å vise ennå.

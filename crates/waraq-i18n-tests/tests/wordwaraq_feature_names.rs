@@ -1,5 +1,5 @@
-//! Descriptive names cover every locale currently offered by WordWaraq. Legacy rows remain
-//! available to earlier app pins; advancing WordWaraq's pin is a separate app change.
+//! Descriptive names cover every locale currently offered by WriteWaraq. Legacy rows remain
+//! available to earlier app pins; advancing WriteWaraq's pin is a separate app change.
 
 const LOCALES: &[&str] = &[
     "ar", "bg", "cs", "da", "de", "es", "et", "fr", "hr", "hu", "it", "ja", "ko", "nl", "pl",
@@ -16,7 +16,7 @@ const SOURCES: &[(&str, &str)] = &[
     ("", "select a diagram first"),
     (
         "",
-        "this diagram was made in another program: WordWaraq shows it but can't edit it",
+        "this diagram was made in another program: WriteWaraq shows it but can't edit it",
     ),
     ("", "this diagram can't be edited"),
     ("@msg", "a diagram holds at most {MAX_ITEMS} items"),
@@ -25,7 +25,7 @@ const SOURCES: &[(&str, &str)] = &[
 ];
 
 #[test]
-fn wordwaraq_descriptive_feature_names_cover_offered_locales() {
+fn writewaraq_descriptive_feature_names_cover_offered_locales() {
     for locale in LOCALES {
         let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
             .join(format!("../../locales/{locale}/wordwaraq.tsv"));
@@ -58,11 +58,11 @@ fn wordwaraq_descriptive_feature_names_cover_offered_locales() {
     }
 }
 
-// Shared glossary with GridWaraq's naming change (waraq-apps/gridwaraq#3622; `de` and `uk`
+// Shared glossary with SheetsWaraq's naming change (waraq-apps/sheetswaraq#3622; `de` and `uk`
 // changed here so Diagram differs from Chart).
 // These values make deliberate wording changes visible in both apps' reviews. The catalog
 // checker remains self-contained; it must not read another repository at test time.
-const GRIDWARAQ_SHARED_GLOSSARY: &[(&str, &str, &str)] = &[
+const SHEETSWARAQ_SHARED_GLOSSARY: &[(&str, &str, &str)] = &[
     ("cs", "Diagram", "Ozdobný text"),
     ("de", "Schema", "Dekorativer Text"),
     ("es", "Diagrama", "Texto decorativo"),
@@ -83,8 +83,8 @@ const GRIDWARAQ_SHARED_GLOSSARY: &[(&str, &str, &str)] = &[
 ];
 
 #[test]
-fn wordwaraq_shared_feature_terms_match_the_suite_glossary() {
-    for (locale, diagram, decorative_text) in GRIDWARAQ_SHARED_GLOSSARY {
+fn writewaraq_shared_feature_terms_match_the_suite_glossary() {
+    for (locale, diagram, decorative_text) in SHEETSWARAQ_SHARED_GLOSSARY {
         let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
             .join(format!("../../locales/{locale}/wordwaraq.tsv"));
         let text = std::fs::read_to_string(path).unwrap();
@@ -110,7 +110,7 @@ fn row<'a>(text: &'a str, source: &str) -> Option<&'a str> {
 }
 
 #[test]
-fn wordwaraq_diagram_labels_differ_from_chart_labels() {
+fn writewaraq_diagram_labels_differ_from_chart_labels() {
     for locale in LOCALES {
         let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
             .join(format!("../../locales/{locale}/wordwaraq.tsv"));

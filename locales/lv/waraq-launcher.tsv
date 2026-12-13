@@ -177,7 +177,7 @@ lightwaraq	Photo library and raw development	Fotoattēlu bibliotēka un RAW fail
 	Pictures couldn't be loaded. Reopen this page to try again.	Neizdevās ielādēt attēlus. Lai mēģinātu vēlreiz, atveriet šo lapu no jauna.
 	Platforms	Platformas
 	Portable (.zip)	Pārnēsājama (.zip)
-deckwaraq	Presentations and slide shows	Prezentācijas un slaidrādes
+slideswaraq	Presentations and slide shows	Prezentācijas un slaidrādes
 	Previous app	Iepriekšējā lietotne
 	Previous picture (←)	Iepriekšējais attēls (←)
 	Questions, ideas and news from the Waraq team	Jautājumi, idejas un jaunumi no Waraq komandas
@@ -218,7 +218,7 @@ month	Sep	sept.
 @id	sort.released	Jaunākais laidiens
 @id	sort.status	Statuss
 @id	sort.suite	Komplekta secība
-gridwaraq	Spreadsheets and data	Izklājlapas un dati
+sheetswaraq	Spreadsheets and data	Izklājlapas un dati
 	Start Waraq Hub when I log in	Palaist Waraq Hub pēc pieteikšanās
 	Stop waiting; the update can be started again later	Pārtraukt gaidīšanu; atjaunināšanu var sākt vēlāk
 	Suite order	Komplekta secība
@@ -269,7 +269,7 @@ filmwaraq	Video editing, color and sound	Video rediģēšana, krāsas un skaņa
 	What's new	Jaunumi
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ja ieslēgts, atverot palaidēju no izvēļņu joslas, tā logs tiek parādīts jūsu pašreizējā darbvirsmā. Ja izslēgts, macOS pārslēdz uz darbvirsmu, kurā logs atradās.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows to noņems tāpat kā jebkuru instalētu programmu. Jūsu dokumenti un iestatījumi paliks.
-wordwaraq	Writing and document design	Rakstīšana un dokumentu noformēšana
+writewaraq	Writing and document design	Rakstīšana un dokumentu noformēšana
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Sistēmas pakotņu pārvaldnieks to noņems un var prasīt jūsu paroli. Jūsu dokumenti un iestatījumi paliks.
 	{a} and {b}	{a} un {b}
 	{count} updates are available	Pieejami atjauninājumi: {count}

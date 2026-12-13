@@ -168,7 +168,7 @@ lightwaraq	Photo library and raw development	Biblioteka fotografija i razvijanje
 	Pictures couldn't be loaded. Reopen this page to try again.	Slike nije moguće učitati. Ponovo otvorite ovu stranicu da pokušate opet.
 	Platforms	Platforme
 	Portable (.zip)	Prenosivo (.zip)
-deckwaraq	Presentations and slide shows	Prezentacije i projekcije slajdova
+slideswaraq	Presentations and slide shows	Prezentacije i projekcije slajdova
 	Previous picture (←)	Prethodna slika (←)
 	Questions, ideas and news from the Waraq team	Pitanja, ideje i novosti od Waraq tima
 	Quit Waraq Hub	Zatvori Waraq Hub
@@ -206,7 +206,7 @@ month	Sep	sep
 @id	sort.released	Najnovije izdanje
 @id	sort.status	Status
 @id	sort.suite	Redoslijed u paketu
-gridwaraq	Spreadsheets and data	Tabele i podaci
+sheetswaraq	Spreadsheets and data	Tabele i podaci
 	Start Waraq Hub when I log in	Pokreni Waraq Hub pri prijavi
 	Stop waiting; the update can be started again later	Prestani čekati; ažuriranje se može ponovo pokrenuti kasnije
 	Suite order	Redoslijed u paketu
@@ -256,7 +256,7 @@ filmwaraq	Video editing, color and sound	Uređivanje videa, boja i zvuka
 	What's new	Šta je novo
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Kad je uključeno, otvaranje pokretača iz trake menija dovodi njegov prozor na radnu površinu na kojoj se nalazite. Kad je isključeno, macOS vas prebacuje na radnu površinu na kojoj je bio prozor.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows će je ukloniti kao svaki instalirani program. Vaši dokumenti i postavke ostaju.
-wordwaraq	Writing and document design	Pisanje i dizajn dokumenata
+writewaraq	Writing and document design	Pisanje i dizajn dokumenata
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Upravitelj paketa vašeg sistema će je ukloniti i možda zatražiti lozinku. Vaši dokumenti i postavke ostaju.
 	{a} and {b}	{a} i {b}
 	{count} updates are available	Dostupno je ažuriranja: {count}

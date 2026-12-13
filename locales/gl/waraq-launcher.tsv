@@ -168,7 +168,7 @@ lightwaraq	Photo library and raw development	Fototeca e revelado de raw
 	Pictures couldn't be loaded. Reopen this page to try again.	Non foi posíbel cargar as imaxes. Reabra esta páxina para tentalo de novo.
 	Platforms	Plataformas
 	Portable (.zip)	Portábel (.zip)
-deckwaraq	Presentations and slide shows	Presentacións e pases de diapositivas
+slideswaraq	Presentations and slide shows	Presentacións e pases de diapositivas
 	Previous picture (←)	Imaxe anterior (←)
 	Questions, ideas and news from the Waraq team	Preguntas, ideas e novas do equipo de Waraq
 	Quit Waraq Hub	Saír de Waraq Hub
@@ -206,7 +206,7 @@ month	Sep	Set
 @id	sort.released	Publicado
 @id	sort.status	Estado
 @id	sort.suite	Orde da suite
-gridwaraq	Spreadsheets and data	Follas de cálculo e datos
+sheetswaraq	Spreadsheets and data	Follas de cálculo e datos
 	Start Waraq Hub when I log in	Iniciar Waraq Hub ao iniciar sesión
 	Stop waiting; the update can be started again later	Deter a espera; a actualización pódese reiniciar máis tarde
 	Suite order	Orde da suite
@@ -256,7 +256,7 @@ filmwaraq	Video editing, color and sound	Edición de vídeo, cor e son
 	What's new	Novidades
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Cando está activado, ao abrir o lanzador dende a barra de menús a xanela móvese ao escritorio actual. Cando está desactivado, macOS cambia ao escritorio onde estaba a xanela.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows retiraralo como calquera programa instalado. Os seus documentos e axustes conservaranse.
-wordwaraq	Writing and document design	Redacción e deseño de documentos
+writewaraq	Writing and document design	Redacción e deseño de documentos
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	O xestor de paquetes do sistema retiraralo e pode solicitar o seu contrasinal. Os seus documentos e axustes conservaranse.
 	{a} and {b}	{a} e {b}
 	{count} updates are available	Hai {count} actualizacións dispoñíbeis

@@ -1,4 +1,4 @@
-# Slovenčina (sk) interface catalog for WordWaraq.
+# Slovenčina (sk) interface catalog for WriteWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -60,7 +60,7 @@
 	AaBbCcDd	AaÁáČčĎď
 	AaBbYyZz	AaÁáÔôŽž
 	About	O aplikácii
-	About WordWaraq	O aplikácii WordWaraq
+	About WriteWaraq	O aplikácii WriteWaraq
 	Above Chart	Nad grafom
 	Above the item	Nad položkou
 	Above/below	Nad/pod
@@ -246,7 +246,7 @@ numerals	Arabic	Západné číslice
 	Automatically Update Document Styles	Automaticky aktualizovať štýly dokumentu
 	Automatically update document styles	Automaticky aktualizovať štýly dokumentu
 	AutoSave	Automatické ukladanie
-	AutoSave documents you have saved in WordWaraq	Automaticky ukladať dokumenty uložené vo WordWaraqe
+	AutoSave documents you have saved in WriteWaraq	Automaticky ukladať dokumenty uložené vo WriteWaraqe
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Automatické ukladanie zlyhalo: {error}. Uložte dokument, aby sa znova zaplo.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Automatické ukladanie nie je v prehliadači dostupné: nemôže zapisovať do vašich súborov. Uložením sa stiahne kópia.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	Automatické ukladanie podporuje iba súbory .docx, .odt a .rtf; formát {name} nezachová celé formátovanie. Uložte ako .docx, aby sa zaplo automatické ukladanie.
@@ -331,7 +331,7 @@ numerals	Arabic	Západné číslice
 	Brighter +20%	Jas +20 %
 	Brightness, contrast and sharpness	Jas, kontrast a ostrosť
 	Bring Forward	Preniesť dopredu
-	Browse in WordWaraq…	Prehľadávať vo WordWaraqe…
+	Browse in WriteWaraq…	Prehľadávať vo WriteWaraqe…
 	Browse…	Prehľadávať…
 	Building Block Gallery Content Control	Ovládací prvok obsahu galérie preddefinovaných prvkov
 	Built-In	Vstavané
@@ -582,7 +582,7 @@ numerals	Context	Podľa okolitého textu
 	Cosine Function	Funkcia kosínus
 	Cotangent Function	Funkcia kotangens
 	Couldn't download {name}: {error}	Nepodarilo sa stiahnuť {name}: {error}
-	Couldn't make WordWaraq the default: {error}	Nepodarilo sa nastaviť WordWaraq ako predvolenú aplikáciu: {error}
+	Couldn't make WriteWaraq the default: {error}	Nepodarilo sa nastaviť WriteWaraq ako predvolenú aplikáciu: {error}
 	Couldn't open {path}: {error}	Nepodarilo sa otvoriť {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Dokument {name} sa nepodarilo uložiť, preto zostal otvorený a nič sa nestratilo: {error}
 	Count by:	Počítať podľa:
@@ -897,7 +897,7 @@ numerals	Context	Podľa okolitého textu
 	Even Page	Párna strana
 	Even pages only	Iba párne strany
 	Every change is recorded as a tracked change.	Každá zmena sa zaznamená ako sledovaná zmena.
-	Every command is available to scripts and AI agents: run `wordwaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Každý príkaz je dostupný skriptom a agentom AI: spustite `wordwaraq-cli mcp` pre server MCP alebo aplikáciu spustite s `--control <port>` pre riadiaci kanál JSON.
+	Every command is available to scripts and AI agents: run `writewaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Každý príkaz je dostupný skriptom a agentom AI: spustite `writewaraq-cli mcp` pre server MCP alebo aplikáciu spustite s `--control <port>` pre riadiaci kanál JSON.
 	Every field needs a name.	Každé pole musí mať názov.
 	Everyone	Všetci
 	Exactly	Presne
@@ -1039,7 +1039,7 @@ numerals	Context	Podľa okolitého textu
 	General	Všeobecné
 	Geometry	Geometria
 	German (Germany)	Nemčina (Nemecko)
-	waraqapps.com/apps/wordwaraq	waraqapps.com/apps/wordwaraq
+	waraqapps.com/apps/writewaraq	waraqapps.com/apps/writewaraq
 	Glow	Žiara
 	Glow Colors	Farby žiary
 	Go Back	Späť
@@ -1165,7 +1165,7 @@ numerals	Hindi	Východoarabské číslice
 	Imported 1 source	Importoval sa 1 zdroj
 	Imported {n} sources	Importovaných zdrojov: {n}
 	Import…	Importovať…
-	In Default apps, choose WordWaraq for the document types you want it to open.	V časti Predvolené aplikácie vyberte WordWaraq pre typy dokumentov, ktoré ním chcete otvárať.
+	In Default apps, choose WriteWaraq for the document types you want it to open.	V časti Predvolené aplikácie vyberte WriteWaraq pre typy dokumentov, ktoré ním chcete otvárať.
 	In equations, typing a name after a backslash replaces it with its symbol.	Keď v rovnici napíšete za spätnú lomku názov, nahradí sa príslušným symbolom.
 	In Front of Text	Pred textom
 	In Line with Text	V riadku s textom
@@ -1303,7 +1303,7 @@ numerals	Hindi	Východoarabské číslice
 	Keep Lines Together	Zviazať riadky
 	Keep lines together	Zviazať riadky
 	Keep Text Only	Ponechať len text
-	Keep the password somewhere safe: without it nobody, WordWaraq included, can open the document. Leave both boxes empty to remove the password.	Heslo si bezpečne uschovajte: bez neho dokument neotvorí nikto vrátane WordWaraqu. Ak chcete heslo odstrániť, nechajte obe polia prázdne.
+	Keep the password somewhere safe: without it nobody, WriteWaraq included, can open the document. Leave both boxes empty to remove the password.	Heslo si bezpečne uschovajte: bez neho dokument neotvorí nikto vrátane WriteWaraqu. Ak chcete heslo odstrániť, nechajte obe polia prázdne.
 	Keep with Next	Zviazať s nasledujúcim
 	Keep with next	Zviazať s nasledujúcim
 	Keeps the fonts and formatting of the copied text.	Zachová písma a formátovanie skopírovaného textu.
@@ -1468,7 +1468,7 @@ template	Letter	List
 	Mail Merge	Hromadná korešpondencia
 	Mailings	Korešpondencia
 	Main entry:	Hlavná položka:
-	Make WordWaraq the default for Word documents…	Nastaviť WordWaraq ako predvolenú aplikáciu pre dokumenty Wordu…
+	Make WriteWaraq the default for Word documents…	Nastaviť WriteWaraq ako predvolenú aplikáciu pre dokumenty Wordu…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Zväčšuje alebo zmenšuje pás s nástrojmi, ponuky a dialógové okná. Automatická veľkosť sa riadi mierkou zobrazenia systému; pri 100 % zodpovedá jeden bod jednému pixelu obrazovky. Priblíženie dokumentu sa nastavuje samostatne.
 	Manage Sources	Spravovať zdroje
 	Manage Styles	Spravovať štýly
@@ -1520,7 +1520,7 @@ template	Letter	List
 	Mirror indents	Zrkadliť odsadenia
 	Mirror margins	Zrkadlové okraje
 	Mirrored	Zrkadlové
-	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WordWaraq contributors.	MIT OR Apache-2.0. Autorské práva (c) 2026 Waraq Team a prispievatelia projektu WordWaraq.
+	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WriteWaraq contributors.	MIT OR Apache-2.0. Autorské práva (c) 2026 Waraq Team a prispievatelia projektu WriteWaraq.
 	MLA	MLA
 	mm	mm
 	Model	Model
@@ -1587,8 +1587,8 @@ template	Letter	List
 	New documents will use this page setup.	Nové dokumenty budú používať toto nastavenie strany.
 	New documents will use this paragraph formatting.	Nové dokumenty budú používať toto formátovanie odseku.
 	New documents will use this style.	Nové dokumenty budú používať tento štýl.
-	New documents will use WordWaraq's built-in formatting.	Nové dokumenty budú používať vstavané formátovanie WordWaraqu.
-	New documents will use WordWaraq's built-in formatting. Your saved defaults can't be recovered. Reset?	Nové dokumenty budú používať vstavané formátovanie WordWaraqu. Uložené predvolené nastavenia sa už nebudú dať vrátiť. Obnoviť?
+	New documents will use WriteWaraq's built-in formatting.	Nové dokumenty budú používať vstavané formátovanie WriteWaraqu.
+	New documents will use WriteWaraq's built-in formatting. Your saved defaults can't be recovered. Reset?	Nové dokumenty budú používať vstavané formátovanie WriteWaraqu. Uložené predvolené nastavenia sa už nebudú dať vrátiť. Obnoviť?
 	New Drawing Canvas	Nové kresliace plátno
 	New Entry	Nová položka
 	New from Template	Nový zo šablóny
@@ -1647,7 +1647,7 @@ template	Letter	List
 	No Soft Edges	Bez mäkkých okrajov
 	No sources yet.	Zatiaľ žiadne zdroje.
 	No Spacing	Bez medzier
-	No spelling dictionary for {language} is installed, so it isn't checked. WordWaraq looks for the Hunspell dictionary {name} in the WORDWARAQ_DICTIONARIES folder and in the usual system locations.	Pre jazyk {language} nie je nainštalovaný pravopisný slovník, preto sa nekontroluje. WordWaraq hľadá slovník Hunspell {name} v priečinku WORDWARAQ_DICTIONARIES a v bežných systémových umiestneniach.
+	No spelling dictionary for {language} is installed, so it isn't checked. WriteWaraq looks for the Hunspell dictionary {name} in the WRITEWARAQ_DICTIONARIES folder and in the usual system locations.	Pre jazyk {language} nie je nainštalovaný pravopisný slovník, preto sa nekontroluje. WriteWaraq hľadá slovník Hunspell {name} v priečinku WRITEWARAQ_DICTIONARIES a v bežných systémových umiestneniach.
 	No templates match your search.	Vášmu hľadaniu nezodpovedajú žiadne šablóny.
 	No Transform	Bez transformácie
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Zatiaľ žiadne slová. Pridáte ich sem voľbou Pridať do slovníka pri nesprávne napísanom slove.
@@ -1725,7 +1725,7 @@ template	Letter	List
 	Omit	Vynechať
 	On	Zapnuté
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Zapnuté: kurzor sa pri písaní alebo použití šípok plynulo presúva na nové miesto a jeho blikanie sa postupne stráca. Vypnuté: kurzor skáče a prudko bliká.
-	On: WordWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Zapnuté: WordWaraq sa otvorí v Súbor › Domov s prázdnym dokumentom, šablónami a vašimi nedávnymi dokumentmi. Vypnuté: otvorí sa prázdny dokument.
+	On: WriteWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Zapnuté: WriteWaraq sa otvorí v Súbor › Domov s prázdnym dokumentom, šablónami a vašimi nedávnymi dokumentmi. Vypnuté: otvorí sa prázdny dokument.
 	One	Jeden
 	One half	Jedna polovica
 	One label per recipient	Jeden štítok na príjemcu
@@ -1743,11 +1743,11 @@ template	Letter	List
 	Only web (http, https) and email (mailto) links can be followed	Otvárať možno len webové odkazy (http, https) a e-mailové odkazy (mailto)
 	Open	Otvoriť
 	Open a document first	Najprv otvorte dokument
-	Open a file with WordWaraq's own browser when the system file dialog doesn't appear.	Keď sa nezobrazí systémové okno na výber súboru, otvorte súbor vo vlastnom prehliadači súborov WordWaraqu.
+	Open a file with WriteWaraq's own browser when the system file dialog doesn't appear.	Keď sa nezobrazí systémové okno na výber súboru, otvorte súbor vo vlastnom prehliadači súborov WriteWaraqu.
 	OpenDocument Text (*.odt)	Text OpenDocument (*.odt)
 	Opening print dialog…	Otvára sa okno tlače…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordWaraq from now on.	Odteraz sa súbory .docx, .doc, .rtf a .odt a šablóny Wordu budú otvárať vo WordWaraqe.
-	Opens Settings › Default apps, where you choose WordWaraq for .docx and the other document types.	Otvorí nastavenia › Predvolené aplikácie, kde vyberiete WordWaraq pre súbory .docx a ďalšie typy dokumentov.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WriteWaraq from now on.	Odteraz sa súbory .docx, .doc, .rtf a .odt a šablóny Wordu budú otvárať vo WriteWaraqe.
+	Opens Settings › Default apps, where you choose WriteWaraq for .docx and the other document types.	Otvorí nastavenia › Predvolené aplikácie, kde vyberiete WriteWaraq pre súbory .docx a ďalšie typy dokumentov.
 	Operator	Operátor
 	Operator Structures	Štruktúry operátorov
 	Operators	Operátory
@@ -2062,7 +2062,7 @@ template	Letter	List
 	Report	Správa
 	Research	Výskum
 	Researcher	Výskumník
-	Researcher needs an online service; WordWaraq keeps your documents offline.	Výskumník potrebuje online službu; WordWaraq uchováva vaše dokumenty offline.
+	Researcher needs an online service; WriteWaraq keeps your documents offline.	Výskumník potrebuje online službu; WriteWaraq uchováva vaše dokumenty offline.
 	Reset	Obnoviť
 	Reset All…	Obnoviť všetko…
 	Reset Character Formatting	Obnoviť formátovanie znakov
@@ -2304,7 +2304,7 @@ template	Letter	List
 	Show the equation on a line of its own	Zobraziť rovnicu na samostatnom riadku
 	Show the mini toolbar when text is selected	Pri výbere textu zobraziť minipanel nástrojov
 	Show the ribbon	Zobraziť pás s nástrojmi
-	Show the Start screen when WordWaraq starts	Pri spustení WordWaraqu zobraziť úvodnú obrazovku
+	Show the Start screen when WriteWaraq starts	Pri spustení WriteWaraqu zobraziť úvodnú obrazovku
 	Show/Hide ¶	Zobraziť alebo skryť ¶
 	Show\nComments	Zobraziť\nkomentáre
 	Showing the first {count} items.	Zobrazené položky od začiatku: {count}.
@@ -2374,7 +2374,7 @@ template	Letter	List
 	Sort by:	Zoradiť podľa:
 	Sort order:	Poradie zoradenia:
 	Sort Recipients	Zoradiť príjemcov
-	Source code: github.com/waraq-apps/wordwaraq	Zdrojový kód: github.com/waraq-apps/wordwaraq
+	Source code: github.com/waraq-apps/writewaraq	Zdrojový kód: github.com/waraq-apps/writewaraq
 	Source Manager	Správca zdrojov
 	Source type:	Typ zdroja:
 	Sources in this document:	Zdroje v tomto dokumente:
@@ -2569,7 +2569,7 @@ numerals	System	Podľa systému
 	The margins don't fit on a page this size; make the margins smaller first.	Okraje sa na stranu tejto veľkosti nezmestia; najprv ich zmenšite.
 	The measurement must be between {min} and {max}.	Rozmer musí byť od {min} do {max}.
 	The new style takes the formatting of the current paragraph.	Nový štýl prevezme formátovanie aktuálneho odseku.
-	The Normal template couldn't be read, so this document uses WordWaraq's built-in formatting.	Šablónu Normálne sa nepodarilo prečítať, preto tento dokument používa vstavané formátovanie WordWaraqu.
+	The Normal template couldn't be read, so this document uses WriteWaraq's built-in formatting.	Šablónu Normálne sa nepodarilo prečítať, preto tento dokument používa vstavané formátovanie WriteWaraqu.
 	The number must be a divisor of {max}.	Číslo musí byť deliteľom čísla {max}.
 	The number must be between 1 and {max}.	Číslo musí byť od 1 do {max}.
 	the paragraph is empty	odsek je prázdny
@@ -2582,7 +2582,7 @@ numerals	System	Podľa systému
 	The spelling and grammar check is complete.	Kontrola pravopisu a gramatiky sa dokončila.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Pravopisný slovník pre jazyk {language} sa nepodarilo prečítať, preto sa pravopis tohto jazyka nekontroluje. Súbor: {file}. Dôvod: {reason}
 	the Spike is empty	zásobník výstrižkov je prázdny
-	The system file dialog isn't available, so WordWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systémové dialógové okno výberu súboru nie je dostupné, preto WordWaraq zobrazuje vlastné. Ak chcete používať systémové okno, nainštalujte portál na výber súborov (napríklad xdg-desktop-portal-gtk) alebo zenity.
+	The system file dialog isn't available, so WriteWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systémové dialógové okno výberu súboru nie je dostupné, preto WriteWaraq zobrazuje vlastné. Ak chcete používať systémové okno, nainštalujte portál na výber súborov (napríklad xdg-desktop-portal-gtk) alebo zenity.
 	The time right now	Aktuálny čas
 	Theme Colors	Farby motívu
 	Theme Fonts	Písma motívu
@@ -2602,7 +2602,7 @@ numerals	System	Podľa systému
 	Thickness	Hrúbka
 	Thin	Tenké
 	This cannot be undone. Your original file stays unchanged.	Tento krok sa nedá vrátiť späť. Pôvodný súbor zostane nezmenený.
-	this chart was made in another program: WordWaraq shows it but can't edit it	tento graf bol vytvorený v inom programe: WordWaraq ho zobrazí, ale nemôže ho upraviť
+	this chart was made in another program: WriteWaraq shows it but can't edit it	tento graf bol vytvorený v inom programe: WriteWaraq ho zobrazí, ale nemôže ho upraviť
 	This document	Tento dokument
 	This document has no bookmarks.	Tento dokument nemá žiadne záložky.
 	This document only?	Iba tento dokument?
@@ -2616,7 +2616,7 @@ numerals	System	Podľa systému
 	This section	Tento oddiel
 	this session has no Normal template (headless or without preferences)	táto relácia nemá šablónu Normálne (bez rozhrania alebo bez predvolieb)
 	this session has no Normal template (headless or without preferences): use "scope": "document"	táto relácia nemá šablónu Normálne (bez rozhrania alebo bez predvolieb): použite "scope": "document"
-	this SmartArt was made in another program: WordWaraq shows it but can't edit it	tento objekt SmartArt bol vytvorený v inom programe: WordWaraq ho zobrazí, ale nemôže ho upraviť
+	this SmartArt was made in another program: WriteWaraq shows it but can't edit it	tento objekt SmartArt bol vytvorený v inom programe: WriteWaraq ho zobrazí, ale nemôže ho upraviť
 	this text box is already linked: break the link first	toto textové pole je už prepojené: najprv zrušte prepojenie
 	Three	Tri
 	Through	Cez
@@ -2628,7 +2628,7 @@ preview	Title	Názov
 	Title Bar	Záhlavie okna
 	Title from the document properties	Názov z vlastností dokumentu
 	Title:	Názov:
-	To open Word documents with WordWaraq by default: select one in Finder, choose File › Get Info, pick WordWaraq under Open with, then click Change All.	Ak chcete otvárať dokumenty Wordu predvolene vo WordWaraqe, vo Finderi vyberte dokument, zvoľte Súbor › Informácie, v časti Otvoriť pomocou vyberte WordWaraq a potom kliknite na Zmeniť všetky.
+	To open Word documents with WriteWaraq by default: select one in Finder, choose File › Get Info, pick WriteWaraq under Open with, then click Change All.	Ak chcete otvárať dokumenty Wordu predvolene vo WriteWaraqe, vo Finderi vyberte dokument, zvoľte Súbor › Informácie, v časti Otvoriť pomocou vyberte WriteWaraq a potom kliknite na Zmeniť všetky.
 	To:	Do:
 	TOA Heading	Nadpis zoznamu právnych citácií
 	TOC Heading	Nadpis obsahu
@@ -2831,8 +2831,8 @@ preview	Title	Názov
 	Word XML Document (*.xml)	Dokument Word XML (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Štýly WordArt
-	WordWaraq	WordWaraq
-	WordWaraq is now the default app for Word documents.	WordWaraq je teraz predvolenou aplikáciou pre dokumenty Wordu.
+	WriteWaraq	WriteWaraq
+	WriteWaraq is now the default app for Word documents.	WriteWaraq je teraz predvolenou aplikáciou pre dokumenty Wordu.
 	Words	Slová
 	Words only	Iba slová
 	Wrap Text	Obtekanie textu
@@ -2904,7 +2904,7 @@ preview	Title	Názov
 	Grammar built in	Gramatika je zabudovaná
 	Install spelling ({size})	Nainštalovať pravopis ({size})
 	Its dictionary couldn't be read: {reason}	Jeho slovník sa nepodarilo prečítať: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordWaraq then downloads language packs and fonts from GitHub.	Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „Nainštalovať“ sa zapne: WordWaraq potom sťahuje jazykové balíky a písma z GitHubu.
+	Downloading is off. Clicking Add a language… or Install turns it on: WriteWaraq then downloads language packs and fonts from GitHub.	Sťahovanie je vypnuté. Kliknutím na „Pridať jazyk…“ alebo „Nainštalovať“ sa zapne: WriteWaraq potom sťahuje jazykové balíky a písma z GitHubu.
 	Search:	Hľadať:
 	Dutch, Nederlands or nl	Holandčina, Nederlands alebo nl
 	No languages to show yet.	Zatiaľ nie sú k dispozícii žiadne jazyky.

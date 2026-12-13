@@ -73,7 +73,7 @@ commit that has their translations.
   write them into waraq-i18n with the sync script, run from a waraq-i18n checkout:
 
   ```sh
-  tools/sync_app.py ../wordwaraq <SHA last synced> --ref my-branch
+  tools/sync_app.py ../writewaraq <SHA last synced> --ref my-branch
   ```
 
   The last synced SHA is the app's line in `ATTRIBUTION.md`. The script applies what the branch

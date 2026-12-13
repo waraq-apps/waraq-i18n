@@ -1,4 +1,4 @@
-# Deutsch (de) interface catalog for DeckWaraq.
+# Deutsch (de) interface catalog for SlidesWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -37,7 +37,7 @@
 	4 pictures with title	4 Bilder mit Titel
 	A fixed copy that keeps its layout on any device	Eine feste Kopie, die ihr Layout auf jedem Gerät behält
 	A photo album holds at most 48 pictures or text boxes	Ein Fotoalbum enthält höchstens 48 Bilder oder Textfelder
-	About DeckWaraq	Über DeckWaraq
+	About SlidesWaraq	Über SlidesWaraq
 	Accent 1	Akzent 1
 	Accent 2	Akzent 2
 	Accent 3	Akzent 3
@@ -279,13 +279,13 @@ dash style	Dash	Strich
 	Date and time	Datum und Uhrzeit
 	Decimal	Dezimal
 	Decimal Tab	Dezimaltabstopp
-	DeckWaraq Presentation (*.deckwaraq)	DeckWaraq-Präsentation (*.deckwaraq)
-	DeckWaraq can't export “{format}”	DeckWaraq kann nicht als „{format}“ exportieren
-	DeckWaraq can't find “{text}”.	DeckWaraq findet „{text}“ nicht.
-	DeckWaraq has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckWaraq hat keine Konten: Es gibt nichts, wofür Sie sich anmelden müssten, und Ihre Präsentationen bleiben auf Ihrem Gerät.
-	DeckWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckWaraq druckt über eine PDF-Datei: Sie wird heruntergeladen und kann aus Ihrem Browser oder PDF-Viewer gedruckt werden.
-	DeckWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckWaraq druckt über eine PDF-Datei: Sie öffnet sich in Ihrem PDF-Viewer, dort wählen Sie den Drucker.
-	DeckWaraq's own format: everything is kept	DeckWaraqs eigenes Format: alles bleibt erhalten
+	SlidesWaraq Presentation (*.slideswaraq)	SlidesWaraq-Präsentation (*.slideswaraq)
+	SlidesWaraq can't export “{format}”	SlidesWaraq kann nicht als „{format}“ exportieren
+	SlidesWaraq can't find “{text}”.	SlidesWaraq findet „{text}“ nicht.
+	SlidesWaraq has no accounts: there is nothing to sign in to, and your presentations stay on your device.	SlidesWaraq hat keine Konten: Es gibt nichts, wofür Sie sich anmelden müssten, und Ihre Präsentationen bleiben auf Ihrem Gerät.
+	SlidesWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	SlidesWaraq druckt über eine PDF-Datei: Sie wird heruntergeladen und kann aus Ihrem Browser oder PDF-Viewer gedruckt werden.
+	SlidesWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	SlidesWaraq druckt über eine PDF-Datei: Sie öffnet sich in Ihrem PDF-Viewer, dort wählen Sie den Drucker.
+	SlidesWaraq's own format: everything is kept	SlidesWaraqs eigenes Format: alles bleibt erhalten
 	Decorative Text	Dekorativer Text
 	Decorative Text style {n}	Format für dekorativen Text {n}
 	Decrease List Level	Listenebene verringern
@@ -573,7 +573,7 @@ dash style	Dash	Strich
 	Merge\nShapes	Formen\nzusammenführen
 	Missing alternative text	Alternativtext fehlt
 	Missing slide title	Folientitel fehlt
-	MIT OR Apache-2.0 · © 2026 Waraq Team and the DeckWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team und die Mitwirkenden an DeckWaraq
+	MIT OR Apache-2.0 · © 2026 Waraq Team and the SlidesWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team und die Mitwirkenden an SlidesWaraq
 	Metal	Metall
 	Mirror type	Spiegelungsart
 	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	Monatsnamen und AM/PM werden für Englisch aufgeführt. Andere Sprachen zeigen das Datum als Zahl und die Uhrzeit im 24-Stunden-Format.

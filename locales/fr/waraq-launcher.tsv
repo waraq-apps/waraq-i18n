@@ -173,7 +173,7 @@ lightwaraq	Photo library and raw development	Photothèque et développement RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	Impossible de charger les images. Rouvrir la page permet de réessayer.
 	Platforms	Plateformes
 	Portable (.zip)	Version portable (.zip)
-deckwaraq	Presentations and slide shows	Présentations et diaporamas
+slideswaraq	Presentations and slide shows	Présentations et diaporamas
 	Previous picture (←)	Image précédente (←)
 	Questions, ideas and news from the Waraq team	Questions, idées et actualités de l'équipe Waraq
 	Quit Waraq Hub	Quitter Waraq Hub
@@ -212,7 +212,7 @@ month	Sep	sept.
 @id	sort.released	Version la plus récente
 @id	sort.status	État
 @id	sort.suite	Ordre de la suite
-gridwaraq	Spreadsheets and data	Tableurs et données
+sheetswaraq	Spreadsheets and data	Tableurs et données
 	Start Waraq Hub when I log in	Lancer Waraq Hub à l'ouverture de session
 	Stop waiting; the update can be started again later	Ne plus attendre ; la mise à jour pourra être relancée plus tard
 	Suite order	Ordre de la suite
@@ -261,7 +261,7 @@ filmwaraq	Video editing, color and sound	Montage vidéo, étalonnage et son
 	What's new	Nouveautés
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Si cette option est activée, ouvrir le launcher depuis la barre des menus amène sa fenêtre sur le bureau où vous êtes. Sinon, macOS vous renvoie sur le bureau où se trouvait la fenêtre.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows la supprimera comme n'importe quel programme installé. Vos documents et réglages sont conservés.
-wordwaraq	Writing and document design	Rédaction et mise en forme de documents
+writewaraq	Writing and document design	Rédaction et mise en forme de documents
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Le gestionnaire de paquets de votre système la supprimera et pourra vous demander votre mot de passe. Vos documents et réglages sont conservés.
 	{a} and {b}	{a} et {b}
 	{count} updates are available	{count} mises à jour sont disponibles

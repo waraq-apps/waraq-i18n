@@ -214,7 +214,7 @@ fn redundant_regional_row() {
 fn regional_app_row_compares_with_base_app_then_shared() {
     let common = format!("{H}{NAME}\tSave\tGuardar\n");
     let es_app = format!("{H}\tSave\tSalvar\n");
-    // In wordwaraq the base's app row wins: this row, equal to the shared one, is not redundant.
+    // In writewaraq the base's app row wins: this row, equal to the shared one, is not redundant.
     let mx_differs = format!("{H}\tSave\tGuardar\n");
     // In pdfwaraq the base has no app row, so the shared one decides: redundant.
     let mx_same = format!("{H}\tSave\tGuardar\n");

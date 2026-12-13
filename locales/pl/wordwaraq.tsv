@@ -1,4 +1,4 @@
-# Polski (pl) interface catalog for WordWaraq.
+# Polski (pl) interface catalog for WriteWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -56,7 +56,7 @@
 	a, b, c, …	a, b, c, …
 	AaBbCcDd	AaBbCcDd
 	AaBbYyZz	AaBbYyZz ĄąŁłŻż
-	About WordWaraq	O programie WordWaraq
+	About WriteWaraq	O programie WriteWaraq
 	Above Chart	Nad wykresem
 	Above the item	Nad elementem
 	Above/below	Powyżej/poniżej
@@ -118,7 +118,7 @@
 	Advanced Properties…	Właściwości zaawansowane…
 	After:	Po:
 	Agents	Agenci
-	Agents connected to WordWaraq can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenci połączeni z WordWaraqem mogą wyświetlać ci wiadomości przez asystenta. Gdy je wyciszysz, dowiedzą się, że ich nie chcesz.
+	Agents connected to WriteWaraq can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenci połączeni z WriteWaraqem mogą wyświetlać ci wiadomości przez asystenta. Gdy je wyciszysz, dowiedzą się, że ich nie chcesz.
 	Ah, Latin. The language of deadlines.	Ach, łacina. Martwy język, zupełnie jak wczorajszy termin.
 	Ah, the editing phase. My favourite. Very decisive.	Ach, faza redakcji. Moja ulubiona. Bardzo stanowcza.
 	Align Bottom Center	Wyrównaj do dołu i do środka
@@ -226,7 +226,7 @@ numerals	Arabic	Arabskie
 	Automatically Update Document Styles	Automatycznie aktualizuj style dokumentu
 	Automatically update document styles	Automatycznie aktualizuj style dokumentu
 	AutoSave	Autozapis
-	AutoSave documents you have saved in WordWaraq	Zapisuj automatycznie dokumenty zapisane już w programie WordWaraq
+	AutoSave documents you have saved in WriteWaraq	Zapisuj automatycznie dokumenty zapisane już w programie WriteWaraq
 	AutoSave failed: {error}. Save the document to turn AutoSave back on.	Autozapis nie powiódł się: {error}. Zapisz dokument, aby ponownie włączyć autozapis.
 	AutoSave isn't available in the browser: it can't write to your files. Save downloads a copy.	Autozapis nie działa w przeglądarce, ponieważ nie może zapisywać Twoich plików. Polecenie Zapisz pobiera kopię.
 	AutoSave only keeps .docx, .odt and .rtf files; {name} can't keep all formatting. Save as .docx to turn on AutoSave.	Autozapis obsługuje tylko pliki .docx, .odt i .rtf; plik {name} nie zachowa całego formatowania. Zapisz jako .docx, aby włączyć Autozapis.
@@ -304,7 +304,7 @@ numerals	Arabic	Arabskie
 	Bright Green	Jasnozielony
 	Brighter +20%	Jaśniej +20%
 	Brightness, contrast and sharpness	Jasność, kontrast i ostrość
-	Browse in WordWaraq…	Przeglądaj w programie WordWaraq…
+	Browse in WriteWaraq…	Przeglądaj w programie WriteWaraq…
 	Building Block Gallery Content Control	Formant zawartości galerii bloków konstrukcyjnych
 	Built-In	Wbudowane
 	Built-in style	Styl wbudowany
@@ -521,7 +521,7 @@ numerals	Context	Kontekstowe
 	Cosine Function	Funkcja cosinus
 	Cotangent Function	Funkcja cotangens
 	Couldn't download {name}: {error}	Nie udało się pobrać pliku {name}: {error}
-	Couldn't make WordWaraq the default: {error}	Nie udało się ustawić WordWaraq jako domyślnego: {error}
+	Couldn't make WriteWaraq the default: {error}	Nie udało się ustawić WriteWaraq jako domyślnego: {error}
 	Couldn't open {path}: {error}	Nie udało się otworzyć {path}: {error}
 	Couldn't save {name}, so it is still open and nothing was lost: {error}	Nie udało się zapisać pliku {name}, więc pozostaje on otwarty i nic nie zostało utracone: {error}
 	Count by:	Co ile:
@@ -817,7 +817,7 @@ numerals	Context	Kontekstowe
 	Even Banded Rows	Parzyste wiersze naprzemienne
 	Even Page	Strona parzysta
 	Every change is recorded as a tracked change.	Każda zmiana jest zapisywana jako śledzona zmiana.
-	Every command is available to scripts and AI agents: run `wordwaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Każde polecenie jest dostępne dla skryptów i agentów AI: uruchom `wordwaraq-cli mcp`, aby włączyć serwer MCP, albo uruchom aplikację z opcją `--control <port>`, aby korzystać z kanału sterowania JSON.
+	Every command is available to scripts and AI agents: run `writewaraq-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Każde polecenie jest dostępne dla skryptów i agentów AI: uruchom `writewaraq-cli mcp`, aby włączyć serwer MCP, albo uruchom aplikację z opcją `--control <port>`, aby korzystać z kanału sterowania JSON.
 	Every field needs a name.	Każde pole musi mieć nazwę.
 	Everyone	Wszyscy
 	Exactly	Dokładnie
@@ -934,7 +934,7 @@ numerals	Context	Kontekstowe
 	Gallery	Galeria
 	GB/T 7714	GB/T 7714
 	German (Germany)	Niemiecki (Niemcy)
-	waraqapps.com/apps/wordwaraq	waraqapps.com/apps/wordwaraq
+	waraqapps.com/apps/writewaraq	waraqapps.com/apps/writewaraq
 	Glow Colors	Kolory poświaty
 	Go Back	Wróć
 	Go To	Przejdź do
@@ -1050,7 +1050,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Immersive\nReader	Czytnik\nimmersyjny
 	Imported 1 source	Zaimportowano 1 źródło
 	Imported {n} sources	Zaimportowano źródła: {n}
-	In Default apps, choose WordWaraq for the document types you want it to open.	W Aplikacjach domyślnych wybierz WordWaraq dla typów dokumentów, które ma otwierać.
+	In Default apps, choose WriteWaraq for the document types you want it to open.	W Aplikacjach domyślnych wybierz WriteWaraq dla typów dokumentów, które ma otwierać.
 	In equations, typing a name after a backslash replaces it with its symbol.	W równaniach nazwa wpisana po ukośniku odwrotnym jest zastępowana symbolem.
 	In Front of Text	Przed tekstem
 	In Line with Text	Równo z tekstem
@@ -1177,7 +1177,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Keep lines together	Zachowaj wiersze razem
 	Keep me around	Zostań ze mną
 	Keep Text Only	Zachowaj tylko tekst
-	Keep the password somewhere safe: without it nobody, WordWaraq included, can open the document. Leave both boxes empty to remove the password.	Przechowuj hasło w bezpiecznym miejscu: bez niego nikt, również WordWaraq, nie otworzy dokumentu. Pozostaw oba pola puste, aby usunąć hasło.
+	Keep the password somewhere safe: without it nobody, WriteWaraq included, can open the document. Leave both boxes empty to remove the password.	Przechowuj hasło w bezpiecznym miejscu: bez niego nikt, również WriteWaraq, nie otworzy dokumentu. Pozostaw oba pola puste, aby usunąć hasło.
 	Keep with Next	Razem z następnym
 	Keep with next	Razem z następnym
 	Keeps the fonts and formatting of the copied text.	Zachowuje czcionki i formatowanie skopiowanego tekstu.
@@ -1316,7 +1316,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Mail Merge	Korespondencja seryjna
 	Mailings	Korespondencja
 	Main entry:	Pozycja główna:
-	Make WordWaraq the default for Word documents…	Ustaw WordWaraq jako domyślny dla dokumentów Word…
+	Make WriteWaraq the default for Word documents…	Ustaw WriteWaraq jako domyślny dla dokumentów Word…
 	Makes the ribbon, menus and dialogs larger or smaller. Auto follows your system's display scaling; 100% is one screen pixel per point. Document zoom is separate.	Powiększa lub zmniejsza wstążkę, menu i okna dialogowe. Automatycznie oznacza skalowanie ekranu ustawione w systemie; 100% to jeden piksel ekranu na punkt. Powiększenie dokumentu ustawia się osobno.
 	Manage Sources	Zarządzaj źródłami
 	Manage Styles	Zarządzaj stylami
@@ -1361,7 +1361,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Mirror indents	Wcięcia lustrzane
 	Mirror margins	Marginesy lustrzane
 	Mirrored	Lustrzane
-	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WordWaraq contributors.	MIT lub Apache-2.0. Copyright (c) 2026 Waraq Team i współtwórcy WordWaraq.
+	MIT OR Apache-2.0. Copyright (c) 2026 Waraq Team and the WriteWaraq contributors.	MIT lub Apache-2.0. Copyright (c) 2026 Waraq Team i współtwórcy WriteWaraq.
 	MLA	MLA
 	mm	mm
 	Moderate	Umiarkowane
@@ -1420,8 +1420,8 @@ numerals	Hindi	Arabsko-indyjskie
 	New documents will use this page setup.	Nowe dokumenty będą używać tych ustawień strony.
 	New documents will use this paragraph formatting.	Nowe dokumenty będą używać tego formatowania akapitu.
 	New documents will use this style.	Nowe dokumenty będą używać tego stylu.
-	New documents will use WordWaraq's built-in formatting.	Nowe dokumenty będą używać wbudowanego formatowania WordWaraq.
-	New documents will use WordWaraq's built-in formatting. Your saved defaults can't be recovered. Reset?	Nowe dokumenty będą używać wbudowanego formatowania WordWaraq. Zapisanych ustawień domyślnych nie da się odzyskać. Zresetować?
+	New documents will use WriteWaraq's built-in formatting.	Nowe dokumenty będą używać wbudowanego formatowania WriteWaraq.
+	New documents will use WriteWaraq's built-in formatting. Your saved defaults can't be recovered. Reset?	Nowe dokumenty będą używać wbudowanego formatowania WriteWaraq. Zapisanych ustawień domyślnych nie da się odzyskać. Zresetować?
 	New Drawing Canvas	Nowa kanwa rysunku
 	New Entry	Nowy wpis
 	New Label	Nowa etykieta
@@ -1462,7 +1462,7 @@ numerals	Hindi	Arabsko-indyjskie
 	No Markup	Bez znaczników
 	No model credits were built into this copy.	Ta kopia programu nie zawiera informacji o modelach.
 	No new sources in that file	Ten plik nie zawiera nowych źródeł
-	No other WordWaraq windows are open.	Brak innych otwartych okien WordWaraq.
+	No other WriteWaraq windows are open.	Brak innych otwartych okien WriteWaraq.
 	No Outline	Brak konturu
 	No Paragraph Space	Bez odstępów między akapitami
 	No printers found. Configure a system printer or export a PDF.	Nie znaleziono drukarek. Skonfiguruj drukarkę systemową lub wyeksportuj PDF.
@@ -1473,7 +1473,7 @@ numerals	Hindi	Arabsko-indyjskie
 	No Soft Edges	Bez zmiękczonych krawędzi
 	No sources yet.	Nie ma jeszcze źródeł.
 	No Spacing	Bez odstępów
-	No spelling dictionary for {language} is installed, so it isn't checked. WordWaraq looks for the Hunspell dictionary {name} in the WORDWARAQ_DICTIONARIES folder and in the usual system locations.	Nie zainstalowano słownika pisowni dla języka: {language}, więc tekst nie jest sprawdzany. WordWaraq szuka słownika Hunspell {name} w folderze WORDWARAQ_DICTIONARIES i w typowych lokalizacjach systemowych.
+	No spelling dictionary for {language} is installed, so it isn't checked. WriteWaraq looks for the Hunspell dictionary {name} in the WRITEWARAQ_DICTIONARIES folder and in the usual system locations.	Nie zainstalowano słownika pisowni dla języka: {language}, więc tekst nie jest sprawdzany. WriteWaraq szuka słownika Hunspell {name} w folderze WRITEWARAQ_DICTIONARIES i w typowych lokalizacjach systemowych.
 	No templates match your search.	Żaden szablon nie pasuje do wyszukiwania.
 	No Transform	Bez przekształcenia
 	No words yet. Add to Dictionary on a misspelled word puts it here.	Nie ma jeszcze wyrazów. Polecenie Dodaj do słownika użyte na błędnym wyrazie umieszcza go tutaj.
@@ -1543,7 +1543,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Offset: Top Right	Przesunięcie: w górę i w prawo
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Stare klawisze menu: Alt, {keys}. Pisz dalej lub naciśnij Esc, aby anulować.
 	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Włączone: kursor płynnie przesuwa się na nowe miejsce podczas pisania lub używania strzałek, a jego miganie łagodnie wygasa. Wyłączone: kursor przeskakuje i miga skokowo.
-	On: WordWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Włączone: WordWaraq otwiera się na karcie Plik › Start z pustym dokumentem, szablonami i ostatnimi dokumentami. Wyłączone: otwiera pusty dokument.
+	On: WriteWaraq opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Włączone: WriteWaraq otwiera się na karcie Plik › Start z pustym dokumentem, szablonami i ostatnimi dokumentami. Wyłączone: otwiera pusty dokument.
 	One	Jedna
 	One half	Jedna druga
 	One label per recipient	Jedna etykieta na adresata
@@ -1561,11 +1561,11 @@ numerals	Hindi	Arabsko-indyjskie
 	only the desktop app has several windows	tylko aplikacja desktopowa ma wiele okien
 	Only web (http, https) and email (mailto) links can be followed	Otwierać można tylko linki internetowe (http, https) i e-mailowe (mailto)
 	Open a document first	Najpierw otwórz dokument
-	Open a file with WordWaraq's own browser when the system file dialog doesn't appear.	Otwórz plik we własnej przeglądarce plików programu WordWaraq, gdy systemowe okno wyboru pliku się nie pojawia.
+	Open a file with WriteWaraq's own browser when the system file dialog doesn't appear.	Otwórz plik we własnej przeglądarce plików programu WriteWaraq, gdy systemowe okno wyboru pliku się nie pojawia.
 	OpenDocument Text (*.odt)	Tekst OpenDocument (*.odt)
 	Opening print dialog…	Otwieranie okna drukowania…
-	Opens .docx, .doc, .rtf and .odt files and Word templates with WordWaraq from now on.	Od teraz pliki .docx, .doc, .rtf i .odt oraz szablony Word otwierają się w WordWaraq.
-	Opens Settings › Default apps, where you choose WordWaraq for .docx and the other document types.	Otwiera Ustawienia › Aplikacje domyślne, gdzie wybierasz WordWaraq dla .docx i innych typów dokumentów.
+	Opens .docx, .doc, .rtf and .odt files and Word templates with WriteWaraq from now on.	Od teraz pliki .docx, .doc, .rtf i .odt oraz szablony Word otwierają się w WriteWaraq.
+	Opens Settings › Default apps, where you choose WriteWaraq for .docx and the other document types.	Otwiera Ustawienia › Aplikacje domyślne, gdzie wybierasz WriteWaraq dla .docx i innych typów dokumentów.
 	Operator	Operator
 	Operator Structures	Struktury operatorów
 	Operators	Operatory
@@ -1840,7 +1840,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Replay	Odtwórz
 	Research	Badania
 	Researcher	Badacz
-	Researcher needs an online service; WordWaraq keeps your documents offline.	Badacz wymaga usługi online, a WordWaraq przechowuje Twoje dokumenty offline.
+	Researcher needs an online service; WriteWaraq keeps your documents offline.	Badacz wymaga usługi online, a WriteWaraq przechowuje Twoje dokumenty offline.
 	Reset All…	Resetuj wszystko…
 	Reset Character Formatting	Resetuj formatowanie znaków
 	Reset Crop	Resetuj przycięcie
@@ -2057,7 +2057,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Show the equation on a line of its own	Wyświetl równanie w osobnym wierszu
 	Show the mini toolbar when text is selected	Pokazuj minipasek narzędzi po zaznaczeniu tekstu
 	Show the ribbon	Pokaż wstążkę
-	Show the Start screen when WordWaraq starts	Pokazuj ekran startowy po uruchomieniu programu WordWaraq
+	Show the Start screen when WriteWaraq starts	Pokazuj ekran startowy po uruchomieniu programu WriteWaraq
 	Show the tips you asked not to see again.	Ponownie pokazuje porady, które ukryto.
 	Show/Hide ¶	Pokaż/ukryj ¶
 	Show/Hide ¶ ({key}) shows the spaces, tabs and breaks hiding in your text.	Pokaż/ukryj ¶ ({key}) pokazuje spacje, tabulatory i podziały ukryte w tekście.
@@ -2123,7 +2123,7 @@ numerals	Hindi	Arabsko-indyjskie
 	Sort by:	Sortuj według:
 	Sort order:	Kolejność sortowania:
 	Sort Recipients	Sortuj adresatów
-	Source code: github.com/waraq-apps/wordwaraq	Kod źródłowy: github.com/waraq-apps/wordwaraq
+	Source code: github.com/waraq-apps/writewaraq	Kod źródłowy: github.com/waraq-apps/writewaraq
 	Source Manager	Menedżer źródeł
 	Source type:	Typ źródła:
 	Sources in this document:	Źródła w tym dokumencie:
@@ -2292,7 +2292,7 @@ numerals	System	Systemowe
 	The margins don't fit on a page this size; make the margins smaller first.	Marginesy nie mieszczą się na stronie tego rozmiaru; najpierw zmniejsz marginesy.
 	The measurement must be between {min} and {max}.	Miara musi być z zakresu od {min} do {max}.
 	The new style takes the formatting of the current paragraph.	Nowy styl przejmie formatowanie bieżącego akapitu.
-	The Normal template couldn't be read, so this document uses WordWaraq's built-in formatting.	Nie udało się odczytać szablonu Normalny, więc ten dokument używa wbudowanego formatowania WordWaraq.
+	The Normal template couldn't be read, so this document uses WriteWaraq's built-in formatting.	Nie udało się odczytać szablonu Normalny, więc ten dokument używa wbudowanego formatowania WriteWaraq.
 	The number must be a divisor of {max}.	Liczba musi być dzielnikiem liczby {max}.
 	The number must be between 1 and {max}.	Liczba musi być z zakresu od 1 do {max}.
 	the paragraph is empty	akapit jest pusty
@@ -2304,7 +2304,7 @@ numerals	System	Systemowe
 	The spelling and grammar check is complete.	Sprawdzanie pisowni i gramatyki zostało zakończone.
 	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Nie udało się odczytać słownika pisowni dla języka {language}, więc pisownia nie jest sprawdzana. Plik: {file}. Przyczyna: {reason}
 	the Spike is empty	zbieracz jest pusty
-	The system file dialog isn't available, so WordWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemowe okno wyboru pliku jest niedostępne, więc WordWaraq pokazuje własne. Aby korzystać z okna systemowego, zainstaluj portal wyboru plików (np. xdg-desktop-portal-gtk) lub zenity.
+	The system file dialog isn't available, so WriteWaraq shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Systemowe okno wyboru pliku jest niedostępne, więc WriteWaraq pokazuje własne. Aby korzystać z okna systemowego, zainstaluj portal wyboru plików (np. xdg-desktop-portal-gtk) lub zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	Tekst w punkcie wstawiania jest oznaczony: Nie sprawdzaj pisowni ani gramatyki.
 	The time right now	Bieżąca godzina
 	Theme Colors	Kolory motywu
@@ -2324,7 +2324,7 @@ numerals	System	Systemowe
 	Thick Frame	Gruba ramka
 	Thin	Cienkie
 	This cannot be undone. Your original file stays unchanged.	Tej operacji nie można cofnąć. Oryginalny plik pozostaje bez zmian.
-	this chart was made in another program: WordWaraq shows it but can't edit it	ten wykres został utworzony w innym programie: WordWaraq go wyświetla, ale nie może go edytować
+	this chart was made in another program: WriteWaraq shows it but can't edit it	ten wykres został utworzony w innym programie: WriteWaraq go wyświetla, ale nie może go edytować
 	This document	Ten dokument
 	This document has no bookmarks.	This document has no bookmarks.
 	This document only?	Tylko tego dokumentu?
@@ -2338,7 +2338,7 @@ numerals	System	Systemowe
 	This section	Ta sekcja
 	this session has no Normal template (headless or without preferences)	ta sesja nie ma szablonu Normalny (bez interfejsu lub bez preferencji)
 	this session has no Normal template (headless or without preferences): use "scope": "document"	ta sesja nie ma szablonu Normalny (bez interfejsu lub bez preferencji): użyj "scope": "document"
-	this SmartArt was made in another program: WordWaraq shows it but can't edit it	ta grafika SmartArt została utworzona w innym programie: WordWaraq ją wyświetla, ale nie może jej edytować
+	this SmartArt was made in another program: WriteWaraq shows it but can't edit it	ta grafika SmartArt została utworzona w innym programie: WriteWaraq ją wyświetla, ale nie może jej edytować
 	this text box is already linked: break the link first	to pole tekstowe jest już połączone: najpierw przerwij połączenie
 	Three	Trzy
 	Through	Przyległe
@@ -2350,7 +2350,7 @@ preview	Title	Tytuł
 	Title Bar	Pasek tytułu
 	Title from the document properties	Tytuł z właściwości dokumentu
 	Title:	Tytuł:
-	To open Word documents with WordWaraq by default: select one in Finder, choose File › Get Info, pick WordWaraq under Open with, then click Change All.	Aby otwierać dokumenty Word domyślnie w WordWaraq: zaznacz jeden w Finderze, wybierz Plik › Pokaż info, wybierz WordWaraq w „Otwórz za pomocą”, a następnie kliknij „Zmień wszystkie”.
+	To open Word documents with WriteWaraq by default: select one in Finder, choose File › Get Info, pick WriteWaraq under Open with, then click Change All.	Aby otwierać dokumenty Word domyślnie w WriteWaraq: zaznacz jeden w Finderze, wybierz Plik › Pokaż info, wybierz WriteWaraq w „Otwórz za pomocą”, a następnie kliknij „Zmień wszystkie”.
 	To:	Do:
 	TOA Heading	Nagłówek spisu źródeł
 	TOC Heading	Nagłówek spisu treści
@@ -2521,8 +2521,8 @@ preview	Title	Tytuł
 	Word XML Document (*.xml)	Dokument XML programu Word (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Style WordArt
-	WordWaraq	WordWaraq
-	WordWaraq is now the default app for Word documents.	WordWaraq jest teraz domyślną aplikacją dla dokumentów Word.
+	WriteWaraq	WriteWaraq
+	WriteWaraq is now the default app for Word documents.	WriteWaraq jest teraz domyślną aplikacją dla dokumentów Word.
 	Words only	Tylko wyrazy
 	Wrap Text	Zawijaj tekst
 	Wrap Text Sides	Strony zawijania tekstu
@@ -2556,7 +2556,7 @@ preview	Title	Tytuł
 	{language} (no dictionary)	{language} (brak słownika)
 	{language} is now the document's default language.	{language} to teraz domyślny język dokumentu.
 	{language}: no dictionary found	{language}: nie znaleziono słownika
-	{language}: WordWaraq doesn't check spelling or grammar in this language yet.	{language}: WordWaraq nie sprawdza jeszcze pisowni ani gramatyki w tym języku.
+	{language}: WriteWaraq doesn't check spelling or grammar in this language yet.	{language}: WriteWaraq nie sprawdza jeszcze pisowni ani gramatyki w tym języku.
 	{language}: {file}	{language}: {file}
 	{language}: {file} (unreadable: {reason})	{language}: {file} (nie można odczytać: {reason})
 	{names} and {n} more	{names} i {n} więcej
@@ -2596,7 +2596,7 @@ preview	Title	Tytuł
 	Grammar built in	Gramatyka wbudowana
 	Install spelling ({size})	Zainstaluj pisownię ({size})
 	Its dictionary couldn't be read: {reason}	Nie udało się odczytać jego słownika: {reason}
-	Downloading is off. Clicking Add a language… or Install turns it on: WordWaraq then downloads language packs and fonts from GitHub.	Pobieranie jest wyłączone. Kliknięcie „Dodaj język…” lub „Zainstaluj” włącza je: WordWaraq pobiera wtedy pakiety językowe i czcionki z GitHuba.
+	Downloading is off. Clicking Add a language… or Install turns it on: WriteWaraq then downloads language packs and fonts from GitHub.	Pobieranie jest wyłączone. Kliknięcie „Dodaj język…” lub „Zainstaluj” włącza je: WriteWaraq pobiera wtedy pakiety językowe i czcionki z GitHuba.
 	Search:	Szukaj:
 	Dutch, Nederlands or nl	Niderlandzki, Nederlands lub nl
 	No languages to show yet.	Nie ma jeszcze języków do wyświetlenia.
@@ -2709,7 +2709,7 @@ preview	Title	Tytuł
 	Decorative Text	Tekst ozdobny
 	Decorative Text Styles	Style tekstu ozdobnego
 	select a diagram first	najpierw zaznacz diagram
-	this diagram was made in another program: WordWaraq shows it but can't edit it	ten diagram utworzono w innym programie: WordWaraq go wyświetla, ale nie może go edytować
+	this diagram was made in another program: WriteWaraq shows it but can't edit it	ten diagram utworzono w innym programie: WriteWaraq go wyświetla, ale nie może go edytować
 	this diagram can't be edited	tego diagramu nie można edytować
 @msg	a diagram holds at most {MAX_ITEMS} items	diagram może zawierać najwyżej {MAX_ITEMS} elementów
 @msg	unknown decorative text style `{id}`	nieznany styl tekstu ozdobnego `{id}`

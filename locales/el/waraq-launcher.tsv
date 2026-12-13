@@ -266,18 +266,18 @@
 @plural	{n} min ago|{n} min ago	πριν από {n} λεπτό|πριν από {n} λεπτά
 @plural	Waraq Hub · {n} update available|Waraq Hub · {n} updates available	Waraq Hub · {n} διαθέσιμη ενημέρωση|Waraq Hub · {n} διαθέσιμες ενημερώσεις
 cadwaraq	Computer-aided design and drafting	Σχεδίαση και σχέδιο με τη βοήθεια υπολογιστή
-deckwaraq	Presentations and slide shows	Παρουσιάσεις και προβολές διαφανειών
+slideswaraq	Presentations and slide shows	Παρουσιάσεις και προβολές διαφανειών
 designwaraq	Page layout and publishing	Σελιδοποίηση και εκδόσεις
 effectwaraq	Motion graphics and visual effects	Γραφικά κίνησης και οπτικά εφέ
 figwaraq	Interface design and prototyping	Σχεδίαση διεπαφών και πρωτότυπα
 filmwaraq	Video editing, color and sound	Μοντάζ βίντεο, χρώμα και ήχος
-gridwaraq	Spreadsheets and data	Υπολογιστικά φύλλα και δεδομένα
+sheetswaraq	Spreadsheets and data	Υπολογιστικά φύλλα και δεδομένα
 lightwaraq	Photo library and raw development	Βιβλιοθήκη φωτογραφιών και εμφάνιση raw
 pdfwaraq	Reading, organizing and protecting PDFs	Ανάγνωση, οργάνωση και προστασία PDF
 photowaraq	Image editing	Επεξεργασία εικόνας
 soundwaraq	Recording, editing and mixing audio	Ηχογράφηση, επεξεργασία και μίξη ήχου
 vectorwaraq	Vector illustration	Διανυσματική εικονογράφηση
-wordwaraq	Writing and document design	Συγγραφή και σχεδίαση εγγράφων
+writewaraq	Writing and document design	Συγγραφή και σχεδίαση εγγράφων
 column	App	Εφαρμογή
 column	Installed	Εγκατεστημένη
 column	Latest	Τελευταία

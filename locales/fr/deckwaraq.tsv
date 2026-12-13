@@ -1,4 +1,4 @@
-# Français (fr) interface catalog for DeckWaraq.
+# Français (fr) interface catalog for SlidesWaraq.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -23,7 +23,7 @@
 	3-D	3D
 	3-D Format	Format 3D
 	3-D Rotation	Rotation 3D
-	About DeckWaraq	À propos de DeckWaraq
+	About SlidesWaraq	À propos de SlidesWaraq
 	Accept	Accepter
 	Accept Revision	Accepter la révision
 	Accept\nAll	Tout\naccepter
@@ -166,9 +166,9 @@
 	Date & Time	Date et heure
 	Date &\nTime	Date et\nheure
 	Date and time	Date et heure
-	DeckWaraq has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckWaraq n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
-	DeckWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckWaraq imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
-	DeckWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckWaraq imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
+	SlidesWaraq has no accounts: there is nothing to sign in to, and your presentations stay on your device.	SlidesWaraq n'utilise pas de compte : aucune connexion n'est nécessaire, et vos présentations restent sur votre appareil.
+	SlidesWaraq prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	SlidesWaraq imprime via un PDF : celui-ci est téléchargé, prêt à être imprimé depuis votre navigateur ou votre lecteur PDF.
+	SlidesWaraq prints through a PDF: it opens in your PDF viewer, where you choose the printer.	SlidesWaraq imprime via un PDF : il s'ouvre dans votre lecteur PDF, où vous choisissez l'imprimante.
 	Decrease List Level	Diminuer le niveau de la liste
 	Decrease {label}	Diminuer {label}
 	Default tab stops (in):	Tabulations par défaut (pouces) :
@@ -342,7 +342,7 @@
 	Merge Shapes	Fusionner les formes
 	Merge\nCells	Fusionner les\ncellules
 	Merge\nShapes	Fusionner les\nformes
-	MIT OR Apache-2.0 · © 2026 Waraq Team and the DeckWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team et les contributeurs de DeckWaraq
+	MIT OR Apache-2.0 · © 2026 Waraq Team and the SlidesWaraq contributors	MIT OR Apache-2.0 · © 2026 Waraq Team et les contributeurs de SlidesWaraq
 	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	Les noms des mois et AM/PM sont proposés en anglais. Les autres langues affichent la date numérique et l'heure au format 24 heures.
 	More Brightness	Plus de luminosité
 	More Colors… #	Plus de couleurs… #

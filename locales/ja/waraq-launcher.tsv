@@ -173,7 +173,7 @@ lightwaraq	Photo library and raw development	フォトライブラリと RAW 現
 	Pictures couldn't be loaded. Reopen this page to try again.	画像を読み込めませんでした。このページを開き直すと再試行します。
 	Platforms	対応プラットフォーム
 	Portable (.zip)	ポータブル版 (.zip)
-deckwaraq	Presentations and slide shows	プレゼンテーションとスライドショー
+slideswaraq	Presentations and slide shows	プレゼンテーションとスライドショー
 	Previous picture (←)	前の画像 (←)
 	Questions, ideas and news from the Waraq team	Waraq チームからの質問、アイデア、ニュース
 	Quit Waraq Hub	Waraq Hub を終了
@@ -213,7 +213,7 @@ month	Sep	9月
 @id	sort.released	最新リリース
 @id	sort.status	ステータス
 @id	sort.suite	スイート順
-gridwaraq	Spreadsheets and data	表計算とデータ
+sheetswaraq	Spreadsheets and data	表計算とデータ
 	Start Waraq Hub when I log in	ログイン時に Waraq Hub を起動
 	Status	ステータス
 	Stop waiting; the update can be started again later	待機を中止します。更新は後で再開できます
@@ -266,7 +266,7 @@ filmwaraq	Video editing, color and sound	動画編集、カラー、サウンド
 	What's new	新着情報
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	オンにすると、メニューバーからランチャーを開いたときにウィンドウが現在のデスクトップに表示されます。オフにすると、macOS はウィンドウがあったデスクトップに切り替えます。
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows は他のインストール済みプログラムと同様にアンインストールします。ドキュメントと設定はそのまま残ります。
-wordwaraq	Writing and document design	文書作成とデザイン
+writewaraq	Writing and document design	文書作成とデザイン
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	システムのパッケージマネージャーがアンインストールします。パスワードの入力を求められる場合があります。ドキュメントと設定はそのまま残ります。
 	{a} and {b}	{a} と {b}
 	{count} updates are available	{count} 件の更新があります
