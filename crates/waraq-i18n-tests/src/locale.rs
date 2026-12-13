@@ -1,7 +1,7 @@
 //! Locale directory names and how many plural forms a locale's `@plural` rows list.
 
-use waraq_i18n::{Embedded, I18n};
 use unic_langid::LanguageIdentifier;
+use waraq_i18n::{Embedded, I18n};
 
 /// Ok when `name` is a BCP 47 tag written in lowercase (`pt-br`, `zh-hans`).
 ///
