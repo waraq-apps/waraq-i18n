@@ -109,7 +109,7 @@
 	Alt Text	نص بديل
 	Alt text	نص بديل
 	Alt\nText	نص\nبديل
-	An open-source, clean-room project. Not affiliated with Microsoft.	مشروع مفتوح المصدر مبني من الصفر. لا صلة له بشركة Microsoft.
+	An open-source, clean-room project. Not affiliated with Microsoft.	مشروع مفتوح المصدر مبني من الصفر. لا علاقة له بشركة مايكروسوفت.
 	Animated GIF (.gif)	GIF متحركة (.gif)
 	Animation Painter	ناسخ الحركة
 	Animation Painter (double-click to keep it on)	ناسخ الحركة (انقر نقراً مزدوجاً لإبقائه مفعّلاً)
@@ -975,7 +975,7 @@ dash style	Dash	شرطة
 	Present	تقديم
 	Presentation Views	طرق عرض العرض التقديمي
 	Presentations	العروض التقديمية
-	Presentations and slide shows, rebuilt from scratch in pure Rust.	العروض التقديمية وعروض الشرائح، مبنية من الصفر بلغة Rust خالصة.
+	Presentations and slide shows, rebuilt from scratch in pure Rust.	تطبيق عروض تقديمية مكتوب بالكامل بلغة Rust
 	Presentations you open show up here. Use Open to browse for one.	تظهر هنا العروض التقديمية التي تفتحها. استخدم «فتح» للبحث عن عرض.
 	Presented by a speaker (full screen)	يقدّمه متحدث (ملء الشاشة)
 	Presenter View	طريقة عرض المقدِّم
@@ -1502,3 +1502,13 @@ dash style	Dash	شرطة
 	◀ Previous	▶ السابق
 	◉ on	◉ مفعّل
 	✏ on	✏ مفعّل
+@msg	About {app}	حول {app}
+@id	aboutDialog.title	حول {app}
+	Send feedback	إرسال ملاحظات
+	Licence	الترخيص
+@id	app.licence	الترخيص…
+@id	app.keyboardShortcuts	اختصارات لوحة المفاتيح…
+	See every shortcut and change the keys.	اعرض كل الاختصارات وغيّر المفاتيح.
+	Your plan, end date and account.	خطتك وتاريخ انتهائها وحسابك.
+	Auto (system)	تلقائي (النظام)
+	MIT OR Apache-2.0 · © 2026 عارف أبورويس — Waraq · original authors: see the licenses folder	MIT أو Apache-2.0 · © 2026 عارف أبورويس — ورق · المؤلفون الأصليون: انظر مجلد التراخيص
