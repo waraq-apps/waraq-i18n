@@ -1,4 +1,4 @@
-//! `language-data/`: every file has exactly one row in `ATTRIBUTION.md`, with a licence and an
+//! `language-data/`: every file has exactly one row in `NOTICE-ATTRIBUTION.md`, with a licence and an
 //! Embeddable Licence class (ADR 0004). Committed files are embedded; Language packs are checked
 //! from the manifest (`tests/packs.rs`).
 
@@ -80,9 +80,9 @@ fn check(files: &[String], attribution: &str) -> Vec<String> {
     }
     for f in files.iter().filter(|f| !ours(f)) {
         match rows.iter().filter(|r| r.0 == f).count() {
-            0 => errors.push(format!("{f}: no ATTRIBUTION.md row")),
+            0 => errors.push(format!("{f}: no NOTICE-ATTRIBUTION.md row")),
             1 => {}
-            n => errors.push(format!("{f}: {n} ATTRIBUTION.md rows")),
+            n => errors.push(format!("{f}: {n} NOTICE-ATTRIBUTION.md rows")),
         }
     }
     errors
@@ -91,7 +91,7 @@ fn check(files: &[String], attribution: &str) -> Vec<String> {
 #[test]
 fn language_data_is_attributed_and_embeddable() {
     let root = waraq_i18n_tests::repo_root();
-    let attribution = std::fs::read_to_string(root.join("ATTRIBUTION.md")).unwrap();
+    let attribution = std::fs::read_to_string(root.join("NOTICE-ATTRIBUTION.md")).unwrap();
     let mut all = Vec::new();
     files(&root, &root.join("language-data"), &mut all);
     assert!(all.len() > 1, "language-data/ is empty");
@@ -154,7 +154,7 @@ mod fixtures {
             (
                 vec!["language-data/de/.LICENSE"],
                 vec![],
-                "no ATTRIBUTION.md row",
+                "no NOTICE-ATTRIBUTION.md row",
             ),
             (
                 vec![],
@@ -192,7 +192,7 @@ mod fixtures {
                     row("language-data/fr/x.dic", "MIT", "Embeddable"),
                     row("language-data/fr/x.dic", "MIT", "Embeddable"),
                 ],
-                "2 ATTRIBUTION.md rows",
+                "2 NOTICE-ATTRIBUTION.md rows",
             ),
         ];
         for (files, rows, want) in cases {
