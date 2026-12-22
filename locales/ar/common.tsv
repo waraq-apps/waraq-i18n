@@ -1302,3 +1302,6 @@ unit	{n} MiB	{n} م.ب.ث
 unit	{n} TB	{n} ت.ب
 unit	{n} TiB	{n} ت.ب.ث
 	● Recording	● قيد التسجيل
+	Do you want to save the changes you made to the {kind} “{name}” before closing?	هل تريد حفظ التغييرات التي أجريتها على {kind} «{name}» قبل الإغلاق؟
+	Do you want to save the changes you made to the {kind} “{name}” before quitting?	هل تريد حفظ التغييرات التي أجريتها على {kind} «{name}» قبل الخروج؟
+	Revert the {kind} “{name}” to the last saved version? Your changes will be lost.	هل تريد إرجاع {kind} «{name}» إلى آخر نسخة محفوظة؟ ستفقد تغييراتك.
