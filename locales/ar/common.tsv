@@ -507,19 +507,19 @@
 	{n} h ago	قبل {n} ساعة
 	{n} min ago	قبل {n} دقيقة
 	−Bin	−Bin
-	Do you want to save the changes you made to the {kind} “{name}” before closing?	هل تريد حفظ التغييرات التي أجريتها على {kind} «⁨{name}⁩» قبل الإغلاق؟
-	Do you want to save the changes you made to the {kind} “{name}” before quitting?	هل تريد حفظ التغييرات التي أجريتها على {kind} «⁨{name}⁩» قبل الخروج؟
-	Revert the {kind} “{name}” to the last saved version? Your changes will be lost.	هل تريد إرجاع {kind} «⁨{name}⁩» إلى آخر نسخة محفوظة؟ ستفقد تغييراتك.
-	Do you want to save the changes you made to “{name}” before closing?	هل تريد حفظ التغييرات التي أجريتها على «⁨{name}⁩» قبل الإغلاق؟
-	Do you want to save the changes you made to “{name}” before quitting?	هل تريد حفظ التغييرات التي أجريتها على «⁨{name}⁩» قبل الخروج؟
-	Revert “{name}” to the last saved version? Your changes will be lost.	هل تريد إرجاع «⁨{name}⁩» إلى آخر نسخة محفوظة؟ ستفقد تغييراتك.
+	Do you want to save the changes you made to the {kind} “{name}” before closing?	هل تريد حفظ التغييرات التي أجريتها على {kind} «{name}» قبل الإغلاق؟
+	Do you want to save the changes you made to the {kind} “{name}” before quitting?	هل تريد حفظ التغييرات التي أجريتها على {kind} «{name}» قبل الخروج؟
+	Revert the {kind} “{name}” to the last saved version? Your changes will be lost.	هل تريد إرجاع {kind} «{name}» إلى آخر نسخة محفوظة؟ ستفقد تغييراتك.
+	Do you want to save the changes you made to “{name}” before closing?	هل تريد حفظ التغييرات التي أجريتها على «{name}» قبل الإغلاق؟
+	Do you want to save the changes you made to “{name}” before quitting?	هل تريد حفظ التغييرات التي أجريتها على «{name}» قبل الخروج؟
+	Revert “{name}” to the last saved version? Your changes will be lost.	هل تريد إرجاع «{name}» إلى آخر نسخة محفوظة؟ ستفقد تغييراتك.
 	Apply the mask to the layer before removing it?	هل تريد تطبيق القناع على الطبقة قبل إزالته؟
 	Apply to All	تطبيق على الكل
 	Confirm	تأكيد
 	Continue in Background	المتابعة في الخلفية
 	Damaged file	ملف تالف
 	Delete mask	حذف القناع
-	Delete {name}?	هل تريد حذف ⁨{name}⁩؟
+	Delete {name}?	هل تريد حذف {name}؟
 	Delete {things}? {names}	هل تريد حذف {things}؟ {names}
 	File changed	تغيّر الملف
 	Open Anyway	فتح على أي حال
@@ -530,9 +530,9 @@
 	Replace it with this document, or cancel and use Save As to keep both.	استبدله بهذا المستند، أو اختر «إلغاء» واستخدم «حفظ باسم» للاحتفاظ بالاثنين.
 	The name in the save dialog was “{answered}”.	كان الاسم في مربع الحفظ «{answered}».
 	Updating preview	جارٍ تحديث المعاينة
-	{name} ({subject})	⁨{name}⁩ ({subject})
-	{name} ({subject}, {zoom})	⁨{name}⁩ ({subject}، {zoom})
-	{name} ({zoom})	⁨{name}⁩ ({zoom})
-	“{name}” has damaged data. Open it anyway?	في «⁨{name}⁩» بيانات تالفة. هل تريد فتحه على أي حال؟
-	“{name}” has unsaved changes from an earlier run, autosaved {age}.	في «⁨{name}⁩» تغييرات غير محفوظة من جلسة سابقة، حُفظت تلقائيًا {age}.
-	“{name}” was changed by another app after it was opened or saved here.	عدّل برنامج آخر «⁨{name}⁩» بعد فتحه أو حفظه هنا.
+	{name} ({subject})	{name} ({subject})
+	{name} ({subject}, {zoom})	{name} ({subject}، {zoom})
+	{name} ({zoom})	{name} ({zoom})
+	“{name}” has damaged data. Open it anyway?	في «{name}» بيانات تالفة. هل تريد فتحه على أي حال؟
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.	في «{name}» تغييرات غير محفوظة من جلسة سابقة، حُفظت تلقائيًا {age}.
+	“{name}” was changed by another app after it was opened or saved here.	عدّل برنامج آخر «{name}» بعد فتحه أو حفظه هنا.
