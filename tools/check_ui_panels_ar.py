@@ -15,6 +15,8 @@ for f in glob.glob(str(root / 'locales' / 'ar' / '*.tsv')):
         parts = line.rstrip('\r\n').split('\t')
         if len(parts) >= 3 and parts[2].strip():
             have.add(parts[1])
+            if parts[0] == '@plural':
+                have.update(parts[1].split('|'))
 missing = sorted(english - have)
 base_file = root / 'tools' / 'ui_panels_ar_baseline.txt'
 if '--write-baseline' in sys.argv:
