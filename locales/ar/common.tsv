@@ -1331,3 +1331,15 @@ unit	{n} TiB	{n} ت.ب.ث
 	“{name}” has damaged data. Open it anyway?	في «{name}» بيانات تالفة. هل تريد فتحه على أي حال؟
 	“{name}” has unsaved changes from an earlier run, autosaved {age}.	في «{name}» تغييرات غير محفوظة من جلسة سابقة، حُفظت تلقائيًا {age}.
 	“{name}” was changed by another app after it was opened or saved here.	عدّل برنامج آخر «{name}» بعد فتحه أو حفظه هنا.
+	Text/Background - Dark 1	نص/خلفية - داكن 1
+	Text/Background - Dark 2	نص/خلفية - داكن 2
+	Text/Background - Light 1	نص/خلفية - فاتح 1
+	Text/Background - Light 2	نص/خلفية - فاتح 2
+	Dark Red	أحمر داكن
+	Light Green	أخضر فاتح
+	Dark Blue	أزرق داكن
+	Followed Hyperlink	ارتباط تشعبي تمت زيارته
+	Lighter {percent}%	أفتح بنسبة {percent}%
+	Darker {percent}%	أغمق بنسبة {percent}%
+	Accent {n}	تمييز {n}
+	{slot}, {variant}	{slot}، {variant}
