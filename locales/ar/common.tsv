@@ -536,3 +536,45 @@
 	“{name}” has damaged data. Open it anyway?	في «{name}» بيانات تالفة. هل تريد فتحه على أي حال؟
 	“{name}” has unsaved changes from an earlier run, autosaved {age}.	في «{name}» تغييرات غير محفوظة من جلسة سابقة، حُفظت تلقائيًا {age}.
 	“{name}” was changed by another app after it was opened or saved here.	عدّل برنامج آخر «{name}» بعد فتحه أو حفظه هنا.
+	Text/Background - Dark 1	نص/خلفية - داكن 1
+	Text/Background - Dark 2	نص/خلفية - داكن 2
+	Text/Background - Light 1	نص/خلفية - فاتح 1
+	Text/Background - Light 2	نص/خلفية - فاتح 2
+	Dark Red	أحمر داكن
+	Light Green	أخضر فاتح
+	Dark Blue	أزرق داكن
+	Followed Hyperlink	ارتباط تشعبي تمت زيارته
+	Lighter {percent}%	أفتح بنسبة {percent}%
+	Darker {percent}%	أغمق بنسبة {percent}%
+	{slot}, {variant}	{slot}، {variant}
+	{label} theme colours	ألوان السمة ({label})
+	{label} standard colours	الألوان القياسية ({label})
+	Two-sided	وجهان
+	Long edge	الحافة الطويلة
+	Short edge	الحافة القصيرة
+	Print in grayscale	الطباعة بتدرج رمادي
+	Print Settings…	إعدادات الطباعة…
+	set in Print Settings…	يُحدَّد في إعدادات الطباعة…
+	Setup…	إعداد…
+	Properties…	خصائص…
+	(default)	(افتراضية)
+	Search printers	بحث في الطابعات
+	No printers match.	لا توجد طابعات مطابقة.
+	Print Settings	إعدادات الطباعة
+	Print preview image	صورة معاينة الطباعة
+	Printer Setup	إعداد الطابعة
+	Image box	مربع الصورة
+	Print Preset	إعداد طباعة مسبق
+	[Custom]	[مخصص]
+	Preset name	اسم الإعداد المسبق
+	Save Preset	حفظ الإعداد المسبق
+	{n} of {count}	{n} من {count}
+	No printers found…	لم يُعثر على طابعات…
+	There is no default printer; choose a printer.	لا توجد طابعة افتراضية؛ اختر طابعة.
+	The printer {name} is not available. Reopen Print to refresh the list.	الطابعة {name} غير متاحة. أعد فتح الطباعة لتحديث القائمة.
+	The printer refused the print job: {reason}	رفضت الطابعة مهمة الطباعة: {reason}
+	The print job was cancelled before anything was sent to the printer.	أُلغيت مهمة الطباعة قبل إرسال أي شيء إلى الطابعة.
+	The print spooler reported: {reason}	أبلغ مدير الطباعة بما يلي: {reason}
+	The printer is offline.	الطابعة غير متصلة.
+	The printer is paused.	الطابعة متوقفة مؤقتاً.
+	The printer reports a fault.	تُبلغ الطابعة عن عطل.
