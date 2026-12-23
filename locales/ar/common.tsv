@@ -1343,3 +1343,5 @@ unit	{n} TiB	{n} ت.ب.ث
 	Darker {percent}%	أغمق بنسبة {percent}%
 	Accent {n}	تمييز {n}
 	{slot}, {variant}	{slot}، {variant}
+	{label} theme colours	ألوان السمة ({label})
+	{label} standard colours	الألوان القياسية ({label})
