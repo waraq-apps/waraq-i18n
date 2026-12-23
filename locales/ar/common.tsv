@@ -1380,3 +1380,6 @@ unit	{n} TiB	{n} ت.ب.ث
 	The printer refused the print job: {reason}	رفضت الطابعة مهمة الطباعة: {reason}
 	The print job was cancelled before anything was sent to the printer.	أُلغيت مهمة الطباعة قبل إرسال أي شيء إلى الطابعة.
 	The print spooler reported: {reason}	أبلغ مدير الطباعة بما يلي: {reason}
+	The printer is offline.	الطابعة غير متصلة.
+	The printer is paused.	الطابعة متوقفة مؤقتاً.
+	The printer reports a fault.	تُبلغ الطابعة عن عطل.
