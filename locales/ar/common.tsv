@@ -1345,3 +1345,38 @@ unit	{n} TiB	{n} ت.ب.ث
 	{slot}, {variant}	{slot}، {variant}
 	{label} theme colours	ألوان السمة ({label})
 	{label} standard colours	الألوان القياسية ({label})
+	Print settings	إعدادات الطباعة
+	Select a printer	اختر طابعة
+	Printer default	افتراضي الطابعة
+	Two-sided	وجهان
+	One-sided	وجه واحد
+	Long edge	الحافة الطويلة
+	Short edge	الحافة القصيرة
+	Print in grayscale	الطباعة بتدرج رمادي
+	Print Settings…	إعدادات الطباعة…
+	set in Print Settings…	يُحدَّد في إعدادات الطباعة…
+	Setup…	إعداد…
+	Properties…	خصائص…
+	(default)	(افتراضية)
+	Finding printers…	جارٍ البحث عن الطابعات…
+	Search printers	بحث في الطابعات
+	No printers match.	لا توجد طابعات مطابقة.
+	Print Settings	إعدادات الطباعة
+	Print preview image	صورة معاينة الطباعة
+	Printer Setup	إعداد الطابعة
+	Image box	مربع الصورة
+	Sections	الأقسام
+	Print Preset	إعداد طباعة مسبق
+	[Custom]	[مخصص]
+	Preset name	اسم الإعداد المسبق
+	Save Preset	حفظ الإعداد المسبق
+	{n} of {count}	{n} من {count}
+	Submitting print job…	جارٍ إرسال مهمة الطباعة…
+	Print job submitted.	أُرسلت مهمة الطباعة.
+	Print failed: {error}	فشلت الطباعة: {error}
+	No printers found…	لم يُعثر على طابعات…
+	There is no default printer; choose a printer.	لا توجد طابعة افتراضية؛ اختر طابعة.
+	The printer {name} is not available. Reopen Print to refresh the list.	الطابعة {name} غير متاحة. أعد فتح الطباعة لتحديث القائمة.
+	The printer refused the print job: {reason}	رفضت الطابعة مهمة الطباعة: {reason}
+	The print job was cancelled before anything was sent to the printer.	أُلغيت مهمة الطباعة قبل إرسال أي شيء إلى الطابعة.
+	The print spooler reported: {reason}	أبلغ مدير الطباعة بما يلي: {reason}
