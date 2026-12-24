@@ -3048,3 +3048,12 @@ preview	Title	العنوان
 	{chord} is used by {label}. Accept takes it from there.	{chord} يستخدمه {label}. القبول يأخذه منه.
 	{chord} is used by {label}. Accept keeps both.	{chord} يستخدمه {label}. القبول يُبقي الاثنين.
 	Set:	المجموعة:
+
+# WriteWaraq 0.20.15: the picture crop captions (one word per side in Arabic), the built-in theme name, the Print page.
+crop	L	يسار
+crop	T	أعلى
+crop	R	يمين
+crop	B	أسفل
+theme	Waraq	ورق
+	Pages per sheet	صفحات لكل ورقة
+	Sheet {page} of {pages}	الورقة {page} من {pages}
